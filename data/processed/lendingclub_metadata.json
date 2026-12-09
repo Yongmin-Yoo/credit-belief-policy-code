@@ -1,0 +1,105 @@
+{
+  "dataset": "LendingClub_2007_2011_LoanStats3a",
+  "min_desc_words": 30,
+  "train_max_year": 2010,
+  "test_min_year": 2011,
+  "tau_base": 0.1667,
+  "borderline_margin": 0.05,
+  "raw_rows": 42538,
+  "clean_rows": 16471,
+  "train_rows": 9448,
+  "test_rows": 7023,
+  "full_pool_rows": 1800,
+  "pilot_rows": 250,
+  "train_default_rate": 0.13166807790008467,
+  "test_default_rate": 0.16517157909725189,
+  "full_pool_default_rate": 0.16555555555555557,
+  "pilot_default_rate": 0.164,
+  "pilot_strata_counts": {
+    "clear_approve": 110,
+    "borderline": 96,
+    "clear_hold": 44
+  },
+  "full_pool_strata_counts": {
+    "clear_approve": 790,
+    "borderline": 691,
+    "clear_hold": 319
+  },
+  "ml_backend_used": "hist_gbdt_platt",
+  "active_numeric_features": [
+    "loan_amnt",
+    "term_months",
+    "annual_inc",
+    "dti",
+    "emp_length_years",
+    "delinq_2yrs",
+    "inq_last_6mths",
+    "open_acc",
+    "pub_rec",
+    "revol_bal",
+    "revol_util_num",
+    "total_acc",
+    "credit_history_years"
+  ],
+  "active_categorical_features": [
+    "home_ownership",
+    "verification_status",
+    "purpose",
+    "addr_state"
+  ],
+  "metrics_ml_test": {
+    "n": 7023,
+    "base_rate": 0.16517157909725189,
+    "roc_auc": 0.7284963564610326,
+    "brier": 0.1267459108109681,
+    "base_rate_brier": 0.13788992855577212,
+    "brier_skill_score": 0.08081821392993638,
+    "log_loss": 0.40730592281709754,
+    "ece_10": 0.029806861343283232,
+    "mean_pred": 0.1458040264801193
+  },
+  "metrics_logreg_test": {
+    "n": 7023,
+    "base_rate": 0.16517157909725189,
+    "roc_auc": 0.7277370652896304,
+    "brier": 0.12604472404160183,
+    "base_rate_brier": 0.13788992855577212,
+    "brier_skill_score": 0.08590333346484602,
+    "log_loss": 0.4059348126595383,
+    "ece_10": 0.02464408130055703,
+    "mean_pred": 0.15372152152164203
+  },
+  "metrics_text_test": {
+    "n": 7023,
+    "base_rate": 0.16517157909725189,
+    "roc_auc": 0.613959841672205,
+    "brier": 0.13583863316602401,
+    "base_rate_brier": 0.13788992855577212,
+    "brier_skill_score": 0.014876324987857403,
+    "log_loss": 0.4413083576311737,
+    "ece_10": 0.033982752212169856,
+    "mean_pred": 0.13118882688508202
+  },
+  "year_breakdown": {
+    "2007": {
+      "count": 120,
+      "default_rate": 0.20833333333333334
+    },
+    "2008": {
+      "count": 904,
+      "default_rate": 0.14933628318584072
+    },
+    "2009": {
+      "count": 3110,
+      "default_rate": 0.12218649517684887
+    },
+    "2010": {
+      "count": 5314,
+      "default_rate": 0.13248024087316523
+    },
+    "2011": {
+      "count": 7023,
+      "default_rate": 0.16517157909725189
+    }
+  }
+}
