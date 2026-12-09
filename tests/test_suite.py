@@ -367,6 +367,35 @@ class TestEndToEndMockPilotAndResume(unittest.TestCase):
         self.assertEqual(ids_len, [10, 11, 12, 13, 14])
         self.assertEqual(reason_len, "length")
 
+    def test_format_chat_forwards_enable_thinking_via_kwargs(self) -> None:
+        from src.llm_runner import HuggingFaceOpenWeightRunner
+
+        captured = {}
+
+        class _FakeTok:
+            def apply_chat_template(self, messages, tokenize=False, add_generation_prompt=True, **kwargs):
+                captured.update(kwargs)
+                return f"thinking={kwargs.get('enable_thinking')}"
+
+        fake = HuggingFaceOpenWeightRunner.__new__(HuggingFaceOpenWeightRunner)
+        fake.tokenizer = _FakeTok()
+        fake.enable_thinking = False
+        rendered = fake._format_chat("sys", "usr", force_no_think=False)
+        self.assertEqual(captured.get("enable_thinking"), False)
+        self.assertEqual(rendered, "thinking=False")
+
+    def test_rationale_bias_handles_empty_rationales_gracefully(self) -> None:
+        from src.metrics import compute_rationale_bias_metrics
+
+        df_empty = pd.DataFrame([
+            {"case_id": f"C{i}", "condition": "M3_FULL", "architecture": "arch1", "arm": arm, "rationale": ""}
+            for i in range(10)
+            for arm in ("sales", "risk")
+        ])
+        res = compute_rationale_bias_metrics(df_empty, "M3_FULL", "arch1", n_boot=200)
+        self.assertEqual(res["n_paired"], 10)
+        self.assertTrue(math.isnan(res["role_leakage_probe_auc"]))
+
 
 if __name__ == "__main__":
     unittest.main()

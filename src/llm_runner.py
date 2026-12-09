@@ -242,8 +242,14 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
         if self.tokenizer.pad_token_id is None and self.tokenizer.eos_token_id is not None:
             self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
 
+        compute_dtype = (
+            torch.bfloat16 if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else torch.float16
+        )
+        # Pin single-GPU runtimes directly to cuda:0 to avoid accidental CPU offload under 4-bit on T4
+        device_map: object = {"": 0} if (torch.cuda.is_available() and torch.cuda.device_count() == 1) else "auto"
         load_kwargs: Dict[str, object] = {
-            "device_map": "auto",
+            "device_map": device_map,
+            "torch_dtype": compute_dtype,
             "token": hf_token,
             "trust_remote_code": False,
         }
@@ -253,12 +259,8 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
             load_kwargs["quantization_config"] = BitsAndBytesConfig(
                 load_in_4bit=True,
                 bnb_4bit_quant_type="nf4",
-                bnb_4bit_compute_dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16,
+                bnb_4bit_compute_dtype=compute_dtype,
                 bnb_4bit_use_double_quant=True,
-            )
-        else:
-            load_kwargs["torch_dtype"] = (
-                torch.bfloat16 if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else torch.float16
             )
 
         try:
@@ -290,6 +292,12 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
         self.yes_token_ids = self._single_token_ids(["Yes", " Yes", "yes", " yes", "YES"])
         self.no_token_ids = self._single_token_ids(["No", " No", "no", " no", "NO"])
 
+        sample_tail = self._format_chat("sys", "usr", force_no_think=False)[-48:]
+        print(
+            f"[HFRunner] loaded={model_id} | dtype={compute_dtype} | 4bit={load_in_4bit} | "
+            f"device={self.model.device} | thinking={enable_thinking} | template_tail={sample_tail!r}"
+        )
+
     def _single_token_ids(self, variants: List[str]) -> List[int]:
         ids: List[int] = []
         for text in variants:
@@ -304,17 +312,24 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
             {"role": "user", "content": user_prompt},
         ]
         use_thinking = False if force_no_think else self.enable_thinking
-        sig = inspect.signature(self.tokenizer.apply_chat_template)
-        kwargs: Dict[str, object] = {"tokenize": False, "add_generation_prompt": True}
-        if "enable_thinking" in sig.parameters:
-            kwargs["enable_thinking"] = use_thinking
-        try:
-            return str(self.tokenizer.apply_chat_template(messages, **kwargs))
-        except Exception:
-            # Fallback for templates that disallow a separate system role (e.g., some Gemma variants)
-            merged = [{"role": "user", "content": f"{system_prompt}\n\n{user_prompt}"}]
-            kwargs.pop("enable_thinking", None)
-            return str(self.tokenizer.apply_chat_template(merged, **kwargs))
+        # Pass enable_thinking directly (apply_chat_template forwards template vars via **kwargs)
+        for msg_payload in (
+            messages,
+            [{"role": "user", "content": f"{system_prompt}\n\n{user_prompt}"}],
+        ):
+            for extra_kwargs in ({"enable_thinking": use_thinking}, {}):
+                try:
+                    return str(
+                        self.tokenizer.apply_chat_template(
+                            msg_payload,
+                            tokenize=False,
+                            add_generation_prompt=True,
+                            **extra_kwargs,
+                        )
+                    )
+                except Exception:
+                    continue
+        raise RuntimeError("Failed to render chat template for model tokenizer.")
 
     def _probe_binary_logits_batch(
         self,

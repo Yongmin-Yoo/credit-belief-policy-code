@@ -390,8 +390,11 @@ def compute_rationale_bias_metrics(
     if len(np.unique(y_role)) == 2 and min(np.bincount(y_role)) >= 5:
         n_splits = min(5, int(min(np.bincount(y_role))))
         vec = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=3000, stop_words="english")
-        X_txt = vec.fit_transform(sub["rationale_scrubbed"])
-        if X_txt.shape[1] >= 2:
+        try:
+            X_txt = vec.fit_transform(sub["rationale_scrubbed"])
+        except ValueError:
+            X_txt = None
+        if X_txt is not None and X_txt.shape[1] >= 2:
             clf = LogisticRegression(C=1.0, max_iter=1000, random_state=seed)
             cv = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=seed)
             oof_probs = cross_val_predict(clf, X_txt, y_role, cv=cv, method="predict_proba")[:, 1]
