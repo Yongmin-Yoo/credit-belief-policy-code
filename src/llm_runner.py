@@ -242,9 +242,13 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
         if self.tokenizer.pad_token_id is None and self.tokenizer.eos_token_id is not None:
             self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
 
-        compute_dtype = (
-            torch.bfloat16 if (torch.cuda.is_available() and torch.cuda.is_bf16_supported()) else torch.float16
+        # Require hardware BF16 Tensor Cores (Ampere/Ada sm_80+ such as L4/A100); force native FP16 on Turing T4 (sm_75)
+        has_native_bf16 = (
+            torch.cuda.is_available()
+            and torch.cuda.get_device_capability()[0] >= 8
+            and torch.cuda.is_bf16_supported()
         )
+        compute_dtype = torch.bfloat16 if has_native_bf16 else torch.float16
         # Pin single-GPU runtimes directly to cuda:0 to avoid accidental CPU offload under 4-bit on T4
         device_map: object = {"": 0} if (torch.cuda.is_available() and torch.cuda.device_count() == 1) else "auto"
         load_kwargs: Dict[str, object] = {
