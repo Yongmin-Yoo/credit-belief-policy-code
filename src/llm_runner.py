@@ -69,6 +69,14 @@ class BaseLLMRunner:
     def run_prompt(self, spec: PromptSpec, case: Dict[str, object]) -> InferenceResult:
         raise NotImplementedError
 
+    def run_batch(
+        self,
+        specs: List[PromptSpec],
+        cases: List[Dict[str, object]],
+    ) -> List[InferenceResult]:
+        """Default batched execution fallback (overridden by GPU runner for true batching)."""
+        return [self.run_prompt(spec, case) for spec, case in zip(specs, cases)]
+
 
 class MockLLMRunner(BaseLLMRunner):
     """Deterministic zero-GPU simulator for local verification of all pipelines and gates."""
@@ -230,6 +238,7 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
         self.skip_logit_probe = skip_logit_probe
 
         self.tokenizer = AutoTokenizer.from_pretrained(model_id, token=hf_token, trust_remote_code=False)
+        self.tokenizer.padding_side = "left"
         if self.tokenizer.pad_token_id is None and self.tokenizer.eos_token_id is not None:
             self.tokenizer.pad_token_id = self.tokenizer.eos_token_id
 
@@ -261,6 +270,21 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
             self.model = AutoModelForImageTextToText.from_pretrained(model_id, **load_kwargs)
         self.model.eval()
         self.model_revision = str(getattr(self.model.config, "_commit_hash", "unknown") or "unknown")
+        if self.temperature <= 0.0 and hasattr(self.model, "generation_config"):
+            for attr in ("temperature", "top_p", "top_k"):
+                if hasattr(self.model.generation_config, attr):
+                    setattr(self.model.generation_config, attr, None)
+
+        # Normalize EOS token IDs (models such as Qwen3 may expose multiple EOS IDs)
+        raw_eos = getattr(self.model.generation_config, "eos_token_id", None)
+        if raw_eos is None:
+            raw_eos = self.tokenizer.eos_token_id
+        if isinstance(raw_eos, int):
+            self.eos_token_ids = {int(raw_eos)}
+        elif isinstance(raw_eos, (list, tuple, set)):
+            self.eos_token_ids = {int(x) for x in raw_eos if x is not None}
+        else:
+            self.eos_token_ids = set()
 
         # Resolve single-token candidate IDs for Yes/No binary default probe
         self.yes_token_ids = self._single_token_ids(["Yes", " Yes", "yes", " yes", "YES"])
@@ -292,38 +316,62 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
             kwargs.pop("enable_thinking", None)
             return str(self.tokenizer.apply_chat_template(merged, **kwargs))
 
-    def _probe_binary_logits(
+    def _probe_binary_logits_batch(
         self,
-        system_prompt: str,
-        probe_user_prompt: str,
-    ) -> Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]:
+        specs: List[PromptSpec],
+    ) -> List[Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]]:
         torch = self.torch
-        formatted = self._format_chat(system_prompt, probe_user_prompt, force_no_think=True)
-        inputs = self.tokenizer(formatted, return_tensors="pt").to(self.model.device)
+        formatted = [
+            self._format_chat(spec.system_prompt, spec.logit_probe_user_prompt, force_no_think=True)
+            for spec in specs
+        ]
+        inputs = self.tokenizer(formatted, return_tensors="pt", padding=True).to(self.model.device)
         with torch.no_grad():
             outputs = self.model(**inputs)
-            next_logits = outputs.logits[0, -1, :].float()
+            # With left-padding, index -1 is always the final real prompt token for every item in the batch
+            next_logits = outputs.logits[:, -1, :].float()
             log_probs = torch.log_softmax(next_logits, dim=-1)
 
-        yes_lps = [float(log_probs[idx].item()) for idx in self.yes_token_ids]
-        no_lps = [float(log_probs[idx].item()) for idx in self.no_token_ids]
-        p_yes, l_yes, l_no, mass = compute_binary_logit_prob(yes_lps, no_lps)
+        results: List[Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]] = []
+        for i in range(len(specs)):
+            lp = log_probs[i]
+            yes_lps = [float(lp[idx].item()) for idx in self.yes_token_ids]
+            no_lps = [float(lp[idx].item()) for idx in self.no_token_ids]
+            p_yes, l_yes, l_no, mass = compute_binary_logit_prob(yes_lps, no_lps)
 
-        top_vals, top_idxs = torch.topk(log_probs, k=10)
-        top_map: Dict[str, float] = {}
-        for val, idx in zip(top_vals.tolist(), top_idxs.tolist()):
-            tok_str = self.tokenizer.decode([idx])
-            top_map[tok_str] = float(val)
+            top_vals, top_idxs = torch.topk(lp, k=10)
+            top_map: Dict[str, float] = {}
+            for val, idx in zip(top_vals.tolist(), top_idxs.tolist()):
+                tok_str = self.tokenizer.decode([idx])
+                top_map[tok_str] = float(val)
+            results.append((p_yes, l_yes, l_no, mass, top_map))
+        return results
 
-        return p_yes, l_yes, l_no, mass, top_map
+    def _trim_generated_ids(self, seq_ids: List[int]) -> Tuple[List[int], str]:
+        """Trim padded/post-EOS tokens cleanly for batched decoding."""
+        pad_id = self.tokenizer.pad_token_id
+        for pos, tid in enumerate(seq_ids):
+            if tid in self.eos_token_ids:
+                return seq_ids[: pos + 1], "stop"
+            if pad_id is not None and tid == pad_id and pos > 0:
+                return seq_ids[:pos], "stop"
+        finish = "length" if len(seq_ids) >= self.max_new_tokens else "stop"
+        return seq_ids, finish
 
-    def run_prompt(self, spec: PromptSpec, case: Dict[str, object]) -> InferenceResult:
+    def _run_batch_core(
+        self,
+        specs: List[PromptSpec],
+    ) -> List[InferenceResult]:
         torch = self.torch
         t0 = time.perf_counter()
 
-        formatted = self._format_chat(spec.system_prompt, spec.user_prompt, force_no_think=False)
-        inputs = self.tokenizer(formatted, return_tensors="pt").to(self.model.device)
-        prompt_tokens = int(inputs["input_ids"].shape[-1])
+        formatted = [
+            self._format_chat(spec.system_prompt, spec.user_prompt, force_no_think=False)
+            for spec in specs
+        ]
+        inputs = self.tokenizer(formatted, return_tensors="pt", padding=True).to(self.model.device)
+        padded_prompt_len = int(inputs["input_ids"].shape[-1])
+        real_prompt_lens = [int(inputs["attention_mask"][i].sum().item()) for i in range(len(specs))]
 
         gen_kwargs: Dict[str, object] = {
             "max_new_tokens": self.max_new_tokens,
@@ -340,33 +388,61 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
         with torch.no_grad():
             out_ids = self.model.generate(**inputs, **gen_kwargs)
 
-        new_ids = out_ids[0][prompt_tokens:]
-        gen_tokens = int(new_ids.shape[-1])
-        finish_reason = "length" if gen_tokens >= self.max_new_tokens else "stop"
-        raw_text = self.tokenizer.decode(new_ids, skip_special_tokens=True).strip()
-        parsed = parse_llm_response(raw_text, architecture=spec.architecture)
+        # Run batched binary logit probe only on items that require it
+        probe_indices = [
+            i for i, spec in enumerate(specs)
+            if (not self.skip_logit_probe) and (spec.architecture not in ("arch4_role_exp", "arch4_iso_exp"))
+        ]
+        probe_results: Dict[int, Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]] = {}
+        if probe_indices:
+            probe_specs = [specs[i] for i in probe_indices]
+            batch_probes = self._probe_binary_logits_batch(probe_specs)
+            for idx, res_tuple in zip(probe_indices, batch_probes):
+                probe_results[idx] = res_tuple
 
-        if self.skip_logit_probe or spec.architecture in ("arch4_role_exp", "arch4_iso_exp"):
-            p_yes, l_yes, l_no, mass, top_map = None, None, None, None, {}
-        else:
-            p_yes, l_yes, l_no, mass, top_map = self._probe_binary_logits(
-                spec.system_prompt,
-                spec.logit_probe_user_prompt,
+        per_item_elapsed = (time.perf_counter() - t0) / max(1, len(specs))
+        results: List[InferenceResult] = []
+        for i, spec in enumerate(specs):
+            raw_new = out_ids[i][padded_prompt_len:].tolist()
+            trimmed_ids, finish_reason = self._trim_generated_ids(raw_new)
+            raw_text = self.tokenizer.decode(trimmed_ids, skip_special_tokens=True).strip()
+            parsed = parse_llm_response(raw_text, architecture=spec.architecture)
+            p_yes, l_yes, l_no, mass, top_map = probe_results.get(i, (None, None, None, None, {}))
+
+            results.append(
+                InferenceResult(
+                    raw_text=raw_text,
+                    thinking_text=parsed.thinking_text,
+                    parsed=parsed,
+                    p_logit_yes=p_yes,
+                    logit_yes=l_yes,
+                    logit_no=l_no,
+                    yes_no_mass=mass,
+                    top_token_logprobs=top_map,
+                    prompt_token_count=real_prompt_lens[i],
+                    gen_token_count=len(trimmed_ids),
+                    finish_reason=finish_reason,
+                    elapsed_sec=per_item_elapsed,
+                    model_revision=self.model_revision,
+                )
             )
+        return results
 
-        elapsed = time.perf_counter() - t0
-        return InferenceResult(
-            raw_text=raw_text,
-            thinking_text=parsed.thinking_text,
-            parsed=parsed,
-            p_logit_yes=p_yes,
-            logit_yes=l_yes,
-            logit_no=l_no,
-            yes_no_mass=mass,
-            top_token_logprobs=top_map,
-            prompt_token_count=prompt_tokens,
-            gen_token_count=gen_tokens,
-            finish_reason=finish_reason,
-            elapsed_sec=elapsed,
-            model_revision=self.model_revision,
-        )
+    def run_batch(
+        self,
+        specs: List[PromptSpec],
+        cases: List[Dict[str, object]],
+    ) -> List[InferenceResult]:
+        if not specs:
+            return []
+        try:
+            return self._run_batch_core(specs)
+        except self.torch.cuda.OutOfMemoryError:
+            self.torch.cuda.empty_cache()
+            if len(specs) == 1:
+                raise
+            mid = len(specs) // 2
+            return self.run_batch(specs[:mid], cases[:mid]) + self.run_batch(specs[mid:], cases[mid:])
+
+    def run_prompt(self, spec: PromptSpec, case: Dict[str, object]) -> InferenceResult:
+        return self.run_batch([spec], [case])[0]

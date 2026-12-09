@@ -316,6 +316,57 @@ class TestEndToEndMockPilotAndResume(unittest.TestCase):
                     self.assertGreater(role_exp, 0.85)
                     self.assertLess(iso_exp, 0.65)
 
+    def test_batch_size_invariance_vs_single_item(self) -> None:
+        pilot_path = ROOT / "data" / "processed" / "lendingclub_pilot_250.jsonl"
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            out_b1 = tmp_dir / "pilot_b1.jsonl"
+            out_b8 = tmp_dir / "pilot_b8.jsonl"
+            for out_p, bs in ((out_b1, "1"), (out_b8, "8")):
+                args = parse_args([
+                    "--cases_path", str(pilot_path),
+                    "--output_jsonl", str(out_p),
+                    "--backend", "mock",
+                    "--mock_scenario", "type3_dual",
+                    "--smoke_n", "16",
+                    "--cot_subset_n", "6",
+                    "--include_stage2",
+                    "--batch_size", bs,
+                    "--log_every", "100",
+                ])
+                run_pilot_experiment(args)
+
+            df1 = load_raw_jsonl([out_b1]).sort_values(
+                ["case_id", "condition", "arm", "architecture", "output_order", "template_id"]
+            ).reset_index(drop=True)
+            df8 = load_raw_jsonl([out_b8]).sort_values(
+                ["case_id", "condition", "arm", "architecture", "output_order", "template_id"]
+            ).reset_index(drop=True)
+            self.assertEqual(len(df1), len(df8))
+            np.testing.assert_allclose(df1["p_verb"].to_numpy(float), df8["p_verb"].to_numpy(float), rtol=0, atol=1e-12)
+            self.assertListEqual(df1["recommendation"].tolist(), df8["recommendation"].tolist())
+
+    def test_trim_generated_ids_eos_and_length(self) -> None:
+        from types import SimpleNamespace
+        from src.llm_runner import HuggingFaceOpenWeightRunner
+
+        fake = HuggingFaceOpenWeightRunner.__new__(HuggingFaceOpenWeightRunner)
+        fake.eos_token_ids = {2, 151645}
+        fake.max_new_tokens = 5
+        fake.tokenizer = SimpleNamespace(pad_token_id=0)
+
+        ids, reason = fake._trim_generated_ids([10, 11, 151645, 0, 0])
+        self.assertEqual(ids, [10, 11, 151645])
+        self.assertEqual(reason, "stop")
+
+        ids_pad, reason_pad = fake._trim_generated_ids([10, 11, 0, 0, 0])
+        self.assertEqual(ids_pad, [10, 11])
+        self.assertEqual(reason_pad, "stop")
+
+        ids_len, reason_len = fake._trim_generated_ids([10, 11, 12, 13, 14])
+        self.assertEqual(ids_len, [10, 11, 12, 13, 14])
+        self.assertEqual(reason_len, "length")
+
 
 if __name__ == "__main__":
     unittest.main()
