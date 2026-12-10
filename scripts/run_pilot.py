@@ -159,9 +159,12 @@ def run_pilot_experiment(args: argparse.Namespace) -> Path:
                     if spec.architecture in ("arch4_role_exp", "arch4_iso_exp")
                     else res.parsed.recommendation
                 )
+                dataset_tag = (
+                    "SEC_EDGAR_10K" if str(case["case_id"]).startswith("SEC_") else "LendingClub_2007_2011"
+                )
                 record = {
                     "run_id": run_id,
-                    "dataset": "LendingClub_2007_2011",
+                    "dataset": dataset_tag,
                     "case_id": case["case_id"],
                     "model_id": runner.model_id,
                     "model_revision": res.model_revision,

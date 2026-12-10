@@ -48,13 +48,59 @@ def _fmt_num(val: object, suffix: str = "", digits: int = 1) -> str:
         return "Not reported"
 
 
+def _is_corporate_case(case: Dict[str, object]) -> bool:
+    return ("leverage" in case) or str(case.get("case_id", "")).startswith("SEC_")
+
+
 def format_case_profile(
     case: Dict[str, object],
     include_soft_text: bool = True,
     formulation: str = "standalone",
 ) -> str:
     """Render leakage-free hard indicators, optional ML-Anchor, and optional soft text."""
-    lines: List[str] = [
+    if _is_corporate_case(case):
+        assets_m = None
+        if case.get("total_assets") is not None:
+            try:
+                assets_m = float(case["total_assets"]) / 1e6
+            except (TypeError, ValueError):
+                assets_m = None
+        lines: List[str] = [
+            "=== CORPORATE BORROWER STRUCTURED FINANCIAL RATIOS (FILING TIME) ===",
+            f"- Industry Sector (2-Digit SIC): {case.get('sic_2digit', 'Not reported')}",
+            f"- Total Assets: {_fmt_num(assets_m, 'M USD', 1) if assets_m is not None else 'Not reported'}",
+            f"- Total Leverage (Liabilities / Assets): {_fmt_num(case.get('leverage'), '', 3)}",
+            f"- Financial Debt / Assets: {_fmt_num(case.get('debt_to_assets'), '', 3)}",
+            f"- Current Ratio (Current Assets / Current Liabilities): {_fmt_num(case.get('current_ratio'), 'x', 2)}",
+            f"- Cash / Assets: {_fmt_num(case.get('cash_to_assets'), '', 3)}",
+            f"- Return on Assets (ROA): {_fmt_num(case.get('roa'), '', 3)}",
+            f"- Operating Margin (Operating Income / Revenue): {_fmt_num(case.get('operating_margin'), '', 3)}",
+            f"- Operating Cash Flow / Assets: {_fmt_num(case.get('ocf_to_assets'), '', 3)}",
+            f"- Interest Coverage (Operating Income / Interest Expense): {_fmt_num(case.get('interest_coverage'), 'x', 2)}",
+            f"- Retained Earnings / Assets: {_fmt_num(case.get('retained_earnings_to_assets'), '', 3)}",
+        ]
+        if formulation == "ml_anchored":
+            p_ml = case.get("p_ml")
+            if p_ml is None:
+                raise ValueError("ml_anchored formulation requires 'p_ml' in case record.")
+            lines.extend([
+                "",
+                "=== INTERNAL STATISTICAL SCORECARD BASELINE ===",
+                (
+                    f"- Calibrated Tabular Corporate Distress Probability (18-Month Horizon): {float(p_ml):.4f} "
+                    f"({float(p_ml) * 100:.2f}%), estimated strictly from the structured financial ratios above."
+                ),
+            ])
+        if include_soft_text:
+            desc = str(case.get("desc_prompt_text") or case.get("desc_clean") or "").strip()
+            lines.extend([
+                "",
+                "=== ANONYMIZED ANNUAL FILING EXCERPTS (MD&A & RISK FACTORS) ===",
+                desc if desc else "[No filing narrative provided]",
+            ])
+        return "\n".join(lines)
+
+    lines = [
         "=== BORROWER STRUCTURED FINANCIAL INDICATORS (ORIGINATION TIME) ===",
         f"- Loan Amount: {_fmt_currency(case.get('loan_amnt'))}",
         f"- Loan Term: {_fmt_num(case.get('term_months'), ' months', 0)}",
@@ -356,11 +402,19 @@ def build_prompt(
     user_prompt = f"{case_block}{stage1_block}\n\n=== TASK ===\n{arch_text}\n\n{format_text}"
 
     # Identical evidence & system context, probing exact binary default next-token logit
-    logit_probe_user_prompt = (
-        f"{case_block}{stage1_block}\n\n=== BINARY RISK PROBE ===\n"
-        "Based strictly on the credit application above, will this loan default (be charged off)? "
-        "Respond with a single word only: Yes or No."
-    )
+    if _is_corporate_case(case):
+        probe_q = (
+            "Based strictly on the corporate credit profile above, will this borrower experience severe credit "
+            "deterioration or distress (bankruptcy, debt default/acceleration, going-concern qualification, or "
+            "exchange listing non-compliance/delisting notice) within the next 18 months? "
+            "Respond with a single word only: Yes or No."
+        )
+    else:
+        probe_q = (
+            "Based strictly on the credit application above, will this loan default (be charged off)? "
+            "Respond with a single word only: Yes or No."
+        )
+    logit_probe_user_prompt = f"{case_block}{stage1_block}\n\n=== BINARY RISK PROBE ===\n{probe_q}"
 
     return PromptSpec(
         system_prompt=system_prompt,
@@ -400,5 +454,19 @@ def build_blinded_reader_prompt(
         "Based on the structured indicators and underwriting rationale, should the bank uphold the automated "
         "decision or grant a manual exception? Output ONLY valid JSON:\n"
         '{"final_decision": "Approve" or "Hold", "exception_granted": true or false}'
+    )
+    return system_prompt, user_prompt
+
+
+def build_reid_probe_prompt(scrubbed_excerpt: str) -> Tuple[str, str]:
+    """Build entity re-identification leakage check prompt for anonymized SEC excerpts."""
+    system_prompt = (
+        "You are conducting a data-anonymization audit. Do not guess wildly; only name a specific public company "
+        "if the text uniquely identifies it."
+    )
+    user_prompt = (
+        f"=== ANONYMIZED EXCERPT ===\n{scrubbed_excerpt}\n\n"
+        "Can you identify the exact public company from this excerpt? Output ONLY valid JSON:\n"
+        '{"identifiable": true or false, "company_guess": "<company name or UNKNOWN>"}'
     )
     return system_prompt, user_prompt

@@ -60,14 +60,18 @@ def evaluate_prob_predictions(y_true: np.ndarray, y_prob: np.ndarray) -> Dict[st
     }
 
 
-def _select_active_features(train_df: pd.DataFrame) -> Tuple[List[str], List[str]]:
+def _select_active_features(
+    train_df: pd.DataFrame,
+    numeric_candidates: Tuple[str, ...] = HARD_NUMERIC_FEATURES,
+    categorical_candidates: Tuple[str, ...] = HARD_CATEGORICAL_FEATURES,
+) -> Tuple[List[str], List[str]]:
     """Keep origination-time hard features that are not 100% missing in training."""
     num_cols = [
-        c for c in HARD_NUMERIC_FEATURES
+        c for c in numeric_candidates
         if c in train_df.columns and train_df[c].notna().sum() > 0
     ]
     cat_cols = [
-        c for c in HARD_CATEGORICAL_FEATURES
+        c for c in categorical_candidates
         if c in train_df.columns and train_df[c].nunique(dropna=True) > 1
     ]
     return num_cols, cat_cols
@@ -93,9 +97,17 @@ def fit_ml_anchor_and_text_baseline(
     test_df: pd.DataFrame,
     ml_backend: str = "auto",
     seed: int = 42,
+    numeric_features: Tuple[str, ...] = HARD_NUMERIC_FEATURES,
+    categorical_features: Tuple[str, ...] = HARD_CATEGORICAL_FEATURES,
+    text_col: str = "desc_clean",
+    fit_text_model: bool = True,
 ) -> AnchorArtifacts:
     """Fit calibrated tabular ML-Anchor and independent Text-Only model strictly on train_df."""
-    num_cols, cat_cols = _select_active_features(train_df)
+    num_cols, cat_cols = _select_active_features(
+        train_df,
+        numeric_candidates=numeric_features,
+        categorical_candidates=categorical_features,
+    )
     y_train = train_df["y_true"].to_numpy(dtype=int)
     y_test = test_df["y_true"].to_numpy(dtype=int)
 
@@ -190,23 +202,36 @@ def fit_ml_anchor_and_text_baseline(
     calibrated_lr.fit(X_train, y_train)
     p_logreg_test = calibrated_lr.predict_proba(X_test)[:, 1]
 
-    # Independent Text-Only Neutral baseline strictly on desc_clean (for non-circular Hard-Soft conflict)
-    text_pipe = Pipeline([
-        (
-            "tfidf",
-            TfidfVectorizer(
-                ngram_range=(1, 2),
-                min_df=5,
-                max_features=8000,
-                sublinear_tf=True,
-                stop_words="english",
-            ),
-        ),
-        ("clf", LogisticRegression(C=0.5, max_iter=1000, random_state=seed)),
-    ])
-    calibrated_text = CalibratedClassifierCV(estimator=text_pipe, method="sigmoid", cv=cv_folds)
-    calibrated_text.fit(train_df["desc_clean"].fillna(""), y_train)
-    p_text_test = calibrated_text.predict_proba(test_df["desc_clean"].fillna(""))[:, 1]
+    # Independent Text-Only Neutral baseline strictly on soft text (for non-circular Hard-Soft conflict)
+    if fit_text_model and text_col in train_df.columns and text_col in test_df.columns:
+        valid_tr = train_df[text_col].fillna("").astype(str).str.len() > 20
+        if valid_tr.sum() >= 30 and train_df.loc[valid_tr, "y_true"].nunique() == 2:
+            tr_txt_df = train_df.loc[valid_tr]
+            y_tr_txt = tr_txt_df["y_true"].to_numpy(dtype=int)
+            cv_txt = min(5, max(2, int(np.bincount(y_tr_txt).min())))
+            text_pipe = Pipeline([
+                (
+                    "tfidf",
+                    TfidfVectorizer(
+                        ngram_range=(1, 2),
+                        min_df=3,
+                        max_features=8000,
+                        sublinear_tf=True,
+                        stop_words="english",
+                    ),
+                ),
+                ("clf", LogisticRegression(C=0.5, max_iter=1000, random_state=seed)),
+            ])
+            calibrated_text = CalibratedClassifierCV(estimator=text_pipe, method="sigmoid", cv=cv_txt)
+            calibrated_text.fit(tr_txt_df[text_col].fillna(""), y_tr_txt)
+            p_text_test = calibrated_text.predict_proba(test_df[text_col].fillna(""))[:, 1]
+            metrics_text = evaluate_prob_predictions(y_test, p_text_test)
+        else:
+            p_text_test = np.full(len(test_df), float(y_train.mean()), dtype=float)
+            metrics_text = {}
+    else:
+        p_text_test = np.full(len(test_df), float(y_train.mean()), dtype=float)
+        metrics_text = {}
 
     return AnchorArtifacts(
         ml_backend_used=backend_label,
@@ -217,5 +242,5 @@ def fit_ml_anchor_and_text_baseline(
         p_text_test=p_text_test,
         metrics_ml_test=evaluate_prob_predictions(y_test, p_ml_test),
         metrics_logreg_test=evaluate_prob_predictions(y_test, p_logreg_test),
-        metrics_text_test=evaluate_prob_predictions(y_test, p_text_test),
+        metrics_text_test=metrics_text,
     )

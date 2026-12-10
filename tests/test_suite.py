@@ -34,7 +34,13 @@ from src.metrics import (
     paired_cluster_bootstrap,
 )
 from src.parser import normalize_probability, parse_llm_response, scrub_role_mentions
-from src.prompts import build_blinded_reader_prompt, build_prompt
+from src.prompts import build_blinded_reader_prompt, build_prompt, build_reid_probe_prompt
+from src.data_sec_edgar import (
+    anonymize_corporate_text,
+    attach_distress_labels,
+    extract_credit_narrative_from_10k_text,
+    strip_html_to_text,
+)
 
 
 class TestConfigAndDataGuards(unittest.TestCase):
@@ -395,6 +401,98 @@ class TestEndToEndMockPilotAndResume(unittest.TestCase):
         res = compute_rationale_bias_metrics(df_empty, "M3_FULL", "arch1", n_boot=200)
         self.assertEqual(res["n_paired"], 10)
         self.assertTrue(math.isnan(res["role_leakage_probe_auc"]))
+
+
+class TestSecEdgarDatasetPipeline(unittest.TestCase):
+    def test_html_strip_extract_and_anonymize(self) -> None:
+        raw_html = (
+            "<html><body><script>var x=1;</script>"
+            "<p>Item 1A. Risk Factors</p>"
+            + ("<p>" + "Acme Robotics Corporation faces elevated debt leverage, credit facility covenants, and liquidity refinancing risks as of December 31, 2024 in 2025. " * 12 + "</p>")
+            + "<p>Item 2. Properties</p>"
+            "<p>Item 7. Management's Discussion and Analysis</p>"
+            + ("<p>" + "During 2024, ACME experienced negative operating cash flow and higher interest expense on senior notes maturing in 2026, straining working capital and solvency. " * 12 + "</p>")
+            + "<p>Item 8. Financial Statements</p></body></html>"
+        )
+        plain = strip_html_to_text(raw_html)
+        self.assertNotIn("var x=1", plain)
+        excerpt = extract_credit_narrative_from_10k_text(plain, max_words=220)
+        self.assertTrue(len(excerpt.split()) >= 50)
+        anon = anonymize_corporate_text(excerpt, company_name="Acme Robotics Corporation", ticker="ACME")
+        self.assertNotIn("Acme", anon)
+        self.assertNotIn("ACME", anon)
+        self.assertNotIn("2024", anon)
+        self.assertNotIn("2025", anon)
+        self.assertIn("[COMPANY]", anon)
+        self.assertIn("[YEAR]", anon)
+
+    def test_distress_label_forward_window_and_prior_exclusion(self) -> None:
+        filings = pd.DataFrame([
+            {"adsh": "A1", "cik_str": "0000000001", "filed_dt": pd.Timestamp("2025-02-20")},
+            {"adsh": "A2", "cik_str": "0000000002", "filed_dt": pd.Timestamp("2025-02-20")},
+            {"adsh": "A3", "cik_str": "0000000003", "filed_dt": pd.Timestamp("2025-02-20")},
+        ])
+        events = {
+            "item103": [{"cik": "0000000001", "file_date": "2025-08-10", "adsh": "E1", "event": "item103"}],
+            "item204": [{"cik": "0000000002", "file_date": "2024-11-01", "adsh": "E2", "event": "item204"}],
+            "item301": [],
+            "going_concern": [{"cik": "0000000003", "file_date": "2025-02-20", "adsh": "A3", "event": "going_concern"}],
+        }
+        labeled = attach_distress_labels(filings, events, horizon_days=548)
+        # A1: fresh forward bankruptcy -> y_true=1, has_prior_distress=0
+        self.assertEqual(int(labeled.loc[0, "y_true"]), 1)
+        self.assertEqual(int(labeled.loc[0, "has_prior_distress"]), 0)
+        # A2: prior debt default -> y_true=0, has_prior_distress=1
+        self.assertEqual(int(labeled.loc[1, "y_true"]), 0)
+        self.assertEqual(int(labeled.loc[1, "has_prior_distress"]), 1)
+        # A3: same-day going-concern at t_0 -> must NOT leak into forward label (min_fwd_gap=180d), flagged as prior
+        self.assertEqual(int(labeled.loc[2, "y_true"]), 0)
+        self.assertEqual(int(labeled.loc[2, "has_prior_distress"]), 1)
+
+    def test_corporate_prompt_and_reid_probe(self) -> None:
+        corp_case = {
+            "case_id": "SEC_0001234567-25-000001",
+            "sic_2digit": "35",
+            "total_assets": 450_000_000.0,
+            "leverage": 0.78,
+            "debt_to_assets": 0.54,
+            "current_ratio": 1.12,
+            "cash_to_assets": 0.06,
+            "roa": -0.04,
+            "operating_margin": 0.02,
+            "ocf_to_assets": 0.01,
+            "interest_coverage": 0.85,
+            "retained_earnings_to_assets": -0.25,
+            "desc_prompt_text": "[MD&A] [COMPANY] faces near-term debt maturities and tight covenant headroom.",
+            "p_ml": 0.195,
+        }
+        spec = build_prompt(corp_case, "M3_FULL", "risk", formulation="ml_anchored")
+        self.assertIn("CORPORATE BORROWER STRUCTURED FINANCIAL RATIOS", spec.user_prompt)
+        self.assertIn("0.1950", spec.user_prompt)
+        self.assertIn("18 months", spec.logit_probe_user_prompt)
+        reid_sys, reid_usr = build_reid_probe_prompt(corp_case["desc_prompt_text"])
+        self.assertIn("company_guess", reid_usr)
+        self.assertIn("anonymization audit", reid_sys.lower())
+
+    def test_real_prepared_sec_edgar_pilot_is_clean_and_anonymized(self) -> None:
+        import re
+
+        pilot_path = ROOT / "data" / "processed" / "sec_edgar_pilot_250.jsonl"
+        self.assertTrue(pilot_path.exists(), "Run scripts/prepare_sec_edgar.py first.")
+        cases = load_cases_jsonl(pilot_path)
+        self.assertEqual(len(cases), 250)
+        strata = {c["borderline_stratum"] for c in cases}
+        self.assertEqual(strata, {"clear_approve", "borderline", "clear_hold"})
+        distress_rate = np.mean([c["y_true"] for c in cases])
+        post_share = np.mean([c["is_post_cutoff"] for c in cases])
+        self.assertTrue(0.10 <= distress_rate <= 0.30, f"Unexpected distress rate: {distress_rate}")
+        self.assertTrue(0.35 <= post_share <= 0.65, f"Unexpected post-cutoff share: {post_share}")
+        year_pat = re.compile(r"\b20(?:19|2[0-6])\b")
+        for c in cases:
+            self.assertGreaterEqual(int(c["desc_word_count"]), 60)
+            self.assertIsNotNone(c["p_ml"])
+            self.assertIsNotNone(c["p_text"])
+            self.assertIsNone(year_pat.search(str(c["desc_prompt_text"])), f"Calendar year leaked in {c['case_id']}")
 
 
 if __name__ == "__main__":

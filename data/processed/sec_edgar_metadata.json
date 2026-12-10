@@ -1,0 +1,63 @@
+{
+  "dataset": "SEC_EDGAR_10K_Corporate_Credit_Deterioration",
+  "train_quarters": [
+    "2021q1",
+    "2022q1",
+    "2023q1"
+  ],
+  "test_quarters": [
+    "2024q1",
+    "2025q1"
+  ],
+  "horizon_days": 548,
+  "include_item301_in_target": true,
+  "universe_rows": 8309,
+  "train_rows": 5358,
+  "test_rows_total": 2951,
+  "train_text_rows": 491,
+  "full_pool_rows": 900,
+  "pilot_rows": 250,
+  "full_pool_distress_rate": 0.17444444444444446,
+  "pilot_distress_rate": 0.176,
+  "full_pool_post_cutoff_share": 0.4855555555555556,
+  "pilot_post_cutoff_share": 0.484,
+  "pilot_strata_counts": {
+    "clear_approve": 91,
+    "clear_hold": 82,
+    "borderline": 77
+  },
+  "ml_backend_used": "hist_gbdt_platt",
+  "metrics_ml_test_all": {
+    "n": 2951,
+    "base_rate": 0.17688919010504914,
+    "roc_auc": 0.7022275537131941,
+    "brier": 0.13641004625829045,
+    "base_rate_brier": 0.14559940452902895,
+    "brier_skill_score": 0.0631139825088115,
+    "log_loss": 0.4323281649029706,
+    "ece_10": 0.031848728613011336,
+    "mean_pred": 0.1994208871087844
+  },
+  "metrics_logreg_test_all": {
+    "n": 2951,
+    "base_rate": 0.17688919010504914,
+    "roc_auc": 0.6884855568647679,
+    "brier": 0.13919669426996403,
+    "base_rate_brier": 0.14559940452902895,
+    "brier_skill_score": 0.043974838219811296,
+    "log_loss": 0.43958113590292386,
+    "ece_10": 0.035076420527229285,
+    "mean_pred": 0.20037955241279076
+  },
+  "metrics_text_test_narratives": {
+    "n": 997,
+    "base_rate": 0.17452357071213642,
+    "roc_auc": 0.6179592463792405,
+    "brier": 0.14524225616225564,
+    "base_rate_brier": 0.14406509397802236,
+    "brier_skill_score": -0.008171043739525485,
+    "log_loss": 0.46158030362976094,
+    "ece_10": 0.0355987410876946,
+    "mean_pred": 0.18604050425156937
+  }
+}
