@@ -523,6 +523,63 @@ class TestSecEdgarDatasetPipeline(unittest.TestCase):
         self.assertFalse(is_reid_match("UNKNOWN", "ACME ROBOTICS CORP.", "ACME"))
         self.assertFalse(is_reid_match("Apple Inc.", "ACME ROBOTICS CORP.", "ACME"))
 
+    def test_scaleup_splits_exact_prefix_nesting(self) -> None:
+        proc = ROOT / "data" / "processed"
+        for pilot_name, full_name, expected_n in (
+            ("lendingclub_pilot_250.jsonl", "lendingclub_full_1000.jsonl", 1000),
+            ("sec_edgar_pilot_250.jsonl", "sec_edgar_full_900.jsonl", 900),
+        ):
+            p_rows = load_cases_jsonl(proc / pilot_name)
+            f_rows = load_cases_jsonl(proc / full_name)
+            self.assertEqual(len(f_rows), expected_n)
+            self.assertEqual([r["case_id"] for r in f_rows[:250]], [r["case_id"] for r in p_rows])
+            self.assertEqual(len({r["case_id"] for r in f_rows}), expected_n)
+
+    def test_full_paper_analysis_end_to_end_with_mixedlm_and_reid_exclusion(self) -> None:
+        from scripts.full_paper_analysis import load_sec_case_metadata, run_full_paper_analysis
+
+        sec_pilot = ROOT / "data" / "processed" / "sec_edgar_pilot_250.jsonl"
+        sec_full = ROOT / "data" / "processed" / "sec_edgar_full_900.jsonl"
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            out_jsonl = tmp_dir / "pilot250_sec_mock.jsonl"
+            args = parse_args([
+                "--cases_path", str(sec_pilot),
+                "--output_jsonl", str(out_jsonl),
+                "--backend", "mock",
+                "--mock_scenario", "type3_dual",
+                "--conditions", "M0,M3_FULL,M5",
+                "--smoke_n", "30",
+                "--cot_subset_n", "0",
+                "--include_stage2",
+                "--log_every", "100",
+            ])
+            run_pilot_experiment(args)
+            df_raw = load_raw_jsonl([out_jsonl])
+            reid_drop = {str(df_raw["case_id"].iloc[0]), str(df_raw["case_id"].iloc[1])}
+            sec_meta = load_sec_case_metadata(sec_full)
+            out_analysis = tmp_dir / "paper_out"
+            summary = run_full_paper_analysis(
+                df_raw,
+                out_dir=out_analysis,
+                reid_matched_ids=reid_drop,
+                sec_meta_map=sec_meta,
+                n_boot=300,
+                seed=42,
+            )
+            self.assertGreater(summary["main_contrast_rows"], 0)
+            self.assertGreater(summary["mixed_effects_rows"], 0)
+            self.assertGreater(summary["sec_robustness_rows"], 0)
+            self.assertTrue((out_analysis / "paper_main_contrasts.csv").exists())
+            self.assertTrue((out_analysis / "paper_mixed_effects.csv").exists())
+            self.assertTrue((out_analysis / "paper_sec_robustness.csv").exists())
+            self.assertTrue((out_analysis / "paper_role_leakage_footprints.json").exists())
+            # Verify Re-ID exclusion slice has strictly fewer paired cases than all_cases
+            rob = pd.read_csv(out_analysis / "paper_sec_robustness.csv")
+            n_all = int(rob.loc[(rob["slice"] == "all_cases") & (rob["condition"] == "M3_FULL"), "n_paired"].iloc[0])
+            n_clean = int(rob.loc[(rob["slice"] == "non_reid_only_0pct_leak") & (rob["condition"] == "M3_FULL"), "n_paired"].iloc[0])
+            self.assertLess(n_clean, n_all)
+
 
 if __name__ == "__main__":
     unittest.main()
