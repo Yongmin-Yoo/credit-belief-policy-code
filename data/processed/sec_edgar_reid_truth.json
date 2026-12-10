@@ -1,0 +1,5402 @@
+{
+ "SEC_0001537028-24-000006": {
+  "adsh": "0001537028-24-000006",
+  "cik_str": "0001537028",
+  "name": "INDEPENDENCE CONTRACT DRILLING, INC.",
+  "ticker": ""
+ },
+ "SEC_0001747079-25-000039": {
+  "adsh": "0001747079-25-000039",
+  "cik_str": "0001747079",
+  "name": "BALLY'S CORP",
+  "ticker": "BALY"
+ },
+ "SEC_0001628280-25-014951": {
+  "adsh": "0001628280-25-014951",
+  "cik_str": "0001874315",
+  "name": "SATELLOGIC INC.",
+  "ticker": "SATLW"
+ },
+ "SEC_0001628280-25-006009": {
+  "adsh": "0001628280-25-006009",
+  "cik_str": "0000931015",
+  "name": "POLARIS INC.",
+  "ticker": "PII"
+ },
+ "SEC_0000950170-24-015483": {
+  "adsh": "0000950170-24-015483",
+  "cik_str": "0001958086",
+  "name": "CORE LABORATORIES INC. /DE/",
+  "ticker": "CLB"
+ },
+ "SEC_0001628280-24-007825": {
+  "adsh": "0001628280-24-007825",
+  "cik_str": "0001866368",
+  "name": "CLEARWATER ANALYTICS HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000040545-25-000015": {
+  "adsh": "0000040545-25-000015",
+  "cik_str": "0000040545",
+  "name": "GENERAL ELECTRIC CO",
+  "ticker": "GE"
+ },
+ "SEC_0001852244-24-000007": {
+  "adsh": "0001852244-24-000007",
+  "cik_str": "0001852244",
+  "name": "GXO LOGISTICS, INC.",
+  "ticker": "GXO"
+ },
+ "SEC_0001603923-24-000043": {
+  "adsh": "0001603923-24-000043",
+  "cik_str": "0001603923",
+  "name": "WEATHERFORD INTERNATIONAL PLC",
+  "ticker": "WFRD"
+ },
+ "SEC_0001822966-25-000024": {
+  "adsh": "0001822966-25-000024",
+  "cik_str": "0001822966",
+  "name": "NUSCALE POWER CORP",
+  "ticker": "SMR"
+ },
+ "SEC_0000950170-25-030056": {
+  "adsh": "0000950170-25-030056",
+  "cik_str": "0001650648",
+  "name": "4D MOLECULAR THERAPEUTICS, INC.",
+  "ticker": "FDMT"
+ },
+ "SEC_0000916365-25-000076": {
+  "adsh": "0000916365-25-000076",
+  "cik_str": "0000916365",
+  "name": "TRACTOR SUPPLY CO /DE/",
+  "ticker": "TSCO"
+ },
+ "SEC_0000006201-25-000010": {
+  "adsh": "0000006201-25-000010",
+  "cik_str": "0000006201",
+  "name": "AMERICAN AIRLINES GROUP INC.",
+  "ticker": "AAL"
+ },
+ "SEC_0000937556-25-000032": {
+  "adsh": "0000937556-25-000032",
+  "cik_str": "0000937556",
+  "name": "MASIMO CORP",
+  "ticker": ""
+ },
+ "SEC_0001651308-25-000031": {
+  "adsh": "0001651308-25-000031",
+  "cik_str": "0001651308",
+  "name": "BEIGENE, LTD.",
+  "ticker": "BEIGF"
+ },
+ "SEC_0001500435-24-000021": {
+  "adsh": "0001500435-24-000021",
+  "cik_str": "0001500435",
+  "name": "GOPRO, INC.",
+  "ticker": "GPRO"
+ },
+ "SEC_0000093556-25-000007": {
+  "adsh": "0000093556-25-000007",
+  "cik_str": "0000093556",
+  "name": "STANLEY BLACK & DECKER, INC.",
+  "ticker": "SWK"
+ },
+ "SEC_0000950170-24-018811": {
+  "adsh": "0000950170-24-018811",
+  "cik_str": "0001743881",
+  "name": "BRIDGEBIO PHARMA, INC.",
+  "ticker": "BBIO"
+ },
+ "SEC_0001475115-25-000026": {
+  "adsh": "0001475115-25-000026",
+  "cik_str": "0001475115",
+  "name": "EVENTBRITE, INC.",
+  "ticker": ""
+ },
+ "SEC_0001692412-25-000052": {
+  "adsh": "0001692412-25-000052",
+  "cik_str": "0001692412",
+  "name": "PLAYA HOTELS & RESORTS N.V.",
+  "ticker": ""
+ },
+ "SEC_0000884887-24-000075": {
+  "adsh": "0000884887-24-000075",
+  "cik_str": "0000884887",
+  "name": "ROYAL CARIBBEAN CRUISES LTD",
+  "ticker": "RCL"
+ },
+ "SEC_0000045919-25-000008": {
+  "adsh": "0000045919-25-000008",
+  "cik_str": "0000045919",
+  "name": "HARTE HANKS INC",
+  "ticker": "HHS"
+ },
+ "SEC_0001628280-25-012627": {
+  "adsh": "0001628280-25-012627",
+  "cik_str": "0001505512",
+  "name": "REGULUS THERAPEUTICS INC.",
+  "ticker": ""
+ },
+ "SEC_0001819404-24-000019": {
+  "adsh": "0001819404-24-000019",
+  "cik_str": "0001819404",
+  "name": "NERDY INC.",
+  "ticker": "NRDY"
+ },
+ "SEC_0001573516-24-000007": {
+  "adsh": "0001573516-24-000007",
+  "cik_str": "0001573516",
+  "name": "MURPHY USA INC.",
+  "ticker": "MUSA"
+ },
+ "SEC_0000883902-24-000011": {
+  "adsh": "0000883902-24-000011",
+  "cik_str": "0000883902",
+  "name": "CORNERSTONE BUILDING BRANDS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-028082": {
+  "adsh": "0000950170-25-028082",
+  "cik_str": "0001538849",
+  "name": "CROSSAMERICA PARTNERS LP",
+  "ticker": "CAPL"
+ },
+ "SEC_0000874238-24-000032": {
+  "adsh": "0000874238-24-000032",
+  "cik_str": "0000874238",
+  "name": "STERLING INFRASTRUCTURE, INC.",
+  "ticker": "STRL"
+ },
+ "SEC_0000104169-25-000021": {
+  "adsh": "0000104169-25-000021",
+  "cik_str": "0000104169",
+  "name": "WALMART INC.",
+  "ticker": "WMT"
+ },
+ "SEC_0000110471-24-000057": {
+  "adsh": "0000110471-24-000057",
+  "cik_str": "0000110471",
+  "name": "WOLVERINE WORLD WIDE INC /DE/",
+  "ticker": "WWW"
+ },
+ "SEC_0001628280-25-009511": {
+  "adsh": "0001628280-25-009511",
+  "cik_str": "0000834365",
+  "name": "BIOLIFE SOLUTIONS INC",
+  "ticker": ""
+ },
+ "SEC_0001558370-25-003406": {
+  "adsh": "0001558370-25-003406",
+  "cik_str": "0000921114",
+  "name": "ARMATA PHARMACEUTICALS, INC.",
+  "ticker": "ARMP"
+ },
+ "SEC_0000012927-24-000010": {
+  "adsh": "0000012927-24-000010",
+  "cik_str": "0000012927",
+  "name": "BOEING CO",
+  "ticker": "BA-PA"
+ },
+ "SEC_0001370946-25-000077": {
+  "adsh": "0001370946-25-000077",
+  "cik_str": "0001370946",
+  "name": "OWENS CORNING",
+  "ticker": "OC"
+ },
+ "SEC_0000950170-24-015873": {
+  "adsh": "0000950170-24-015873",
+  "cik_str": "0001800667",
+  "name": "JFROG LTD",
+  "ticker": "FROG"
+ },
+ "SEC_0001616862-24-000015": {
+  "adsh": "0001616862-24-000015",
+  "cik_str": "0001616862",
+  "name": "AXALTA COATING SYSTEMS LTD.",
+  "ticker": "AXTA"
+ },
+ "SEC_0001660134-24-000025": {
+  "adsh": "0001660134-24-000025",
+  "cik_str": "0001660134",
+  "name": "OKTA, INC.",
+  "ticker": "OKTA"
+ },
+ "SEC_0000950170-24-025877": {
+  "adsh": "0000950170-24-025877",
+  "cik_str": "0000884624",
+  "name": "ORTHOFIX MEDICAL INC.",
+  "ticker": "OFIX"
+ },
+ "SEC_0000037996-24-000009": {
+  "adsh": "0000037996-24-000009",
+  "cik_str": "0000037996",
+  "name": "FORD MOTOR CO",
+  "ticker": "F-PD"
+ },
+ "SEC_0000950170-25-029024": {
+  "adsh": "0000950170-25-029024",
+  "cik_str": "0001651311",
+  "name": "MERUS N.V.",
+  "ticker": ""
+ },
+ "SEC_0001437749-25-006458": {
+  "adsh": "0001437749-25-006458",
+  "cik_str": "0001855175",
+  "name": "CONTINEUM THERAPEUTICS, INC.",
+  "ticker": "CTNM"
+ },
+ "SEC_0000950170-25-023186": {
+  "adsh": "0000950170-25-023186",
+  "cik_str": "0000871763",
+  "name": "MANPOWERGROUP INC.",
+  "ticker": "MAN"
+ },
+ "SEC_0001283699-25-000012": {
+  "adsh": "0001283699-25-000012",
+  "cik_str": "0001283699",
+  "name": "T-MOBILE US, INC.",
+  "ticker": "TMUSL"
+ },
+ "SEC_0001679268-24-000007": {
+  "adsh": "0001679268-24-000007",
+  "cik_str": "0001679268",
+  "name": "MAMMOTH ENERGY SERVICES, INC.",
+  "ticker": "TUSK"
+ },
+ "SEC_0001193125-24-068609": {
+  "adsh": "0001193125-24-068609",
+  "cik_str": "0001437226",
+  "name": "MASTECH DIGITAL, INC.",
+  "ticker": "MHH"
+ },
+ "SEC_0001628280-24-007573": {
+  "adsh": "0001628280-24-007573",
+  "cik_str": "0001796209",
+  "name": "API GROUP CORP",
+  "ticker": "APG"
+ },
+ "SEC_0000950170-24-020662": {
+  "adsh": "0000950170-24-020662",
+  "cik_str": "0001042893",
+  "name": "DRIL-QUIP INC",
+  "ticker": "INVX"
+ },
+ "SEC_0000950170-24-038650": {
+  "adsh": "0000950170-24-038650",
+  "cik_str": "0001006045",
+  "name": "IRIDEX CORP",
+  "ticker": "IRIX"
+ },
+ "SEC_0001628280-24-008576": {
+  "adsh": "0001628280-24-008576",
+  "cik_str": "0001322439",
+  "name": "EAGLE BULK SHIPPING INC.",
+  "ticker": ""
+ },
+ "SEC_0001362468-25-000008": {
+  "adsh": "0001362468-25-000008",
+  "cik_str": "0001362468",
+  "name": "ALLEGIANT TRAVEL CO",
+  "ticker": "ALGT"
+ },
+ "SEC_0000950170-25-034598": {
+  "adsh": "0000950170-25-034598",
+  "cik_str": "0000069488",
+  "name": "MYERS INDUSTRIES INC",
+  "ticker": "MYE"
+ },
+ "SEC_0001558370-24-004361": {
+  "adsh": "0001558370-24-004361",
+  "cik_str": "0000946563",
+  "name": "RETRACTABLE TECHNOLOGIES INC",
+  "ticker": "RVP"
+ },
+ "SEC_0000950170-25-038504": {
+  "adsh": "0000950170-25-038504",
+  "cik_str": "0001832332",
+  "name": "AVEANNA HEALTHCARE HOLDINGS, INC.",
+  "ticker": "AVAH"
+ },
+ "SEC_0001558370-25-002624": {
+  "adsh": "0001558370-25-002624",
+  "cik_str": "0001754170",
+  "name": "AERSALE CORP",
+  "ticker": "ASLE"
+ },
+ "SEC_0000885590-25-000007": {
+  "adsh": "0000885590-25-000007",
+  "cik_str": "0000885590",
+  "name": "BAUSCH HEALTH COMPANIES INC.",
+  "ticker": "BHC"
+ },
+ "SEC_0000950170-25-038692": {
+  "adsh": "0000950170-25-038692",
+  "cik_str": "0001318008",
+  "name": "ZUMIEZ INC",
+  "ticker": "ZUMZ"
+ },
+ "SEC_0000950170-25-029512": {
+  "adsh": "0000950170-25-029512",
+  "cik_str": "0001674930",
+  "name": "FULGENT GENETICS, INC.",
+  "ticker": "FLGT"
+ },
+ "SEC_0000950170-25-045725": {
+  "adsh": "0000950170-25-045725",
+  "cik_str": "0001782303",
+  "name": "BOUNDLESS BIO, INC.",
+  "ticker": "BOLD"
+ },
+ "SEC_0001835830-24-000022": {
+  "adsh": "0001835830-24-000022",
+  "cik_str": "0001835830",
+  "name": "KLAVIYO, INC.",
+  "ticker": "KVYO"
+ },
+ "SEC_0001628280-24-004372": {
+  "adsh": "0001628280-24-004372",
+  "cik_str": "0001048286",
+  "name": "MARRIOTT INTERNATIONAL INC /MD/",
+  "ticker": "MAR"
+ },
+ "SEC_0001870940-24-000005": {
+  "adsh": "0001870940-24-000005",
+  "cik_str": "0001870940",
+  "name": "AIRSCULPT TECHNOLOGIES, INC.",
+  "ticker": "AIRS"
+ },
+ "SEC_0001628280-25-008390": {
+  "adsh": "0001628280-25-008390",
+  "cik_str": "0001848416",
+  "name": "VERANO HOLDINGS CORP.",
+  "ticker": "VRNO"
+ },
+ "SEC_0001665918-24-000014": {
+  "adsh": "0001665918-24-000014",
+  "cik_str": "0001665918",
+  "name": "US FOODS HOLDING CORP.",
+  "ticker": "USFD"
+ },
+ "SEC_0000950170-25-029100": {
+  "adsh": "0000950170-25-029100",
+  "cik_str": "0001845257",
+  "name": "LIFESTANCE HEALTH GROUP, INC.",
+  "ticker": "LFST"
+ },
+ "SEC_0001558370-24-003250": {
+  "adsh": "0001558370-24-003250",
+  "cik_str": "0001526119",
+  "name": "VERASTEM, INC.",
+  "ticker": "VSTM"
+ },
+ "SEC_0001637459-25-000011": {
+  "adsh": "0001637459-25-000011",
+  "cik_str": "0001637459",
+  "name": "KRAFT HEINZ CO",
+  "ticker": "KHC"
+ },
+ "SEC_0001558370-24-001369": {
+  "adsh": "0001558370-24-001369",
+  "cik_str": "0000075252",
+  "name": "OWENS & MINOR INC/VA/",
+  "ticker": "ACCH"
+ },
+ "SEC_0000317540-24-000009": {
+  "adsh": "0000317540-24-000009",
+  "cik_str": "0000317540",
+  "name": "COCA-COLA CONSOLIDATED, INC.",
+  "ticker": "COKE"
+ },
+ "SEC_0000092122-24-000009": {
+  "adsh": "0000092122-24-000009",
+  "cik_str": "0000092122",
+  "name": "SOUTHERN CO",
+  "ticker": "SOJE"
+ },
+ "SEC_0000950170-25-029514": {
+  "adsh": "0000950170-25-029514",
+  "cik_str": "0001744659",
+  "name": "AKERO THERAPEUTICS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001171843-24-001380": {
+  "adsh": "0001171843-24-001380",
+  "cik_str": "0000898437",
+  "name": "ANIKA THERAPEUTICS, INC.",
+  "ticker": "ANIK"
+ },
+ "SEC_0000950170-25-029511": {
+  "adsh": "0000950170-25-029511",
+  "cik_str": "0000105319",
+  "name": "WW INTERNATIONAL, INC.",
+  "ticker": "WW"
+ },
+ "SEC_0000950170-24-021160": {
+  "adsh": "0000950170-24-021160",
+  "cik_str": "0001851194",
+  "name": "VENTYX BIOSCIENCES, INC.",
+  "ticker": ""
+ },
+ "SEC_0001437749-24-006588": {
+  "adsh": "0001437749-24-006588",
+  "cik_str": "0001120370",
+  "name": "BROADWIND, INC.",
+  "ticker": "BWEN"
+ },
+ "SEC_0000950170-24-012322": {
+  "adsh": "0000950170-24-012322",
+  "cik_str": "0001607678",
+  "name": "VIKING THERAPEUTICS, INC.",
+  "ticker": "VKTX"
+ },
+ "SEC_0001628280-25-007725": {
+  "adsh": "0001628280-25-007725",
+  "cik_str": "0001811210",
+  "name": "LUCID GROUP, INC.",
+  "ticker": "LCID"
+ },
+ "SEC_0001792044-25-000008": {
+  "adsh": "0001792044-25-000008",
+  "cik_str": "0001792044",
+  "name": "VIATRIS INC",
+  "ticker": "VTRS"
+ },
+ "SEC_0001866581-24-000038": {
+  "adsh": "0001866581-24-000038",
+  "cik_str": "0001866581",
+  "name": "DUTCH BROS INC.",
+  "ticker": "BROS"
+ },
+ "SEC_0001410578-25-000195": {
+  "adsh": "0001410578-25-000195",
+  "cik_str": "0000887596",
+  "name": "CHEESECAKE FACTORY INC",
+  "ticker": "CAKE"
+ },
+ "SEC_0001803737-24-000041": {
+  "adsh": "0001803737-24-000041",
+  "cik_str": "0001803737",
+  "name": "ENHABIT, INC.",
+  "ticker": ""
+ },
+ "SEC_0001130310-24-000010": {
+  "adsh": "0001130310-24-000010",
+  "cik_str": "0001130310",
+  "name": "CENTERPOINT ENERGY INC",
+  "ticker": "CNP"
+ },
+ "SEC_0001558370-25-001397": {
+  "adsh": "0001558370-25-001397",
+  "cik_str": "0001361538",
+  "name": "PRIMORIS SERVICES CORP",
+  "ticker": "PRIM"
+ },
+ "SEC_0001000623-24-000009": {
+  "adsh": "0001000623-24-000009",
+  "cik_str": "0001000623",
+  "name": "MATIV HOLDINGS, INC.",
+  "ticker": "MATV"
+ },
+ "SEC_0001437749-25-009524": {
+  "adsh": "0001437749-25-009524",
+  "cik_str": "0000864240",
+  "name": "SYPRIS SOLUTIONS INC",
+  "ticker": "SYPR"
+ },
+ "SEC_0000950170-25-026874": {
+  "adsh": "0000950170-25-026874",
+  "cik_str": "0000788784",
+  "name": "PUBLIC SERVICE ENTERPRISE GROUP INC",
+  "ticker": "PEG"
+ },
+ "SEC_0000950170-24-021094": {
+  "adsh": "0000950170-24-021094",
+  "cik_str": "0001422143",
+  "name": "KURA ONCOLOGY, INC.",
+  "ticker": "KURA"
+ },
+ "SEC_0001459839-24-000014": {
+  "adsh": "0001459839-24-000014",
+  "cik_str": "0001459839",
+  "name": "SI-BONE, INC.",
+  "ticker": "SIBN"
+ },
+ "SEC_0000764180-24-000018": {
+  "adsh": "0000764180-24-000018",
+  "cik_str": "0000764180",
+  "name": "ALTRIA GROUP, INC.",
+  "ticker": "MO"
+ },
+ "SEC_0000950170-25-022560": {
+  "adsh": "0000950170-25-022560",
+  "cik_str": "0001021635",
+  "name": "OGE ENERGY CORP.",
+  "ticker": "OGE"
+ },
+ "SEC_0000018926-25-000010": {
+  "adsh": "0000018926-25-000010",
+  "cik_str": "0000018926",
+  "name": "LUMEN TECHNOLOGIES, INC.",
+  "ticker": "LUMN"
+ },
+ "SEC_0000950170-25-041974": {
+  "adsh": "0000950170-25-041974",
+  "cik_str": "0001394056",
+  "name": "ONE STOP SYSTEMS, INC.",
+  "ticker": "OSS"
+ },
+ "SEC_0001749723-25-000029": {
+  "adsh": "0001749723-25-000029",
+  "cik_str": "0001749723",
+  "name": "NEW FORTRESS ENERGY INC.",
+  "ticker": "NFEGP"
+ },
+ "SEC_0001558370-24-003941": {
+  "adsh": "0001558370-24-003941",
+  "cik_str": "0001403568",
+  "name": "ULTA BEAUTY, INC.",
+  "ticker": "ULTA"
+ },
+ "SEC_0001120970-24-000014": {
+  "adsh": "0001120970-24-000014",
+  "cik_str": "0001120970",
+  "name": "COMSTOCK INC.",
+  "ticker": "LODE"
+ },
+ "SEC_0001552800-25-000003": {
+  "adsh": "0001552800-25-000003",
+  "cik_str": "0001552800",
+  "name": "TILE SHOP HOLDINGS, INC.",
+  "ticker": "TTSH"
+ },
+ "SEC_0001628280-25-008747": {
+  "adsh": "0001628280-25-008747",
+  "cik_str": "0001664703",
+  "name": "BLOOM ENERGY CORP",
+  "ticker": "BE"
+ },
+ "SEC_0000950170-25-030913": {
+  "adsh": "0000950170-25-030913",
+  "cik_str": "0001478320",
+  "name": "ADAPTIVE BIOTECHNOLOGIES CORP",
+  "ticker": "ADPT"
+ },
+ "SEC_0001820872-24-000005": {
+  "adsh": "0001820872-24-000005",
+  "cik_str": "0001820872",
+  "name": "GLOBAL BUSINESS TRAVEL GROUP, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-027500": {
+  "adsh": "0000950170-24-027500",
+  "cik_str": "0001484565",
+  "name": "SOLENO THERAPEUTICS INC",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-036161": {
+  "adsh": "0000950170-24-036161",
+  "cik_str": "0001923840",
+  "name": "THIRD HARMONIC BIO, INC.",
+  "ticker": ""
+ },
+ "SEC_0001739942-24-000020": {
+  "adsh": "0001739942-24-000020",
+  "cik_str": "0001739942",
+  "name": "SOLARWINDS CORP",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-029298": {
+  "adsh": "0000950170-24-029298",
+  "cik_str": "0001796280",
+  "name": "ORIC PHARMACEUTICALS, INC.",
+  "ticker": "ORIC"
+ },
+ "SEC_0001628280-25-004187": {
+  "adsh": "0001628280-25-004187",
+  "cik_str": "0001361113",
+  "name": "VARONIS SYSTEMS INC",
+  "ticker": "VRNS"
+ },
+ "SEC_0001750155-25-000006": {
+  "adsh": "0001750155-25-000006",
+  "cik_str": "0001750155",
+  "name": "CHARLOTTE'S WEB HOLDINGS, INC.",
+  "ticker": "CWBHF"
+ },
+ "SEC_0001628280-24-006850": {
+  "adsh": "0001628280-24-006850",
+  "cik_str": "0000310158",
+  "name": "MERCK & CO., INC.",
+  "ticker": "MRK"
+ },
+ "SEC_0000950170-25-034183": {
+  "adsh": "0000950170-25-034183",
+  "cik_str": "0001783183",
+  "name": "PHATHOM PHARMACEUTICALS, INC.",
+  "ticker": "PHAT"
+ },
+ "SEC_0001096906-25-000346": {
+  "adsh": "0001096906-25-000346",
+  "cik_str": "0001391135",
+  "name": "LFTD PARTNERS INC.",
+  "ticker": "LIFD"
+ },
+ "SEC_0001558370-24-002625": {
+  "adsh": "0001558370-24-002625",
+  "cik_str": "0000924822",
+  "name": "MILLER INDUSTRIES INC /TN/",
+  "ticker": "MLR"
+ },
+ "SEC_0001558370-24-002192": {
+  "adsh": "0001558370-24-002192",
+  "cik_str": "0001806837",
+  "name": "VERTEX, INC.",
+  "ticker": "VERX"
+ },
+ "SEC_0001199835-25-000089": {
+  "adsh": "0001199835-25-000089",
+  "cik_str": "0000838875",
+  "name": "WILLAMETTE VALLEY VINEYARDS INC",
+  "ticker": "WVVIP"
+ },
+ "SEC_0000950170-25-038714": {
+  "adsh": "0000950170-25-038714",
+  "cik_str": "0001015739",
+  "name": "AWARE INC /MA/",
+  "ticker": "AWRE"
+ },
+ "SEC_0001601830-25-000035": {
+  "adsh": "0001601830-25-000035",
+  "cik_str": "0001601830",
+  "name": "RECURSION PHARMACEUTICALS, INC.",
+  "ticker": "RXRX"
+ },
+ "SEC_0001043509-25-000003": {
+  "adsh": "0001043509-25-000003",
+  "cik_str": "0001043509",
+  "name": "SONIC AUTOMOTIVE INC",
+  "ticker": "SAH"
+ },
+ "SEC_0001558370-24-003790": {
+  "adsh": "0001558370-24-003790",
+  "cik_str": "0001761510",
+  "name": "TILT HOLDINGS INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-027934": {
+  "adsh": "0000950170-25-027934",
+  "cik_str": "0001285550",
+  "name": "CLEARPOINT NEURO, INC.",
+  "ticker": "CLPT"
+ },
+ "SEC_0001639691-24-000021": {
+  "adsh": "0001639691-24-000021",
+  "cik_str": "0001639691",
+  "name": "LIVANOVA PLC",
+  "ticker": "LIVN"
+ },
+ "SEC_0001171843-25-001486": {
+  "adsh": "0001171843-25-001486",
+  "cik_str": "0000898437",
+  "name": "ANIKA THERAPEUTICS, INC.",
+  "ticker": "ANIK"
+ },
+ "SEC_0000728391-24-000010": {
+  "adsh": "0000728391-24-000010",
+  "cik_str": "0000728391",
+  "name": "IPALCO ENTERPRISES, INC.",
+  "ticker": ""
+ },
+ "SEC_0001628280-24-006144": {
+  "adsh": "0001628280-24-006144",
+  "cik_str": "0001662579",
+  "name": "C4 THERAPEUTICS, INC.",
+  "ticker": "CCCC"
+ },
+ "SEC_0001200375-24-000009": {
+  "adsh": "0001200375-24-000009",
+  "cik_str": "0001200375",
+  "name": "CODEXIS, INC.",
+  "ticker": "CDXS"
+ },
+ "SEC_0001628280-25-009481": {
+  "adsh": "0001628280-25-009481",
+  "cik_str": "0000790526",
+  "name": "RADNET, INC.",
+  "ticker": "RDNT"
+ },
+ "SEC_0000040533-25-000008": {
+  "adsh": "0000040533-25-000008",
+  "cik_str": "0000040533",
+  "name": "GENERAL DYNAMICS CORP",
+  "ticker": "GD"
+ },
+ "SEC_0001628280-24-007209": {
+  "adsh": "0001628280-24-007209",
+  "cik_str": "0001811210",
+  "name": "LUCID GROUP, INC.",
+  "ticker": "LCID"
+ },
+ "SEC_0000950170-25-040759": {
+  "adsh": "0000950170-25-040759",
+  "cik_str": "0001703647",
+  "name": "KORRO BIO, INC.",
+  "ticker": "KRRO"
+ },
+ "SEC_0000950170-25-030138": {
+  "adsh": "0000950170-25-030138",
+  "cik_str": "0000862692",
+  "name": "CRYO CELL INTERNATIONAL INC",
+  "ticker": "CCEL"
+ },
+ "SEC_0001628280-25-014738": {
+  "adsh": "0001628280-25-014738",
+  "cik_str": "0001776909",
+  "name": "CURIOSITYSTREAM INC.",
+  "ticker": "CURI"
+ },
+ "SEC_0001799208-25-000012": {
+  "adsh": "0001799208-25-000012",
+  "cik_str": "0001799208",
+  "name": "DUN & BRADSTREET HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000082811-24-000035": {
+  "adsh": "0000082811-24-000035",
+  "cik_str": "0000082811",
+  "name": "REGAL REXNORD CORP",
+  "ticker": "RRX"
+ },
+ "SEC_0000950170-25-033086": {
+  "adsh": "0000950170-25-033086",
+  "cik_str": "0001837014",
+  "name": "SMARTRENT, INC.",
+  "ticker": "SMRT"
+ },
+ "SEC_0000832428-24-000015": {
+  "adsh": "0000832428-24-000015",
+  "cik_str": "0000832428",
+  "name": "E.W. SCRIPPS CO",
+  "ticker": "SSP"
+ },
+ "SEC_0001628280-25-014344": {
+  "adsh": "0001628280-25-014344",
+  "cik_str": "0001653482",
+  "name": "GITLAB INC.",
+  "ticker": "GTLB"
+ },
+ "SEC_0001764046-25-000011": {
+  "adsh": "0001764046-25-000011",
+  "cik_str": "0001764046",
+  "name": "CLARIVATE PLC",
+  "ticker": "CLVT"
+ },
+ "SEC_0001326190-25-000015": {
+  "adsh": "0001326190-25-000015",
+  "cik_str": "0001326190",
+  "name": "ALTIMMUNE, INC.",
+  "ticker": "ALT"
+ },
+ "SEC_0000060667-25-000049": {
+  "adsh": "0000060667-25-000049",
+  "cik_str": "0000060667",
+  "name": "LOWES COMPANIES INC",
+  "ticker": "LOW"
+ },
+ "SEC_0001818383-25-000022": {
+  "adsh": "0001818383-25-000022",
+  "cik_str": "0001818383",
+  "name": "MEDIAALPHA, INC.",
+  "ticker": "MAX"
+ },
+ "SEC_0000077476-24-000008": {
+  "adsh": "0000077476-24-000008",
+  "cik_str": "0000077476",
+  "name": "PEPSICO INC",
+  "ticker": "PEP"
+ },
+ "SEC_0000950170-24-019362": {
+  "adsh": "0000950170-24-019362",
+  "cik_str": "0001803696",
+  "name": "ADEIA INC.",
+  "ticker": "ADEA"
+ },
+ "SEC_0000088121-24-000025": {
+  "adsh": "0000088121-24-000025",
+  "cik_str": "0000088121",
+  "name": "SEABOARD CORP /DE/",
+  "ticker": "SEB"
+ },
+ "SEC_0001628280-25-005905": {
+  "adsh": "0001628280-25-005905",
+  "cik_str": "0001674101",
+  "name": "VERTIV HOLDINGS CO",
+  "ticker": "VRT"
+ },
+ "SEC_0001437749-24-006115": {
+  "adsh": "0001437749-24-006115",
+  "cik_str": "0001438231",
+  "name": "DIGIMARC CORP",
+  "ticker": ""
+ },
+ "SEC_0001654954-24-002423": {
+  "adsh": "0001654954-24-002423",
+  "cik_str": "0000829323",
+  "name": "INUVO, INC.",
+  "ticker": "INUV"
+ },
+ "SEC_0001628280-25-008642": {
+  "adsh": "0001628280-25-008642",
+  "cik_str": "0001721947",
+  "name": "JAMF HOLDING CORP.",
+  "ticker": ""
+ },
+ "SEC_0001481792-25-000010": {
+  "adsh": "0001481792-25-000010",
+  "cik_str": "0001481792",
+  "name": "QUAD/GRAPHICS, INC.",
+  "ticker": "QUAD"
+ },
+ "SEC_0000950170-25-017077": {
+  "adsh": "0000950170-25-017077",
+  "cik_str": "0001114995",
+  "name": "IMPINJ INC",
+  "ticker": "PI"
+ },
+ "SEC_0001463101-25-000024": {
+  "adsh": "0001463101-25-000024",
+  "cik_str": "0001463101",
+  "name": "ENPHASE ENERGY, INC.",
+  "ticker": "ENPH"
+ },
+ "SEC_0001559053-25-000009": {
+  "adsh": "0001559053-25-000009",
+  "cik_str": "0001559053",
+  "name": "PROTHENA CORP PUBLIC LTD CO",
+  "ticker": "PRTA"
+ },
+ "SEC_0001558370-24-004247": {
+  "adsh": "0001558370-24-004247",
+  "cik_str": "0001472012",
+  "name": "IMMUNOME INC.",
+  "ticker": "IMNM"
+ },
+ "SEC_0001219601-24-000009": {
+  "adsh": "0001219601-24-000009",
+  "cik_str": "0001219601",
+  "name": "CROWN HOLDINGS, INC.",
+  "ticker": "CCK"
+ },
+ "SEC_0001159036-24-000008": {
+  "adsh": "0001159036-24-000008",
+  "cik_str": "0001159036",
+  "name": "HALOZYME THERAPEUTICS, INC.",
+  "ticker": "HALO"
+ },
+ "SEC_0000277948-24-000010": {
+  "adsh": "0000277948-24-000010",
+  "cik_str": "0000277948",
+  "name": "CSX CORP",
+  "ticker": "CSX"
+ },
+ "SEC_0000950170-25-024813": {
+  "adsh": "0000950170-25-024813",
+  "cik_str": "0000718937",
+  "name": "STAAR SURGICAL CO",
+  "ticker": "STAA"
+ },
+ "SEC_0000768899-25-000043": {
+  "adsh": "0000768899-25-000043",
+  "cik_str": "0000768899",
+  "name": "TRUEBLUE, INC.",
+  "ticker": "TBI"
+ },
+ "SEC_0001140361-24-016452": {
+  "adsh": "0001140361-24-016452",
+  "cik_str": "0001133416",
+  "name": "GALECTIN THERAPEUTICS INC",
+  "ticker": "GALT"
+ },
+ "SEC_0000950170-25-044516": {
+  "adsh": "0000950170-25-044516",
+  "cik_str": "0001674632",
+  "name": "BETA BIONICS, INC.",
+  "ticker": "BBNX"
+ },
+ "SEC_0001031203-25-000013": {
+  "adsh": "0001031203-25-000013",
+  "cik_str": "0001031203",
+  "name": "GROUP 1 AUTOMOTIVE INC",
+  "ticker": "GPI"
+ },
+ "SEC_0000950170-25-047712": {
+  "adsh": "0000950170-25-047712",
+  "cik_str": "0001824893",
+  "name": "SURROZEN, INC./DE",
+  "ticker": "SRZN"
+ },
+ "SEC_0001065059-25-000006": {
+  "adsh": "0001065059-25-000006",
+  "cik_str": "0001065059",
+  "name": "CENTRUS ENERGY CORP",
+  "ticker": "LEU"
+ },
+ "SEC_0001104659-24-026792": {
+  "adsh": "0001104659-24-026792",
+  "cik_str": "0001910139",
+  "name": "MOBILEYE GLOBAL INC.",
+  "ticker": "MBLY"
+ },
+ "SEC_0001792044-24-000008": {
+  "adsh": "0001792044-24-000008",
+  "cik_str": "0001792044",
+  "name": "VIATRIS INC",
+  "ticker": "VTRS"
+ },
+ "SEC_0001628280-25-008724": {
+  "adsh": "0001628280-25-008724",
+  "cik_str": "0001819994",
+  "name": "ROCKET LAB USA, INC.",
+  "ticker": "RKLB"
+ },
+ "SEC_0001552033-25-000015": {
+  "adsh": "0001552033-25-000015",
+  "cik_str": "0001552033",
+  "name": "TRANSUNION",
+  "ticker": "TRU"
+ },
+ "SEC_0000950170-25-030151": {
+  "adsh": "0000950170-25-030151",
+  "cik_str": "0001830043",
+  "name": "BUMBLE INC.",
+  "ticker": "BMBL"
+ },
+ "SEC_0000070318-24-000016": {
+  "adsh": "0000070318-24-000016",
+  "cik_str": "0000070318",
+  "name": "TENET HEALTHCARE CORP",
+  "ticker": "THC"
+ },
+ "SEC_0001062231-25-000008": {
+  "adsh": "0001062231-25-000008",
+  "cik_str": "0001062231",
+  "name": "AMERICAN AXLE & MANUFACTURING HOLDINGS INC",
+  "ticker": "DCH"
+ },
+ "SEC_0000950170-24-029191": {
+  "adsh": "0000950170-24-029191",
+  "cik_str": "0001501989",
+  "name": "CYTOMX THERAPEUTICS, INC.",
+  "ticker": "CTMX"
+ },
+ "SEC_0000950170-24-015145": {
+  "adsh": "0000950170-24-015145",
+  "cik_str": "0001021860",
+  "name": "NOV INC.",
+  "ticker": "NOV"
+ },
+ "SEC_0001590750-25-000004": {
+  "adsh": "0001590750-25-000004",
+  "cik_str": "0001590750",
+  "name": "VIRIDIAN THERAPEUTICS, INC.DE",
+  "ticker": "VRDN"
+ },
+ "SEC_0000927066-25-000012": {
+  "adsh": "0000927066-25-000012",
+  "cik_str": "0000927066",
+  "name": "DAVITA INC.",
+  "ticker": "DVA"
+ },
+ "SEC_0000950170-25-026681": {
+  "adsh": "0000950170-25-026681",
+  "cik_str": "0001111485",
+  "name": "RXSIGHT, INC.",
+  "ticker": "RXST"
+ },
+ "SEC_0000950170-24-021415": {
+  "adsh": "0000950170-24-021415",
+  "cik_str": "0001743759",
+  "name": "CORSAIR GAMING, INC.",
+  "ticker": "CRSR"
+ },
+ "SEC_0000006201-24-000010": {
+  "adsh": "0000006201-24-000010",
+  "cik_str": "0000006201",
+  "name": "AMERICAN AIRLINES GROUP INC.",
+  "ticker": "AAL"
+ },
+ "SEC_0000950170-25-030849": {
+  "adsh": "0000950170-25-030849",
+  "cik_str": "0001528115",
+  "name": "ANNEXON, INC.",
+  "ticker": "ANNX"
+ },
+ "SEC_0001558370-24-003706": {
+  "adsh": "0001558370-24-003706",
+  "cik_str": "0000921114",
+  "name": "ARMATA PHARMACEUTICALS, INC.",
+  "ticker": "ARMP"
+ },
+ "SEC_0001827506-25-000027": {
+  "adsh": "0001827506-25-000027",
+  "cik_str": "0001827506",
+  "name": "TOURMALINE BIO, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-036624": {
+  "adsh": "0000950170-24-036624",
+  "cik_str": "0001850902",
+  "name": "ALPHA TEKNOVA, INC.",
+  "ticker": "TKNO"
+ },
+ "SEC_0000917520-24-000022": {
+  "adsh": "0000917520-24-000022",
+  "cik_str": "0000917520",
+  "name": "INTEGRA LIFESCIENCES HOLDINGS CORP",
+  "ticker": "IART"
+ },
+ "SEC_0001767042-25-000010": {
+  "adsh": "0001767042-25-000010",
+  "cik_str": "0001767042",
+  "name": "KODIAK GAS SERVICES, INC.",
+  "ticker": "KGS"
+ },
+ "SEC_0001477720-25-000045": {
+  "adsh": "0001477720-25-000045",
+  "cik_str": "0001477720",
+  "name": "ASANA, INC.",
+  "ticker": "ASAN"
+ },
+ "SEC_0001425450-25-000015": {
+  "adsh": "0001425450-25-000015",
+  "cik_str": "0001425450",
+  "name": "ORTHOPEDIATRICS CORP",
+  "ticker": "KIDS"
+ },
+ "SEC_0001794515-24-000016": {
+  "adsh": "0001794515-24-000016",
+  "cik_str": "0001794515",
+  "name": "ZOOMINFO TECHNOLOGIES INC.",
+  "ticker": "GTM"
+ },
+ "SEC_0001628280-25-015702": {
+  "adsh": "0001628280-25-015702",
+  "cik_str": "0001772720",
+  "name": "SPRUCE POWER HOLDING CORP",
+  "ticker": "SPRU"
+ },
+ "SEC_0001712184-25-000031": {
+  "adsh": "0001712184-25-000031",
+  "cik_str": "0001712184",
+  "name": "LIBERTY LATIN AMERICA LTD.",
+  "ticker": "LILAP"
+ },
+ "SEC_0001096906-25-000352": {
+  "adsh": "0001096906-25-000352",
+  "cik_str": "0001812447",
+  "name": "SKY QUARRY INC.",
+  "ticker": "SKYQ"
+ },
+ "SEC_0001628280-24-007948": {
+  "adsh": "0001628280-24-007948",
+  "cik_str": "0001213037",
+  "name": "CARDIFF ONCOLOGY, INC.",
+  "ticker": "CRDF"
+ },
+ "SEC_0001477294-24-000020": {
+  "adsh": "0001477294-24-000020",
+  "cik_str": "0001477294",
+  "name": "SENSATA TECHNOLOGIES HOLDING PLC",
+  "ticker": "ST"
+ },
+ "SEC_0001493152-24-009759": {
+  "adsh": "0001493152-24-009759",
+  "cik_str": "0001799332",
+  "name": "GAN LTD",
+  "ticker": ""
+ },
+ "SEC_0001004980-24-000014": {
+  "adsh": "0001004980-24-000014",
+  "cik_str": "0001004980",
+  "name": "PG&E CORP",
+  "ticker": "PCG-PX"
+ },
+ "SEC_0000008818-24-000003": {
+  "adsh": "0000008818-24-000003",
+  "cik_str": "0000008818",
+  "name": "AVERY DENNISON CORP",
+  "ticker": "AVY"
+ },
+ "SEC_0000078890-25-000059": {
+  "adsh": "0000078890-25-000059",
+  "cik_str": "0000078890",
+  "name": "BRINKS CO",
+  "ticker": "BCO"
+ },
+ "SEC_0001558370-25-000943": {
+  "adsh": "0001558370-25-000943",
+  "cik_str": "0000793733",
+  "name": "SKYWEST INC",
+  "ticker": "SKYW"
+ },
+ "SEC_0001588978-25-000007": {
+  "adsh": "0001588978-25-000007",
+  "cik_str": "0001588978",
+  "name": "PROCEPT BIOROBOTICS CORP",
+  "ticker": "PRCT"
+ },
+ "SEC_0001043337-24-000007": {
+  "adsh": "0001043337-24-000007",
+  "cik_str": "0001043337",
+  "name": "STONERIDGE INC",
+  "ticker": "SRI"
+ },
+ "SEC_0000950170-25-044864": {
+  "adsh": "0000950170-25-044864",
+  "cik_str": "0000018498",
+  "name": "GENESCO INC",
+  "ticker": "GCO"
+ },
+ "SEC_0001317630-24-000005": {
+  "adsh": "0001317630-24-000005",
+  "cik_str": "0001317630",
+  "name": "ITC HOLDINGS CORP.",
+  "ticker": ""
+ },
+ "SEC_0001628280-24-013376": {
+  "adsh": "0001628280-24-013376",
+  "cik_str": "0001043000",
+  "name": "SONIDA SENIOR LIVING, INC.",
+  "ticker": "SNDA"
+ },
+ "SEC_0000003570-25-000033": {
+  "adsh": "0000003570-25-000033",
+  "cik_str": "0000003570",
+  "name": "CHENIERE ENERGY INC",
+  "ticker": "LNG"
+ },
+ "SEC_0001193125-24-081194": {
+  "adsh": "0001193125-24-081194",
+  "cik_str": "0001893219",
+  "name": "ATLANTIC COASTAL ACQUISITION CORP. II",
+  "ticker": "ABPWW"
+ },
+ "SEC_0001628280-25-005486": {
+  "adsh": "0001628280-25-005486",
+  "cik_str": "0001702780",
+  "name": "ALTICE USA, INC.",
+  "ticker": "OPTU"
+ },
+ "SEC_0000950170-24-028034": {
+  "adsh": "0000950170-24-028034",
+  "cik_str": "0001642453",
+  "name": "DASEKE, INC.",
+  "ticker": ""
+ },
+ "SEC_0000072741-25-000007": {
+  "adsh": "0000072741-25-000007",
+  "cik_str": "0000072741",
+  "name": "EVERSOURCE ENERGY",
+  "ticker": "ES"
+ },
+ "SEC_0001546417-24-000037": {
+  "adsh": "0001546417-24-000037",
+  "cik_str": "0001546417",
+  "name": "BLOOMIN' BRANDS, INC.",
+  "ticker": "BLMN"
+ },
+ "SEC_0001122976-25-000008": {
+  "adsh": "0001122976-25-000008",
+  "cik_str": "0001122976",
+  "name": "AVIENT CORP",
+  "ticker": "AVNT"
+ },
+ "SEC_0000950170-25-040771": {
+  "adsh": "0000950170-25-040771",
+  "cik_str": "0001782223",
+  "name": "PYXIS ONCOLOGY, INC.",
+  "ticker": "PYXS"
+ },
+ "SEC_0000950170-25-029086": {
+  "adsh": "0000950170-25-029086",
+  "cik_str": "0001861795",
+  "name": "DEFINITIVE HEALTHCARE CORP.",
+  "ticker": "DH"
+ },
+ "SEC_0001576885-25-000049": {
+  "adsh": "0001576885-25-000049",
+  "cik_str": "0001576885",
+  "name": "ACUMEN PHARMACEUTICALS, INC.",
+  "ticker": "ABOS"
+ },
+ "SEC_0001558370-24-001857": {
+  "adsh": "0001558370-24-001857",
+  "cik_str": "0001326200",
+  "name": "GENCO SHIPPING & TRADING LTD",
+  "ticker": "GNK"
+ },
+ "SEC_0000863110-25-000020": {
+  "adsh": "0000863110-25-000020",
+  "cik_str": "0000863110",
+  "name": "ARTESIAN RESOURCES CORP",
+  "ticker": "ARTNB"
+ },
+ "SEC_0001089819-24-000006": {
+  "adsh": "0001089819-24-000006",
+  "cik_str": "0001089819",
+  "name": "CLECO CORPORATE HOLDINGS LLC",
+  "ticker": ""
+ },
+ "SEC_0000883569-24-000007": {
+  "adsh": "0000883569-24-000007",
+  "cik_str": "0000883569",
+  "name": "FOSSIL GROUP, INC.",
+  "ticker": "FOSL"
+ },
+ "SEC_0001662991-25-000041": {
+  "adsh": "0001662991-25-000041",
+  "cik_str": "0001662991",
+  "name": "SEZZLE INC.",
+  "ticker": "SEZL"
+ },
+ "SEC_0001819848-24-000125": {
+  "adsh": "0001819848-24-000125",
+  "cik_str": "0001819848",
+  "name": "JOBY AVIATION, INC.",
+  "ticker": "JOBY"
+ },
+ "SEC_0001705110-24-000012": {
+  "adsh": "0001705110-24-000012",
+  "cik_str": "0001705110",
+  "name": "ANGI INC.",
+  "ticker": "ANGI"
+ },
+ "SEC_0001041061-25-000013": {
+  "adsh": "0001041061-25-000013",
+  "cik_str": "0001041061",
+  "name": "YUM BRANDS INC",
+  "ticker": "YUM"
+ },
+ "SEC_0001628280-25-012927": {
+  "adsh": "0001628280-25-012927",
+  "cik_str": "0001712463",
+  "name": "RANPAK HOLDINGS CORP.",
+  "ticker": "PACK"
+ },
+ "SEC_0000027904-25-000004": {
+  "adsh": "0000027904-25-000004",
+  "cik_str": "0000027904",
+  "name": "DELTA AIR LINES, INC.",
+  "ticker": "DAL"
+ },
+ "SEC_0001992243-24-000066": {
+  "adsh": "0001992243-24-000066",
+  "cik_str": "0001992243",
+  "name": "FREYR BATTERY, INC. /DE/",
+  "ticker": "TE"
+ },
+ "SEC_0000950170-25-044350": {
+  "adsh": "0000950170-25-044350",
+  "cik_str": "0001768446",
+  "name": "CLIMB BIO, INC.",
+  "ticker": "CLYM"
+ },
+ "SEC_0000950170-25-037939": {
+  "adsh": "0000950170-25-037939",
+  "cik_str": "0002025410",
+  "name": "STANDARDAERO, INC.",
+  "ticker": "SARO"
+ },
+ "SEC_0001558370-24-004134": {
+  "adsh": "0001558370-24-004134",
+  "cik_str": "0001160791",
+  "name": "GOLD RESOURCE CORP",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-027594": {
+  "adsh": "0000950170-24-027594",
+  "cik_str": "0001673772",
+  "name": "RAPT THERAPEUTICS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001703057-24-000019": {
+  "adsh": "0001703057-24-000019",
+  "cik_str": "0001703057",
+  "name": "ABCELLERA BIOLOGICS INC.",
+  "ticker": "ABCL"
+ },
+ "SEC_0001558370-25-001801": {
+  "adsh": "0001558370-25-001801",
+  "cik_str": "0001267565",
+  "name": "COLLEGIUM PHARMACEUTICAL, INC",
+  "ticker": "COLL"
+ },
+ "SEC_0001043277-25-000012": {
+  "adsh": "0001043277-25-000012",
+  "cik_str": "0001043277",
+  "name": "C. H. ROBINSON WORLDWIDE, INC.",
+  "ticker": "CHRW"
+ },
+ "SEC_0001558370-24-003309": {
+  "adsh": "0001558370-24-003309",
+  "cik_str": "0001735438",
+  "name": "MEIRAGTX HOLDINGS PLC",
+  "ticker": "MGTX"
+ },
+ "SEC_0001334978-24-000006": {
+  "adsh": "0001334978-24-000006",
+  "cik_str": "0001334978",
+  "name": "CLEAR CHANNEL OUTDOOR HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001558370-24-000973": {
+  "adsh": "0001558370-24-000973",
+  "cik_str": "0001163739",
+  "name": "NABORS INDUSTRIES LTD",
+  "ticker": "NBR"
+ },
+ "SEC_0001558370-25-001999": {
+  "adsh": "0001558370-25-001999",
+  "cik_str": "0001868279",
+  "name": "ARRIVENT BIOPHARMA, INC.",
+  "ticker": "AVBP"
+ },
+ "SEC_0000784977-25-000012": {
+  "adsh": "0000784977-25-000012",
+  "cik_str": "0000784977",
+  "name": "PORTLAND GENERAL ELECTRIC CO /OR/",
+  "ticker": "POR"
+ },
+ "SEC_0001820721-25-000023": {
+  "adsh": "0001820721-25-000023",
+  "cik_str": "0001820721",
+  "name": "ARRAY TECHNOLOGIES, INC.",
+  "ticker": "ARRY"
+ },
+ "SEC_0000892553-24-000067": {
+  "adsh": "0000892553-24-000067",
+  "cik_str": "0000892553",
+  "name": "CHART INDUSTRIES INC",
+  "ticker": ""
+ },
+ "SEC_0000320017-25-000011": {
+  "adsh": "0000320017-25-000011",
+  "cik_str": "0000320017",
+  "name": "LISATA THERAPEUTICS, INC.",
+  "ticker": "LSTA"
+ },
+ "SEC_0001558370-25-003124": {
+  "adsh": "0001558370-25-003124",
+  "cik_str": "0001711933",
+  "name": "AKOYA BIOSCIENCES, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-024838": {
+  "adsh": "0000950170-25-024838",
+  "cik_str": "0000061986",
+  "name": "MANITOWOC CO INC",
+  "ticker": "MTW"
+ },
+ "SEC_0001558370-25-003372": {
+  "adsh": "0001558370-25-003372",
+  "cik_str": "0001526119",
+  "name": "VERASTEM, INC.",
+  "ticker": "VSTM"
+ },
+ "SEC_0000728391-25-000017": {
+  "adsh": "0000728391-25-000017",
+  "cik_str": "0000728391",
+  "name": "IPALCO ENTERPRISES, INC.",
+  "ticker": ""
+ },
+ "SEC_0001733998-24-000011": {
+  "adsh": "0001733998-24-000011",
+  "cik_str": "0001733998",
+  "name": "NORTHWEST NATURAL HOLDING CO",
+  "ticker": "NWN"
+ },
+ "SEC_0000950170-25-038770": {
+  "adsh": "0000950170-25-038770",
+  "cik_str": "0001590877",
+  "name": "REGENXBIO INC.",
+  "ticker": "RGNX"
+ },
+ "SEC_0001065088-25-000037": {
+  "adsh": "0001065088-25-000037",
+  "cik_str": "0001065088",
+  "name": "EBAY INC",
+  "ticker": "EBAY"
+ },
+ "SEC_0000950170-24-032089": {
+  "adsh": "0000950170-24-032089",
+  "cik_str": "0000926282",
+  "name": "ADTRAN HOLDINGS, INC.",
+  "ticker": "ADTN"
+ },
+ "SEC_0000922224-25-000009": {
+  "adsh": "0000922224-25-000009",
+  "cik_str": "0000922224",
+  "name": "PPL CORP",
+  "ticker": "PPLC"
+ },
+ "SEC_0000059440-24-000006": {
+  "adsh": "0000059440-24-000006",
+  "cik_str": "0000059440",
+  "name": "VECTOR GROUP LTD",
+  "ticker": ""
+ },
+ "SEC_0001558370-24-002188": {
+  "adsh": "0001558370-24-002188",
+  "cik_str": "0001722964",
+  "name": "Y-MABS THERAPEUTICS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001070412-25-000049": {
+  "adsh": "0001070412-25-000049",
+  "cik_str": "0001070412",
+  "name": "CNX RESOURCES CORP",
+  "ticker": "CNX"
+ },
+ "SEC_0001558370-25-001682": {
+  "adsh": "0001558370-25-001682",
+  "cik_str": "0001727196",
+  "name": "SCHOLAR ROCK HOLDING CORP",
+  "ticker": "SRRK"
+ },
+ "SEC_0002038118-25-000004": {
+  "adsh": "0002038118-25-000004",
+  "cik_str": "0002038118",
+  "name": "FIRSTENERGY TRANSMISSION, LLC",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-030855": {
+  "adsh": "0000950170-25-030855",
+  "cik_str": "0001720592",
+  "name": "REPAY HOLDINGS CORP",
+  "ticker": "RPAY"
+ },
+ "SEC_0001828536-24-000035": {
+  "adsh": "0001828536-24-000035",
+  "cik_str": "0001828536",
+  "name": "ENERGY VAULT HOLDINGS, INC.",
+  "ticker": "NRGV"
+ },
+ "SEC_0001709164-24-000011": {
+  "adsh": "0001709164-24-000011",
+  "cik_str": "0001709164",
+  "name": "HAMILTON BEACH BRANDS HOLDING CO",
+  "ticker": "HBB"
+ },
+ "SEC_0000749251-24-000006": {
+  "adsh": "0000749251-24-000006",
+  "cik_str": "0000749251",
+  "name": "GARTNER INC",
+  "ticker": "IT"
+ },
+ "SEC_0001558370-24-003666": {
+  "adsh": "0001558370-24-003666",
+  "cik_str": "0001408443",
+  "name": "MILESTONE PHARMACEUTICALS INC.",
+  "ticker": "MIST"
+ },
+ "SEC_0001058623-24-000025": {
+  "adsh": "0001058623-24-000025",
+  "cik_str": "0001058623",
+  "name": "CUMULUS MEDIA INC",
+  "ticker": ""
+ },
+ "SEC_0001835632-24-000009": {
+  "adsh": "0001835632-24-000009",
+  "cik_str": "0001835632",
+  "name": "MARVELL TECHNOLOGY, INC.",
+  "ticker": "MRVL"
+ },
+ "SEC_0000950170-24-031584": {
+  "adsh": "0000950170-24-031584",
+  "cik_str": "0001339970",
+  "name": "ATYR PHARMA INC",
+  "ticker": "ATYR"
+ },
+ "SEC_0001628280-24-012366": {
+  "adsh": "0001628280-24-012366",
+  "cik_str": "0001672688",
+  "name": "ABSCI CORP",
+  "ticker": "ABSI"
+ },
+ "SEC_0001581760-24-000006": {
+  "adsh": "0001581760-24-000006",
+  "cik_str": "0001581760",
+  "name": "LIFE360, INC.",
+  "ticker": "LIFX"
+ },
+ "SEC_0000950170-25-023852": {
+  "adsh": "0000950170-25-023852",
+  "cik_str": "0001034670",
+  "name": "AUTOLIV INC",
+  "ticker": "ALV"
+ },
+ "SEC_0001866581-25-000048": {
+  "adsh": "0001866581-25-000048",
+  "cik_str": "0001866581",
+  "name": "DUTCH BROS INC.",
+  "ticker": "BROS"
+ },
+ "SEC_0000950170-24-035762": {
+  "adsh": "0000950170-24-035762",
+  "cik_str": "0000716133",
+  "name": "CINCINNATI BELL INC",
+  "ticker": ""
+ },
+ "SEC_0001514416-25-000024": {
+  "adsh": "0001514416-25-000024",
+  "cik_str": "0001514416",
+  "name": "BANDWIDTH INC.",
+  "ticker": "BAND"
+ },
+ "SEC_0000950170-24-035912": {
+  "adsh": "0000950170-24-035912",
+  "cik_str": "0001623526",
+  "name": "STOKE THERAPEUTICS, INC.",
+  "ticker": "STOK"
+ },
+ "SEC_0001089063-25-000012": {
+  "adsh": "0001089063-25-000012",
+  "cik_str": "0001089063",
+  "name": "DICK'S SPORTING GOODS, INC.",
+  "ticker": "DKS"
+ },
+ "SEC_0000950170-24-018804": {
+  "adsh": "0000950170-24-018804",
+  "cik_str": "0001701732",
+  "name": "ALTAIR ENGINEERING INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-018066": {
+  "adsh": "0000950170-24-018066",
+  "cik_str": "0001637873",
+  "name": "ACV AUCTIONS INC.",
+  "ticker": ""
+ },
+ "SEC_0001628280-24-006393": {
+  "adsh": "0001628280-24-006393",
+  "cik_str": "0001437402",
+  "name": "ARDELYX, INC.",
+  "ticker": "ARDX"
+ },
+ "SEC_0001323885-24-000016": {
+  "adsh": "0001323885-24-000016",
+  "cik_str": "0001323885",
+  "name": "ATRICURE, INC.",
+  "ticker": "ATRC"
+ },
+ "SEC_0001437749-24-008085": {
+  "adsh": "0001437749-24-008085",
+  "cik_str": "0001814974",
+  "name": "BBX CAPITAL, INC.",
+  "ticker": "BBXIB"
+ },
+ "SEC_0001772695-24-000008": {
+  "adsh": "0001772695-24-000008",
+  "cik_str": "0001772695",
+  "name": "SUNNOVA ENERGY INTERNATIONAL INC.",
+  "ticker": ""
+ },
+ "SEC_0001628280-24-007971": {
+  "adsh": "0001628280-24-007971",
+  "cik_str": "0001743725",
+  "name": "GRID DYNAMICS HOLDINGS, INC.",
+  "ticker": "GDYN"
+ },
+ "SEC_0002042694-25-000003": {
+  "adsh": "0002042694-25-000003",
+  "cik_str": "0002042694",
+  "name": "PRIMO BRANDS CORP",
+  "ticker": "PRMB"
+ },
+ "SEC_0000950170-25-034597": {
+  "adsh": "0000950170-25-034597",
+  "cik_str": "0001496323",
+  "name": "IGM BIOSCIENCES, INC.",
+  "ticker": ""
+ },
+ "SEC_0001280776-24-000004": {
+  "adsh": "0001280776-24-000004",
+  "cik_str": "0001280776",
+  "name": "IMMUNIC, INC.",
+  "ticker": "IMUX"
+ },
+ "SEC_0000922224-24-000008": {
+  "adsh": "0000922224-24-000008",
+  "cik_str": "0000922224",
+  "name": "PPL CORP",
+  "ticker": "PPLC"
+ },
+ "SEC_0000950170-25-027899": {
+  "adsh": "0000950170-25-027899",
+  "cik_str": "0001013488",
+  "name": "BJS RESTAURANTS INC",
+  "ticker": "BJRI"
+ },
+ "SEC_0001609151-24-000021": {
+  "adsh": "0001609151-24-000021",
+  "cik_str": "0001609151",
+  "name": "WEAVE COMMUNICATIONS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-023337": {
+  "adsh": "0000950170-24-023337",
+  "cik_str": "0001527508",
+  "name": "PACTIV EVERGREEN INC.",
+  "ticker": ""
+ },
+ "SEC_0001751788-25-000012": {
+  "adsh": "0001751788-25-000012",
+  "cik_str": "0001751788",
+  "name": "DOW INC.",
+  "ticker": "DOW"
+ },
+ "SEC_0000950170-25-026115": {
+  "adsh": "0000950170-25-026115",
+  "cik_str": "0001622229",
+  "name": "COGENT BIOSCIENCES, INC.",
+  "ticker": "COGT"
+ },
+ "SEC_0000950170-25-031322": {
+  "adsh": "0000950170-25-031322",
+  "cik_str": "0001631574",
+  "name": "WAVE LIFE SCIENCES LTD.",
+  "ticker": "WVE"
+ },
+ "SEC_0001620533-25-000016": {
+  "adsh": "0001620533-25-000016",
+  "cik_str": "0001620533",
+  "name": "SHAKE SHACK INC.",
+  "ticker": "SHAK"
+ },
+ "SEC_0001789769-25-000017": {
+  "adsh": "0001789769-25-000017",
+  "cik_str": "0001789769",
+  "name": "INSTIL BIO, INC.",
+  "ticker": "TIL"
+ },
+ "SEC_0001803599-25-000022": {
+  "adsh": "0001803599-25-000022",
+  "cik_str": "0001803599",
+  "name": "CONCENTRIX CORP",
+  "ticker": "CNXC"
+ },
+ "SEC_0000915913-25-000026": {
+  "adsh": "0000915913-25-000026",
+  "cik_str": "0000915913",
+  "name": "ALBEMARLE CORP",
+  "ticker": "ALB-PA"
+ },
+ "SEC_0001410578-24-000226": {
+  "adsh": "0001410578-24-000226",
+  "cik_str": "0001682639",
+  "name": "EYENOVIA, INC.",
+  "ticker": "HYPD"
+ },
+ "SEC_0000884713-24-000022": {
+  "adsh": "0000884713-24-000022",
+  "cik_str": "0000884713",
+  "name": "PRIMO WATER CORP /CN/",
+  "ticker": ""
+ },
+ "SEC_0001053706-24-000006": {
+  "adsh": "0001053706-24-000006",
+  "cik_str": "0001053706",
+  "name": "CRA INTERNATIONAL, INC.",
+  "ticker": "CRAI"
+ },
+ "SEC_0000950170-24-023697": {
+  "adsh": "0000950170-24-023697",
+  "cik_str": "0001381531",
+  "name": "DOMTAR CORP",
+  "ticker": ""
+ },
+ "SEC_0001735707-24-000012": {
+  "adsh": "0001735707-24-000012",
+  "cik_str": "0001735707",
+  "name": "GARRETT MOTION INC.",
+  "ticker": "GTX"
+ },
+ "SEC_0001558370-24-004151": {
+  "adsh": "0001558370-24-004151",
+  "cik_str": "0001533998",
+  "name": "DARIOHEALTH CORP.",
+  "ticker": "DRIO"
+ },
+ "SEC_0000352541-25-000014": {
+  "adsh": "0000352541-25-000014",
+  "cik_str": "0000352541",
+  "name": "ALLIANT ENERGY CORP",
+  "ticker": "LNT"
+ },
+ "SEC_0001672013-25-000009": {
+  "adsh": "0001672013-25-000009",
+  "cik_str": "0001672013",
+  "name": "ACUSHNET HOLDINGS CORP.",
+  "ticker": "GOLF"
+ },
+ "SEC_0000950170-25-029159": {
+  "adsh": "0000950170-25-029159",
+  "cik_str": "0001788999",
+  "name": "XPERI INC.",
+  "ticker": "XPER"
+ },
+ "SEC_0001490281-25-000005": {
+  "adsh": "0001490281-25-000005",
+  "cik_str": "0001490281",
+  "name": "GROUPON, INC.",
+  "ticker": "GRPN"
+ },
+ "SEC_0001171843-25-001527": {
+  "adsh": "0001171843-25-001527",
+  "cik_str": "0001626878",
+  "name": "XBIOTECH INC.",
+  "ticker": "XBIT"
+ },
+ "SEC_0000950170-24-021071": {
+  "adsh": "0000950170-24-021071",
+  "cik_str": "0001049502",
+  "name": "MKS INSTRUMENTS INC",
+  "ticker": "MKSI"
+ },
+ "SEC_0001628280-24-005944": {
+  "adsh": "0001628280-24-005944",
+  "cik_str": "0000019745",
+  "name": "CHESAPEAKE UTILITIES CORP",
+  "ticker": "CPK"
+ },
+ "SEC_0001558370-25-004081": {
+  "adsh": "0001558370-25-004081",
+  "cik_str": "0001479419",
+  "name": "KALA BIO, INC.",
+  "ticker": "KALA"
+ },
+ "SEC_0001785530-25-000008": {
+  "adsh": "0001785530-25-000008",
+  "cik_str": "0001785530",
+  "name": "WEREWOLF THERAPEUTICS, INC.",
+  "ticker": "HOWL"
+ },
+ "SEC_0001625641-24-000043": {
+  "adsh": "0001625641-24-000043",
+  "cik_str": "0001625641",
+  "name": "CS DISCO, INC.",
+  "ticker": "LAW"
+ },
+ "SEC_0000950170-25-029969": {
+  "adsh": "0000950170-25-029969",
+  "cik_str": "0001831828",
+  "name": "VERA THERAPEUTICS, INC.",
+  "ticker": "VERA"
+ },
+ "SEC_0001145197-25-000007": {
+  "adsh": "0001145197-25-000007",
+  "cik_str": "0001145197",
+  "name": "INSULET CORP",
+  "ticker": "PODD"
+ },
+ "SEC_0001299130-24-000054": {
+  "adsh": "0001299130-24-000054",
+  "cik_str": "0001299130",
+  "name": "PACIFIC BIOSCIENCES OF CALIFORNIA, INC.",
+  "ticker": "PACB"
+ },
+ "SEC_0001751008-25-000018": {
+  "adsh": "0001751008-25-000018",
+  "cik_str": "0001751008",
+  "name": "APPLOVIN CORP",
+  "ticker": "APP"
+ },
+ "SEC_0000950170-24-034681": {
+  "adsh": "0000950170-24-034681",
+  "cik_str": "0001690585",
+  "name": "DIANTHUS THERAPEUTICS, INC. /DE/",
+  "ticker": "DNTH"
+ },
+ "SEC_0001326380-24-000012": {
+  "adsh": "0001326380-24-000012",
+  "cik_str": "0001326380",
+  "name": "GAMESTOP CORP.",
+  "ticker": "GME"
+ },
+ "SEC_0001628280-25-012913": {
+  "adsh": "0001628280-25-012913",
+  "cik_str": "0001290900",
+  "name": "COMMERCIAL VEHICLE GROUP, INC.",
+  "ticker": "CVGI"
+ },
+ "SEC_0001628280-25-007092": {
+  "adsh": "0001628280-25-007092",
+  "cik_str": "0001018963",
+  "name": "ATI INC",
+  "ticker": "ATI"
+ },
+ "SEC_0001437749-24-010002": {
+  "adsh": "0001437749-24-010002",
+  "cik_str": "0000738214",
+  "name": "AEMETIS, INC",
+  "ticker": "AMTX"
+ },
+ "SEC_0001441816-25-000057": {
+  "adsh": "0001441816-25-000057",
+  "cik_str": "0001441816",
+  "name": "MONGODB, INC.",
+  "ticker": "MDB"
+ },
+ "SEC_0001709682-24-000010": {
+  "adsh": "0001709682-24-000010",
+  "cik_str": "0001709682",
+  "name": "CUSTOM TRUCK ONE SOURCE, INC.",
+  "ticker": "CTOS"
+ },
+ "SEC_0001558370-24-001018": {
+  "adsh": "0001558370-24-001018",
+  "cik_str": "0000007536",
+  "name": "ARROW ELECTRONICS, INC.",
+  "ticker": "ARW"
+ },
+ "SEC_0000950170-24-031816": {
+  "adsh": "0000950170-24-031816",
+  "cik_str": "0001036044",
+  "name": "IDENTIV, INC.",
+  "ticker": "INVE"
+ },
+ "SEC_0001704711-24-000013": {
+  "adsh": "0001704711-24-000013",
+  "cik_str": "0001704711",
+  "name": "FUNKO, INC.",
+  "ticker": "FNKO"
+ },
+ "SEC_0001562762-24-000038": {
+  "adsh": "0001562762-24-000038",
+  "cik_str": "0001973266",
+  "name": "TKO GROUP HOLDINGS, INC.",
+  "ticker": "TKO"
+ },
+ "SEC_0001628280-25-006653": {
+  "adsh": "0001628280-25-006653",
+  "cik_str": "0001437402",
+  "name": "ARDELYX, INC.",
+  "ticker": "ARDX"
+ },
+ "SEC_0001007587-25-000003": {
+  "adsh": "0001007587-25-000003",
+  "cik_str": "0001007587",
+  "name": "KVH INDUSTRIES INC DE",
+  "ticker": "KVHI"
+ },
+ "SEC_0001879016-25-000003": {
+  "adsh": "0001879016-25-000003",
+  "cik_str": "0001879016",
+  "name": "IVANHOE ELECTRIC INC.",
+  "ticker": "IE"
+ },
+ "SEC_0000020212-25-000051": {
+  "adsh": "0000020212-25-000051",
+  "cik_str": "0000020212",
+  "name": "CHURCHILL DOWNS INC",
+  "ticker": "CHDN"
+ },
+ "SEC_0000950170-25-047906": {
+  "adsh": "0000950170-25-047906",
+  "cik_str": "0001846510",
+  "name": "SOHO HOUSE & CO INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-019452": {
+  "adsh": "0000950170-24-019452",
+  "cik_str": "0000061986",
+  "name": "MANITOWOC CO INC",
+  "ticker": "MTW"
+ },
+ "SEC_0000950170-24-021671": {
+  "adsh": "0000950170-24-021671",
+  "cik_str": "0001851003",
+  "name": "ZETA GLOBAL HOLDINGS CORP.",
+  "ticker": "ZETA"
+ },
+ "SEC_0000066756-24-000007": {
+  "adsh": "0000066756-24-000007",
+  "cik_str": "0000066756",
+  "name": "ALLETE INC",
+  "ticker": ""
+ },
+ "SEC_0000039911-24-000066": {
+  "adsh": "0000039911-24-000066",
+  "cik_str": "0000039911",
+  "name": "GAP INC",
+  "ticker": "GAP"
+ },
+ "SEC_0001337619-24-000005": {
+  "adsh": "0001337619-24-000005",
+  "cik_str": "0001337619",
+  "name": "ENVESTNET, INC.",
+  "ticker": ""
+ },
+ "SEC_0001628280-25-008893": {
+  "adsh": "0001628280-25-008893",
+  "cik_str": "0000944148",
+  "name": "CBIZ, INC.",
+  "ticker": ""
+ },
+ "SEC_0001013857-24-000012": {
+  "adsh": "0001013857-24-000012",
+  "cik_str": "0001013857",
+  "name": "PEGASYSTEMS INC",
+  "ticker": "PEGA"
+ },
+ "SEC_0000886163-25-000012": {
+  "adsh": "0000886163-25-000012",
+  "cik_str": "0000886163",
+  "name": "LIGAND PHARMACEUTICALS INC",
+  "ticker": "LGNYZ"
+ },
+ "SEC_0001501585-25-000006": {
+  "adsh": "0001501585-25-000006",
+  "cik_str": "0001501585",
+  "name": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+  "ticker": "HII"
+ },
+ "SEC_0001019849-24-000033": {
+  "adsh": "0001019849-24-000033",
+  "cik_str": "0001019849",
+  "name": "PENSKE AUTOMOTIVE GROUP, INC.",
+  "ticker": "PAG"
+ },
+ "SEC_0000708821-24-000014": {
+  "adsh": "0000708821-24-000014",
+  "cik_str": "0000708821",
+  "name": "PAR TECHNOLOGY CORP",
+  "ticker": "PAR"
+ },
+ "SEC_0001051512-25-000011": {
+  "adsh": "0001051512-25-000011",
+  "cik_str": "0001051512",
+  "name": "TELEPHONE & DATA SYSTEMS INC /DE/",
+  "ticker": "TDS-PU"
+ },
+ "SEC_0001474903-25-000016": {
+  "adsh": "0001474903-25-000016",
+  "cik_str": "0001474903",
+  "name": "BGSF, INC.",
+  "ticker": "BGSF"
+ },
+ "SEC_0000950170-24-017571": {
+  "adsh": "0000950170-24-017571",
+  "cik_str": "0001674416",
+  "name": "CRISPR THERAPEUTICS AG",
+  "ticker": "CRSP"
+ },
+ "SEC_0001558370-25-003413": {
+  "adsh": "0001558370-25-003413",
+  "cik_str": "0000029534",
+  "name": "DOLLAR GENERAL CORP",
+  "ticker": "DG"
+ },
+ "SEC_0001558370-25-002212": {
+  "adsh": "0001558370-25-002212",
+  "cik_str": "0001833197",
+  "name": "LATHAM GROUP, INC.",
+  "ticker": "SWIM"
+ },
+ "SEC_0001326160-25-000072": {
+  "adsh": "0001326160-25-000072",
+  "cik_str": "0001326160",
+  "name": "DUKE ENERGY CORP",
+  "ticker": "DUKU"
+ },
+ "SEC_0001437749-24-007848": {
+  "adsh": "0001437749-24-007848",
+  "cik_str": "0001822928",
+  "name": "HOLLEY INC.",
+  "ticker": "HLLY"
+ },
+ "SEC_0000716634-24-000009": {
+  "adsh": "0000716634-24-000009",
+  "cik_str": "0000716634",
+  "name": "READING INTERNATIONAL INC",
+  "ticker": "RDIB"
+ },
+ "SEC_0001784031-24-000003": {
+  "adsh": "0001784031-24-000003",
+  "cik_str": "0001841666",
+  "name": "APA CORP",
+  "ticker": "APA"
+ },
+ "SEC_0001410578-24-000076": {
+  "adsh": "0001410578-24-000076",
+  "cik_str": "0000744218",
+  "name": "CELLDEX THERAPEUTICS, INC.",
+  "ticker": "CLDX"
+ },
+ "SEC_0001558370-24-002083": {
+  "adsh": "0001558370-24-002083",
+  "cik_str": "0001604821",
+  "name": "NATERA, INC.",
+  "ticker": "NTRA"
+ },
+ "SEC_0000354707-24-000012": {
+  "adsh": "0000354707-24-000012",
+  "cik_str": "0000354707",
+  "name": "HAWAIIAN ELECTRIC INDUSTRIES INC",
+  "ticker": "HE"
+ },
+ "SEC_0001835830-25-000014": {
+  "adsh": "0001835830-25-000014",
+  "cik_str": "0001835830",
+  "name": "KLAVIYO, INC.",
+  "ticker": "KVYO"
+ },
+ "SEC_0000764622-24-000016": {
+  "adsh": "0000764622-24-000016",
+  "cik_str": "0000764622",
+  "name": "PINNACLE WEST CAPITAL CORP",
+  "ticker": "PNW"
+ },
+ "SEC_0001787306-25-000029": {
+  "adsh": "0001787306-25-000029",
+  "cik_str": "0001787306",
+  "name": "ARCUTIS BIOTHERAPEUTICS, INC.",
+  "ticker": "ARQT"
+ },
+ "SEC_0001692427-24-000008": {
+  "adsh": "0001692427-24-000008",
+  "cik_str": "0001692427",
+  "name": "NCS MULTISTAGE HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001852244-25-000007": {
+  "adsh": "0001852244-25-000007",
+  "cik_str": "0001852244",
+  "name": "GXO LOGISTICS, INC.",
+  "ticker": "GXO"
+ },
+ "SEC_0001213900-24-025569": {
+  "adsh": "0001213900-24-025569",
+  "cik_str": "0001708176",
+  "name": "HALL OF FAME RESORT & ENTERTAINMENT CO",
+  "ticker": ""
+ },
+ "SEC_0001558370-25-002509": {
+  "adsh": "0001558370-25-002509",
+  "cik_str": "0001124524",
+  "name": "CRYOPORT, INC.",
+  "ticker": "CYRX"
+ },
+ "SEC_0000085961-24-000030": {
+  "adsh": "0000085961-24-000030",
+  "cik_str": "0000085961",
+  "name": "RYDER SYSTEM INC",
+  "ticker": "R"
+ },
+ "SEC_0001981599-25-000008": {
+  "adsh": "0001981599-25-000008",
+  "cik_str": "0001981599",
+  "name": "CENTURI HOLDINGS, INC.",
+  "ticker": "CTRI"
+ },
+ "SEC_0000950170-24-022253": {
+  "adsh": "0000950170-24-022253",
+  "cik_str": "0001818201",
+  "name": "CCC INTELLIGENT SOLUTIONS HOLDINGS INC.",
+  "ticker": "CCC"
+ },
+ "SEC_0000050863-25-000009": {
+  "adsh": "0000050863-25-000009",
+  "cik_str": "0000050863",
+  "name": "INTEL CORP",
+  "ticker": "INTC"
+ },
+ "SEC_0000950170-25-040259": {
+  "adsh": "0000950170-25-040259",
+  "cik_str": "0000006176",
+  "name": "AMPCO PITTSBURGH CORP",
+  "ticker": "AP"
+ },
+ "SEC_0001819394-24-000006": {
+  "adsh": "0001819394-24-000006",
+  "cik_str": "0001819394",
+  "name": "MATTERPORT, INC./DE",
+  "ticker": ""
+ },
+ "SEC_0000018230-25-000008": {
+  "adsh": "0000018230-25-000008",
+  "cik_str": "0000018230",
+  "name": "CATERPILLAR INC",
+  "ticker": "CAT"
+ },
+ "SEC_0001770787-25-000013": {
+  "adsh": "0001770787-25-000013",
+  "cik_str": "0001770787",
+  "name": "10X GENOMICS, INC.",
+  "ticker": "TXG"
+ },
+ "SEC_0001628280-24-010236": {
+  "adsh": "0001628280-24-010236",
+  "cik_str": "0001612720",
+  "name": "NEXTDECADE CORP.",
+  "ticker": "NEXT"
+ },
+ "SEC_0001899287-24-000016": {
+  "adsh": "0001899287-24-000016",
+  "cik_str": "0001899287",
+  "name": "AMPRIUS TECHNOLOGIES, INC.",
+  "ticker": "AMPX-WT"
+ },
+ "SEC_0001437749-24-004158": {
+  "adsh": "0001437749-24-004158",
+  "cik_str": "0001354866",
+  "name": "BYRNA TECHNOLOGIES INC.",
+  "ticker": "BYRN"
+ },
+ "SEC_0001477449-25-000005": {
+  "adsh": "0001477449-25-000005",
+  "cik_str": "0001477449",
+  "name": "TELADOC HEALTH, INC.",
+  "ticker": "TDOC"
+ },
+ "SEC_0000950170-25-034808": {
+  "adsh": "0000950170-25-034808",
+  "cik_str": "0001593899",
+  "name": "ATEA PHARMACEUTICALS, INC.",
+  "ticker": "AVIR"
+ },
+ "SEC_0001868726-24-000010": {
+  "adsh": "0001868726-24-000010",
+  "cik_str": "0001868726",
+  "name": "OLAPLEX HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-033461": {
+  "adsh": "0000950170-24-033461",
+  "cik_str": "0001863127",
+  "name": "TYRA BIOSCIENCES, INC.",
+  "ticker": "TYRA"
+ },
+ "SEC_0001558370-25-002006": {
+  "adsh": "0001558370-25-002006",
+  "cik_str": "0001710072",
+  "name": "EDGEWISE THERAPEUTICS, INC.",
+  "ticker": "EWTX"
+ },
+ "SEC_0001531048-24-000024": {
+  "adsh": "0001531048-24-000024",
+  "cik_str": "0001531048",
+  "name": "INARI MEDICAL, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-031309": {
+  "adsh": "0000950170-25-031309",
+  "cik_str": "0001658551",
+  "name": "AMYLYX PHARMACEUTICALS, INC.",
+  "ticker": "AMLX"
+ },
+ "SEC_0001883685-25-000010": {
+  "adsh": "0001883685-25-000010",
+  "cik_str": "0001883685",
+  "name": "DRAFTKINGS INC.",
+  "ticker": "DKNG"
+ },
+ "SEC_0001657853-25-000015": {
+  "adsh": "0001657853-25-000015",
+  "cik_str": "0001657853",
+  "name": "HERTZ GLOBAL HOLDINGS, INC",
+  "ticker": "HTZWW"
+ },
+ "SEC_0001856485-25-000008": {
+  "adsh": "0001856485-25-000008",
+  "cik_str": "0001856485",
+  "name": "SYLVAMO CORP",
+  "ticker": "SLVM"
+ },
+ "SEC_0000936468-25-000009": {
+  "adsh": "0000936468-25-000009",
+  "cik_str": "0000936468",
+  "name": "LOCKHEED MARTIN CORP",
+  "ticker": "LMT"
+ },
+ "SEC_0001133311-25-000007": {
+  "adsh": "0001133311-25-000007",
+  "cik_str": "0001133311",
+  "name": "TRAVELZOO",
+  "ticker": "TZOO"
+ },
+ "SEC_0001058090-25-000014": {
+  "adsh": "0001058090-25-000014",
+  "cik_str": "0001058090",
+  "name": "CHIPOTLE MEXICAN GRILL INC",
+  "ticker": "CMG"
+ },
+ "SEC_0001514991-24-000007": {
+  "adsh": "0001514991-24-000007",
+  "cik_str": "0001514991",
+  "name": "AMC NETWORKS INC.",
+  "ticker": "AMCX"
+ },
+ "SEC_0001821586-24-000008": {
+  "adsh": "0001821586-24-000008",
+  "cik_str": "0001821586",
+  "name": "MOONLAKE IMMUNOTHERAPEUTICS",
+  "ticker": "MLTX"
+ },
+ "SEC_0001193125-25-068918": {
+  "adsh": "0001193125-25-068918",
+  "cik_str": "0001971381",
+  "name": "APOLLO INFRASTRUCTURE CO LLC",
+  "ticker": ""
+ },
+ "SEC_0001111711-25-000008": {
+  "adsh": "0001111711-25-000008",
+  "cik_str": "0001111711",
+  "name": "NISOURCE INC.",
+  "ticker": "NI"
+ },
+ "SEC_0002015845-25-000012": {
+  "adsh": "0002015845-25-000012",
+  "cik_str": "0002015845",
+  "name": "EVERUS CONSTRUCTION GROUP, INC.",
+  "ticker": "ECG"
+ },
+ "SEC_0000876167-24-000031": {
+  "adsh": "0000876167-24-000031",
+  "cik_str": "0000876167",
+  "name": "PROGRESS SOFTWARE CORP /MA",
+  "ticker": "PRGS"
+ },
+ "SEC_0001558370-24-002739": {
+  "adsh": "0001558370-24-002739",
+  "cik_str": "0000913277",
+  "name": "CLARUS CORP",
+  "ticker": "CLAR"
+ },
+ "SEC_0000936340-24-000076": {
+  "adsh": "0000936340-24-000076",
+  "cik_str": "0000936340",
+  "name": "DTE ENERGY CO",
+  "ticker": "DTB"
+ },
+ "SEC_0001345126-25-000015": {
+  "adsh": "0001345126-25-000015",
+  "cik_str": "0001345126",
+  "name": "COMPASS DIVERSIFIED HOLDINGS",
+  "ticker": "CODI-PA"
+ },
+ "SEC_0001528129-25-000045": {
+  "adsh": "0001528129-25-000045",
+  "cik_str": "0001528129",
+  "name": "VITAL ENERGY, INC.",
+  "ticker": ""
+ },
+ "SEC_0001408075-25-000007": {
+  "adsh": "0001408075-25-000007",
+  "cik_str": "0001408075",
+  "name": "GRAPHIC PACKAGING HOLDING CO",
+  "ticker": "GPK"
+ },
+ "SEC_0001317630-25-000002": {
+  "adsh": "0001317630-25-000002",
+  "cik_str": "0001317630",
+  "name": "ITC HOLDINGS CORP.",
+  "ticker": ""
+ },
+ "SEC_0000030625-24-000025": {
+  "adsh": "0000030625-24-000025",
+  "cik_str": "0000030625",
+  "name": "FLOWSERVE CORP",
+  "ticker": "FLS"
+ },
+ "SEC_0001794669-24-000007": {
+  "adsh": "0001794669-24-000007",
+  "cik_str": "0001794669",
+  "name": "SHIFT4 PAYMENTS, INC.",
+  "ticker": "FOUR-PA"
+ },
+ "SEC_0001558370-24-000115": {
+  "adsh": "0001558370-24-000115",
+  "cik_str": "0000315374",
+  "name": "HURCO COMPANIES INC",
+  "ticker": "HURC"
+ },
+ "SEC_0001437749-25-004612": {
+  "adsh": "0001437749-25-004612",
+  "cik_str": "0000021535",
+  "name": "COHU INC",
+  "ticker": "COHU"
+ },
+ "SEC_0001724521-24-000052": {
+  "adsh": "0001724521-24-000052",
+  "cik_str": "0001724521",
+  "name": "ARCUS BIOSCIENCES, INC.",
+  "ticker": "RCUS"
+ },
+ "SEC_0000827052-25-000022": {
+  "adsh": "0000827052-25-000022",
+  "cik_str": "0000827052",
+  "name": "EDISON INTERNATIONAL",
+  "ticker": "EIX"
+ },
+ "SEC_0000950170-25-027824": {
+  "adsh": "0000950170-25-027824",
+  "cik_str": "0001607678",
+  "name": "VIKING THERAPEUTICS, INC.",
+  "ticker": "VKTX"
+ },
+ "SEC_0001124796-25-000021": {
+  "adsh": "0001124796-25-000021",
+  "cik_str": "0001124796",
+  "name": "NLIGHT, INC.",
+  "ticker": "LASR"
+ },
+ "SEC_0000950170-25-029150": {
+  "adsh": "0000950170-25-029150",
+  "cik_str": "0001786205",
+  "name": "ARCELLX, INC.",
+  "ticker": ""
+ },
+ "SEC_0001558370-24-000932": {
+  "adsh": "0001558370-24-000932",
+  "cik_str": "0001235912",
+  "name": "CVRX, INC.",
+  "ticker": "CVRX"
+ },
+ "SEC_0001828016-24-000006": {
+  "adsh": "0001828016-24-000006",
+  "cik_str": "0001828016",
+  "name": "PLAYTIKA HOLDING CORP.",
+  "ticker": "PLTK"
+ },
+ "SEC_0000950170-24-034432": {
+  "adsh": "0000950170-24-034432",
+  "cik_str": "0001816736",
+  "name": "DISC MEDICINE, INC.",
+  "ticker": "IRON"
+ },
+ "SEC_0000350698-25-000029": {
+  "adsh": "0000350698-25-000029",
+  "cik_str": "0000350698",
+  "name": "AUTONATION, INC.",
+  "ticker": "AN"
+ },
+ "SEC_0001031296-25-000006": {
+  "adsh": "0001031296-25-000006",
+  "cik_str": "0001031296",
+  "name": "FIRSTENERGY CORP",
+  "ticker": "FE"
+ },
+ "SEC_0001171843-25-000387": {
+  "adsh": "0001171843-25-000387",
+  "cik_str": "0001173420",
+  "name": "NOVAGOLD RESOURCES INC",
+  "ticker": "NG"
+ },
+ "SEC_0001708055-24-000003": {
+  "adsh": "0001708055-24-000003",
+  "cik_str": "0001708055",
+  "name": "RIBBON COMMUNICATIONS INC.",
+  "ticker": "RBBN"
+ },
+ "SEC_0000277638-24-000003": {
+  "adsh": "0000277638-24-000003",
+  "cik_str": "0000277638",
+  "name": "DAVEY TREE EXPERT CO",
+  "ticker": ""
+ },
+ "SEC_0001581760-25-000008": {
+  "adsh": "0001581760-25-000008",
+  "cik_str": "0001581760",
+  "name": "LIFE360, INC.",
+  "ticker": "LIFX"
+ },
+ "SEC_0000950170-25-029974": {
+  "adsh": "0000950170-25-029974",
+  "cik_str": "0001858257",
+  "name": "AVIDXCHANGE HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-020026": {
+  "adsh": "0000950170-25-020026",
+  "cik_str": "0001762303",
+  "name": "AVITA MEDICAL, INC.",
+  "ticker": "AVHHL"
+ },
+ "SEC_0001722684-25-000005": {
+  "adsh": "0001722684-25-000005",
+  "cik_str": "0001722684",
+  "name": "WYNDHAM HOTELS & RESORTS, INC.",
+  "ticker": "WH"
+ },
+ "SEC_0001628280-25-005392": {
+  "adsh": "0001628280-25-005392",
+  "cik_str": "0001487712",
+  "name": "AIR LEASE CORP",
+  "ticker": ""
+ },
+ "SEC_0000021344-24-000009": {
+  "adsh": "0000021344-24-000009",
+  "cik_str": "0000021344",
+  "name": "COCA COLA CO",
+  "ticker": "KO"
+ },
+ "SEC_0001558370-24-003375": {
+  "adsh": "0001558370-24-003375",
+  "cik_str": "0000879585",
+  "name": "ATN INTERNATIONAL, INC.",
+  "ticker": "ATNI"
+ },
+ "SEC_0000031791-24-000004": {
+  "adsh": "0000031791-24-000004",
+  "cik_str": "0000031791",
+  "name": "REVVITY, INC.",
+  "ticker": "RVTY"
+ },
+ "SEC_0000950170-24-034166": {
+  "adsh": "0000950170-24-034166",
+  "cik_str": "0001888012",
+  "name": "HILLEVAX, INC.",
+  "ticker": ""
+ },
+ "SEC_0000063908-25-000012": {
+  "adsh": "0000063908-25-000012",
+  "cik_str": "0000063908",
+  "name": "MCDONALDS CORP",
+  "ticker": "MCD"
+ },
+ "SEC_0000877212-24-000029": {
+  "adsh": "0000877212-24-000029",
+  "cik_str": "0000877212",
+  "name": "ZEBRA TECHNOLOGIES CORP",
+  "ticker": "ZBRA"
+ },
+ "SEC_0001558370-24-003417": {
+  "adsh": "0001558370-24-003417",
+  "cik_str": "0001806347",
+  "name": "WESTROCK COFFEE CO",
+  "ticker": "WEST"
+ },
+ "SEC_0000277135-24-000011": {
+  "adsh": "0000277135-24-000011",
+  "cik_str": "0000277135",
+  "name": "W.W. GRAINGER, INC.",
+  "ticker": "GWW"
+ },
+ "SEC_0000054381-24-000005": {
+  "adsh": "0000054381-24-000005",
+  "cik_str": "0000054381",
+  "name": "KAMAN CORP",
+  "ticker": ""
+ },
+ "SEC_0001628280-25-008121": {
+  "adsh": "0001628280-25-008121",
+  "cik_str": "0001611052",
+  "name": "PROCORE TECHNOLOGIES, INC.",
+  "ticker": "PCOR"
+ },
+ "SEC_0001437749-25-005575": {
+  "adsh": "0001437749-25-005575",
+  "cik_str": "0001158114",
+  "name": "APPLIED OPTOELECTRONICS, INC.",
+  "ticker": "AAOI"
+ },
+ "SEC_0001558370-24-002476": {
+  "adsh": "0001558370-24-002476",
+  "cik_str": "0000945983",
+  "name": "CLIMB GLOBAL SOLUTIONS, INC.",
+  "ticker": "CLMB"
+ },
+ "SEC_0001636222-24-000011": {
+  "adsh": "0001636222-24-000011",
+  "cik_str": "0001636222",
+  "name": "WINGSTOP INC.",
+  "ticker": "WING"
+ },
+ "SEC_0001546417-25-000034": {
+  "adsh": "0001546417-25-000034",
+  "cik_str": "0001546417",
+  "name": "BLOOMIN' BRANDS, INC.",
+  "ticker": "BLMN"
+ },
+ "SEC_0000012208-25-000007": {
+  "adsh": "0000012208-25-000007",
+  "cik_str": "0000012208",
+  "name": "BIO-RAD LABORATORIES, INC.",
+  "ticker": "BIO-B"
+ },
+ "SEC_0000882095-24-000007": {
+  "adsh": "0000882095-24-000007",
+  "cik_str": "0000882095",
+  "name": "GILEAD SCIENCES, INC.",
+  "ticker": "GILD"
+ },
+ "SEC_0001617640-25-000016": {
+  "adsh": "0001617640-25-000016",
+  "cik_str": "0001617640",
+  "name": "ZILLOW GROUP, INC.",
+  "ticker": "Z"
+ },
+ "SEC_0001220754-24-000014": {
+  "adsh": "0001220754-24-000014",
+  "cik_str": "0001220754",
+  "name": "MODIVCARE INC",
+  "ticker": ""
+ },
+ "SEC_0001842718-24-000013": {
+  "adsh": "0001842718-24-000013",
+  "cik_str": "0001842718",
+  "name": "INTEGRAL AD SCIENCE HOLDING CORP.",
+  "ticker": ""
+ },
+ "SEC_0001020710-25-000036": {
+  "adsh": "0001020710-25-000036",
+  "cik_str": "0001020710",
+  "name": "DXP ENTERPRISES INC",
+  "ticker": "DXPE"
+ },
+ "SEC_0001628908-25-000020": {
+  "adsh": "0001628908-25-000020",
+  "cik_str": "0001628908",
+  "name": "EVOLENT HEALTH, INC.",
+  "ticker": "EVH"
+ },
+ "SEC_0000950170-24-024008": {
+  "adsh": "0000950170-24-024008",
+  "cik_str": "0001785173",
+  "name": "89BIO, INC.",
+  "ticker": ""
+ },
+ "SEC_0001370053-24-000011": {
+  "adsh": "0001370053-24-000011",
+  "cik_str": "0001370053",
+  "name": "ANAPTYSBIO, INC",
+  "ticker": "ANAB"
+ },
+ "SEC_0000915913-24-000016": {
+  "adsh": "0000915913-24-000016",
+  "cik_str": "0000915913",
+  "name": "ALBEMARLE CORP",
+  "ticker": "ALB-PA"
+ },
+ "SEC_0001493152-24-011549": {
+  "adsh": "0001493152-24-011549",
+  "cik_str": "0001603454",
+  "name": "CELCUITY INC.",
+  "ticker": "CELC"
+ },
+ "SEC_0000949157-24-000028": {
+  "adsh": "0000949157-24-000028",
+  "cik_str": "0000949157",
+  "name": "CENTURY ALUMINUM CO",
+  "ticker": "CENX"
+ },
+ "SEC_0001651562-24-000012": {
+  "adsh": "0001651562-24-000012",
+  "cik_str": "0001651562",
+  "name": "COURSERA, INC.",
+  "ticker": "COUR"
+ },
+ "SEC_0001326190-24-000010": {
+  "adsh": "0001326190-24-000010",
+  "cik_str": "0001326190",
+  "name": "ALTIMMUNE, INC.",
+  "ticker": "ALT"
+ },
+ "SEC_0001031296-24-000008": {
+  "adsh": "0001031296-24-000008",
+  "cik_str": "0001031296",
+  "name": "FIRSTENERGY CORP",
+  "ticker": "FE"
+ },
+ "SEC_0001490978-25-000014": {
+  "adsh": "0001490978-25-000014",
+  "cik_str": "0001490978",
+  "name": "SCHRODINGER, INC.",
+  "ticker": "SDGR"
+ },
+ "SEC_0001846253-25-000024": {
+  "adsh": "0001846253-25-000024",
+  "cik_str": "0001846253",
+  "name": "OMNIAB, INC.",
+  "ticker": "OABIW"
+ },
+ "SEC_0000950170-25-027722": {
+  "adsh": "0000950170-25-027722",
+  "cik_str": "0001824920",
+  "name": "IONQ, INC.",
+  "ticker": "IONQ"
+ },
+ "SEC_0001750155-24-000027": {
+  "adsh": "0001750155-24-000027",
+  "cik_str": "0001750155",
+  "name": "CHARLOTTE'S WEB HOLDINGS, INC.",
+  "ticker": "CWBHF"
+ },
+ "SEC_0001477932-25-001897": {
+  "adsh": "0001477932-25-001897",
+  "cik_str": "0001437925",
+  "name": "GOLDEN MATRIX GROUP, INC.",
+  "ticker": "MRDN"
+ },
+ "SEC_0000950170-25-037621": {
+  "adsh": "0000950170-25-037621",
+  "cik_str": "0002022626",
+  "name": "UPSTREAM BIO, INC.",
+  "ticker": "UPB"
+ },
+ "SEC_0001475115-24-000042": {
+  "adsh": "0001475115-24-000042",
+  "cik_str": "0001475115",
+  "name": "EVENTBRITE, INC.",
+  "ticker": ""
+ },
+ "SEC_0001193125-24-037524": {
+  "adsh": "0001193125-24-037524",
+  "cik_str": "0001001902",
+  "name": "INTEVAC INC",
+  "ticker": ""
+ },
+ "SEC_0001738827-24-000038": {
+  "adsh": "0001738827-24-000038",
+  "cik_str": "0001738827",
+  "name": "KLX ENERGY SERVICES HOLDINGS, INC.",
+  "ticker": "KLXE"
+ },
+ "SEC_0001628280-24-012358": {
+  "adsh": "0001628280-24-012358",
+  "cik_str": "0001933414",
+  "name": "MINERALYS THERAPEUTICS, INC.",
+  "ticker": "MLYS"
+ },
+ "SEC_0001493152-25-004182": {
+  "adsh": "0001493152-25-004182",
+  "cik_str": "0000014177",
+  "name": "BRIDGFORD FOODS CORP",
+  "ticker": "BRID"
+ },
+ "SEC_0001692115-25-000082": {
+  "adsh": "0001692115-25-000082",
+  "cik_str": "0001692115",
+  "name": "SOUTHWEST GAS HOLDINGS, INC.",
+  "ticker": "SWX"
+ },
+ "SEC_0000950170-24-038196": {
+  "adsh": "0000950170-24-038196",
+  "cik_str": "0001643154",
+  "name": "IANTHUS CAPITAL HOLDINGS, INC.",
+  "ticker": "ITHUF"
+ },
+ "SEC_0001558370-25-002804": {
+  "adsh": "0001558370-25-002804",
+  "cik_str": "0001806347",
+  "name": "WESTROCK COFFEE CO",
+  "ticker": "WEST"
+ },
+ "SEC_0001651562-25-000013": {
+  "adsh": "0001651562-25-000013",
+  "cik_str": "0001651562",
+  "name": "COURSERA, INC.",
+  "ticker": "COUR"
+ },
+ "SEC_0000108985-24-000020": {
+  "adsh": "0000108985-24-000020",
+  "cik_str": "0000108985",
+  "name": "YORK WATER CO",
+  "ticker": "YORW"
+ },
+ "SEC_0001513162-24-000030": {
+  "adsh": "0001513162-24-000030",
+  "cik_str": "0000071557",
+  "name": "NUVERA COMMUNICATIONS, INC.",
+  "ticker": "NUVR"
+ },
+ "SEC_0001506293-24-000018": {
+  "adsh": "0001506293-24-000018",
+  "cik_str": "0001506293",
+  "name": "PINTEREST, INC.",
+  "ticker": "PINS"
+ },
+ "SEC_0001571996-25-000034": {
+  "adsh": "0001571996-25-000034",
+  "cik_str": "0001571996",
+  "name": "DELL TECHNOLOGIES INC.",
+  "ticker": "DELL"
+ },
+ "SEC_0000098362-24-000042": {
+  "adsh": "0000098362-24-000042",
+  "cik_str": "0000098362",
+  "name": "TIMKEN CO",
+  "ticker": "TKR"
+ },
+ "SEC_0000070866-25-000010": {
+  "adsh": "0000070866-25-000010",
+  "cik_str": "0000070866",
+  "name": "NCR VOYIX CORP",
+  "ticker": "NCRRP"
+ },
+ "SEC_0001935979-24-000010": {
+  "adsh": "0001935979-24-000010",
+  "cik_str": "0001935979",
+  "name": "BIOHAVEN LTD.",
+  "ticker": "BHVN"
+ },
+ "SEC_0000092122-25-000018": {
+  "adsh": "0000092122-25-000018",
+  "cik_str": "0000092122",
+  "name": "SOUTHERN CO",
+  "ticker": "SOJE"
+ },
+ "SEC_0001562762-24-000023": {
+  "adsh": "0001562762-24-000023",
+  "cik_str": "0001058090",
+  "name": "CHIPOTLE MEXICAN GRILL INC",
+  "ticker": "CMG"
+ },
+ "SEC_0000106640-24-000020": {
+  "adsh": "0000106640-24-000020",
+  "cik_str": "0000106640",
+  "name": "WHIRLPOOL CORP /DE/",
+  "ticker": "WHR-PA"
+ },
+ "SEC_0001655759-24-000018": {
+  "adsh": "0001655759-24-000018",
+  "cik_str": "0001655759",
+  "name": "ARVINAS, INC.",
+  "ticker": "ARVN"
+ },
+ "SEC_0001558370-24-003949": {
+  "adsh": "0001558370-24-003949",
+  "cik_str": "0001455365",
+  "name": "COGNITION THERAPEUTICS INC",
+  "ticker": "CGTX"
+ },
+ "SEC_0000950170-25-028328": {
+  "adsh": "0000950170-25-028328",
+  "cik_str": "0001861560",
+  "name": "NUVALENT, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-036902": {
+  "adsh": "0000950170-24-036902",
+  "cik_str": "0000018498",
+  "name": "GENESCO INC",
+  "ticker": "GCO"
+ },
+ "SEC_0001420800-25-000009": {
+  "adsh": "0001420800-25-000009",
+  "cik_str": "0001420800",
+  "name": "ENOVIS CORP",
+  "ticker": "ENOV"
+ },
+ "SEC_0001628280-24-011538": {
+  "adsh": "0001628280-24-011538",
+  "cik_str": "0001836981",
+  "name": "BIGBEAR.AI HOLDINGS, INC.",
+  "ticker": "BBAI"
+ },
+ "SEC_0001213900-25-025576": {
+  "adsh": "0001213900-25-025576",
+  "cik_str": "0001448431",
+  "name": "OPTIMIZERX CORP",
+  "ticker": "OPRX"
+ },
+ "SEC_0001558370-24-001604": {
+  "adsh": "0001558370-24-001604",
+  "cik_str": "0001519061",
+  "name": "TRINSEO PLC",
+  "ticker": "TSEOQ"
+ },
+ "SEC_0000950170-25-039389": {
+  "adsh": "0000950170-25-039389",
+  "cik_str": "0000906709",
+  "name": "NEKTAR THERAPEUTICS",
+  "ticker": "NKTR"
+ },
+ "SEC_0001501585-24-000007": {
+  "adsh": "0001501585-24-000007",
+  "cik_str": "0001501585",
+  "name": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+  "ticker": "HII"
+ },
+ "SEC_0001558370-24-002479": {
+  "adsh": "0001558370-24-002479",
+  "cik_str": "0001267813",
+  "name": "MARINUS PHARMACEUTICALS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000015615-24-000021": {
+  "adsh": "0000015615-24-000021",
+  "cik_str": "0000015615",
+  "name": "MASTEC INC",
+  "ticker": "MTZ"
+ },
+ "SEC_0001636422-24-000016": {
+  "adsh": "0001636422-24-000016",
+  "cik_str": "0001636422",
+  "name": "HEALTH CATALYST, INC.",
+  "ticker": "HCAT"
+ },
+ "SEC_0000950170-25-044787": {
+  "adsh": "0000950170-25-044787",
+  "cik_str": "0001719714",
+  "name": "MEREO BIOPHARMA GROUP PLC",
+  "ticker": "MREO"
+ },
+ "SEC_0000950170-24-033492": {
+  "adsh": "0000950170-24-033492",
+  "cik_str": "0001807120",
+  "name": "DESIGN THERAPEUTICS, INC.",
+  "ticker": "DSGN"
+ },
+ "SEC_0001822492-24-000023": {
+  "adsh": "0001822492-24-000023",
+  "cik_str": "0001822492",
+  "name": "HILLMAN SOLUTIONS CORP.",
+  "ticker": "HLMN"
+ },
+ "SEC_0000046080-24-000034": {
+  "adsh": "0000046080-24-000034",
+  "cik_str": "0000046080",
+  "name": "HASBRO, INC.",
+  "ticker": "HAS"
+ },
+ "SEC_0000950170-24-022275": {
+  "adsh": "0000950170-24-022275",
+  "cik_str": "0000862692",
+  "name": "CRYO CELL INTERNATIONAL INC",
+  "ticker": "CCEL"
+ },
+ "SEC_0001410578-25-000177": {
+  "adsh": "0001410578-25-000177",
+  "cik_str": "0000727510",
+  "name": "ENZON PHARMACEUTICALS, INC.",
+  "ticker": "VISK"
+ },
+ "SEC_0001340122-24-000015": {
+  "adsh": "0001340122-24-000015",
+  "cik_str": "0001340122",
+  "name": "CALUMET SPECIALTY PRODUCTS PARTNERS, L.P.",
+  "ticker": ""
+ },
+ "SEC_0001056358-24-000026": {
+  "adsh": "0001056358-24-000026",
+  "cik_str": "0001056358",
+  "name": "MANNATECH INC",
+  "ticker": "MTEX"
+ },
+ "SEC_0001558370-25-001699": {
+  "adsh": "0001558370-25-001699",
+  "cik_str": "0001590560",
+  "name": "UNIQURE N.V.",
+  "ticker": "QURE"
+ },
+ "SEC_0001866633-25-000004": {
+  "adsh": "0001866633-25-000004",
+  "cik_str": "0001866633",
+  "name": "CONSENSUS CLOUD SOLUTIONS, INC.",
+  "ticker": "CCSI"
+ },
+ "SEC_0000950170-24-021829": {
+  "adsh": "0000950170-24-021829",
+  "cik_str": "0001156388",
+  "name": "BIG 5 SPORTING GOODS CORP",
+  "ticker": ""
+ },
+ "SEC_0001110611-24-000009": {
+  "adsh": "0001110611-24-000009",
+  "cik_str": "0001110611",
+  "name": "ON24 INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-015995": {
+  "adsh": "0000950170-24-015995",
+  "cik_str": "0001393584",
+  "name": "AMERICAN WELL CORP",
+  "ticker": "AMWL"
+ },
+ "SEC_0001035201-25-000003": {
+  "adsh": "0001035201-25-000003",
+  "cik_str": "0001035201",
+  "name": "CALIFORNIA WATER SERVICE GROUP",
+  "ticker": "CWT"
+ },
+ "SEC_0001993004-25-000021": {
+  "adsh": "0001993004-25-000021",
+  "cik_str": "0001993004",
+  "name": "NORTHWESTERN ENERGY GROUP, INC.",
+  "ticker": ""
+ },
+ "SEC_0001437749-25-005406": {
+  "adsh": "0001437749-25-005406",
+  "cik_str": "0000043196",
+  "name": "GRAY MEDIA, INC",
+  "ticker": "GTN-A"
+ },
+ "SEC_0000950170-25-026848": {
+  "adsh": "0000950170-25-026848",
+  "cik_str": "0001818201",
+  "name": "CCC INTELLIGENT SOLUTIONS HOLDINGS INC.",
+  "ticker": "CCC"
+ },
+ "SEC_0001193311-24-000005": {
+  "adsh": "0001193311-24-000005",
+  "cik_str": "0001193311",
+  "name": "ONCOR ELECTRIC DELIVERY CO LLC",
+  "ticker": ""
+ },
+ "SEC_0001451505-24-000015": {
+  "adsh": "0001451505-24-000015",
+  "cik_str": "0001451505",
+  "name": "TRANSOCEAN LTD.",
+  "ticker": "RIG"
+ },
+ "SEC_0002023658-25-000012": {
+  "adsh": "0002023658-25-000012",
+  "cik_str": "0002023658",
+  "name": "BICARA THERAPEUTICS INC.",
+  "ticker": "BCAX"
+ },
+ "SEC_0000950170-24-038091": {
+  "adsh": "0000950170-24-038091",
+  "cik_str": "0001404281",
+  "name": "ELEDON PHARMACEUTICALS, INC.",
+  "ticker": "ELDN"
+ },
+ "SEC_0000030697-24-000004": {
+  "adsh": "0000030697-24-000004",
+  "cik_str": "0000030697",
+  "name": "WENDY'S CO",
+  "ticker": "WEN"
+ },
+ "SEC_0001558370-24-002599": {
+  "adsh": "0001558370-24-002599",
+  "cik_str": "0001780201",
+  "name": "LULU'S FASHION LOUNGE HOLDINGS, INC.",
+  "ticker": "LVLU"
+ },
+ "SEC_0001560327-24-000021": {
+  "adsh": "0001560327-24-000021",
+  "cik_str": "0001560327",
+  "name": "RAPID7, INC.",
+  "ticker": "RPD"
+ },
+ "SEC_0000200406-25-000038": {
+  "adsh": "0000200406-25-000038",
+  "cik_str": "0000200406",
+  "name": "JOHNSON & JOHNSON",
+  "ticker": "JNJ"
+ },
+ "SEC_0001866550-24-000022": {
+  "adsh": "0001866550-24-000022",
+  "cik_str": "0001866550",
+  "name": "THOUGHTWORKS HOLDING, INC.",
+  "ticker": ""
+ },
+ "SEC_0001558370-24-002218": {
+  "adsh": "0001558370-24-002218",
+  "cik_str": "0001616543",
+  "name": "SENSEONICS HOLDINGS, INC.",
+  "ticker": "SENS"
+ },
+ "SEC_0001166003-25-000017": {
+  "adsh": "0001166003-25-000017",
+  "cik_str": "0001166003",
+  "name": "XPO, INC.",
+  "ticker": "XPO"
+ },
+ "SEC_0001413447-24-000013": {
+  "adsh": "0001413447-24-000013",
+  "cik_str": "0001413447",
+  "name": "NXP SEMICONDUCTORS N.V.",
+  "ticker": "NXPI"
+ },
+ "SEC_0001335258-24-000017": {
+  "adsh": "0001335258-24-000017",
+  "cik_str": "0001335258",
+  "name": "LIVE NATION ENTERTAINMENT, INC.",
+  "ticker": "LYV"
+ },
+ "SEC_0001438133-24-000028": {
+  "adsh": "0001438133-24-000028",
+  "cik_str": "0001438133",
+  "name": "TANDEM DIABETES CARE INC",
+  "ticker": "TNDM"
+ },
+ "SEC_0000950170-24-020607": {
+  "adsh": "0000950170-24-020607",
+  "cik_str": "0001861560",
+  "name": "NUVALENT, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-020134": {
+  "adsh": "0000950170-25-020134",
+  "cik_str": "0000860730",
+  "name": "HCA HEALTHCARE, INC.",
+  "ticker": "HCA"
+ },
+ "SEC_0000950170-24-033482": {
+  "adsh": "0000950170-24-033482",
+  "cik_str": "0001720580",
+  "name": "ADICET BIO, INC.",
+  "ticker": "ACET"
+ },
+ "SEC_0001857154-24-000018": {
+  "adsh": "0001857154-24-000018",
+  "cik_str": "0001857154",
+  "name": "KRISPY KREME, INC.",
+  "ticker": "DNUT"
+ },
+ "SEC_0001680873-24-000010": {
+  "adsh": "0001680873-24-000010",
+  "cik_str": "0001680873",
+  "name": "HF FOODS GROUP INC.",
+  "ticker": "HFFG"
+ },
+ "SEC_0001549346-25-000011": {
+  "adsh": "0001549346-25-000011",
+  "cik_str": "0001549346",
+  "name": "SHUTTERSTOCK, INC.",
+  "ticker": "SSTK"
+ },
+ "SEC_0000068505-25-000012": {
+  "adsh": "0000068505-25-000012",
+  "cik_str": "0000068505",
+  "name": "MOTOROLA SOLUTIONS, INC.",
+  "ticker": "MSI"
+ },
+ "SEC_0000950170-25-042344": {
+  "adsh": "0000950170-25-042344",
+  "cik_str": "0001826457",
+  "name": "MONTE ROSA THERAPEUTICS, INC.",
+  "ticker": "GLUE"
+ },
+ "SEC_0000950170-25-035921": {
+  "adsh": "0000950170-25-035921",
+  "cik_str": "0001678660",
+  "name": "PRELUDE THERAPEUTICS INC",
+  "ticker": "PRLD"
+ },
+ "SEC_0001037646-24-000007": {
+  "adsh": "0001037646-24-000007",
+  "cik_str": "0001037646",
+  "name": "METTLER TOLEDO INTERNATIONAL INC/",
+  "ticker": "MTD"
+ },
+ "SEC_0000950170-25-024867": {
+  "adsh": "0000950170-25-024867",
+  "cik_str": "0001339605",
+  "name": "H&E EQUIPMENT SERVICES, INC.",
+  "ticker": ""
+ },
+ "SEC_0001555280-24-000143": {
+  "adsh": "0001555280-24-000143",
+  "cik_str": "0001555280",
+  "name": "ZOETIS INC.",
+  "ticker": "ZTS"
+ },
+ "SEC_0001674335-25-000055": {
+  "adsh": "0001674335-25-000055",
+  "cik_str": "0001674335",
+  "name": "JELD-WEN HOLDING, INC.",
+  "ticker": "JELD"
+ },
+ "SEC_0001632127-25-000033": {
+  "adsh": "0001632127-25-000033",
+  "cik_str": "0001632127",
+  "name": "CABLE ONE, INC.",
+  "ticker": "CABO"
+ },
+ "SEC_0000071829-25-000012": {
+  "adsh": "0000071829-25-000012",
+  "cik_str": "0000071829",
+  "name": "NPK INTERNATIONAL INC.",
+  "ticker": "NPKI"
+ },
+ "SEC_0000950170-25-028422": {
+  "adsh": "0000950170-25-028422",
+  "cik_str": "0001830033",
+  "name": "PURECYCLE TECHNOLOGIES, INC.",
+  "ticker": "PCTTW"
+ },
+ "SEC_0002007919-25-000019": {
+  "adsh": "0002007919-25-000019",
+  "cik_str": "0002007919",
+  "name": "INHIBRX BIOSCIENCES, INC.",
+  "ticker": "INBX"
+ },
+ "SEC_0001570585-24-000022": {
+  "adsh": "0001570585-24-000022",
+  "cik_str": "0001570585",
+  "name": "LIBERTY GLOBAL LTD.",
+  "ticker": "LBTYK"
+ },
+ "SEC_0001558370-24-002772": {
+  "adsh": "0001558370-24-002772",
+  "cik_str": "0001227636",
+  "name": "NEURONETICS, INC.",
+  "ticker": "STIM"
+ },
+ "SEC_0000852772-24-000026": {
+  "adsh": "0000852772-24-000026",
+  "cik_str": "0000852772",
+  "name": "DENNY'S CORP",
+  "ticker": ""
+ },
+ "SEC_0001628280-25-011370": {
+  "adsh": "0001628280-25-011370",
+  "cik_str": "0001820872",
+  "name": "GLOBAL BUSINESS TRAVEL GROUP, INC.",
+  "ticker": ""
+ },
+ "SEC_0001600641-25-000011": {
+  "adsh": "0001600641-25-000011",
+  "cik_str": "0001600641",
+  "name": "1STDIBS.COM, INC.",
+  "ticker": "DIBS"
+ },
+ "SEC_0000945841-24-000021": {
+  "adsh": "0000945841-24-000021",
+  "cik_str": "0000945841",
+  "name": "POOL CORP",
+  "ticker": "POOL"
+ },
+ "SEC_0001558370-25-004007": {
+  "adsh": "0001558370-25-004007",
+  "cik_str": "0001671941",
+  "name": "ANGEL STUDIOS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001965040-25-000015": {
+  "adsh": "0001965040-25-000015",
+  "cik_str": "0001965040",
+  "name": "FORTREA HOLDINGS INC.",
+  "ticker": "FTRE"
+ },
+ "SEC_0001585364-24-000009": {
+  "adsh": "0001585364-24-000009",
+  "cik_str": "0001585364",
+  "name": "PERRIGO CO PLC",
+  "ticker": "PRGO"
+ },
+ "SEC_0000950170-24-036484": {
+  "adsh": "0000950170-24-036484",
+  "cik_str": "0001971543",
+  "name": "MURAL ONCOLOGY PLC",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-027906": {
+  "adsh": "0000950170-25-027906",
+  "cik_str": "0001020214",
+  "name": "CERUS CORP",
+  "ticker": "CERS"
+ },
+ "SEC_0001628280-25-011821": {
+  "adsh": "0001628280-25-011821",
+  "cik_str": "0001840856",
+  "name": "SOUNDHOUND AI, INC.",
+  "ticker": "SOUNW"
+ },
+ "SEC_0001701541-25-000016": {
+  "adsh": "0001701541-25-000016",
+  "cik_str": "0001701541",
+  "name": "BLACK DIAMOND THERAPEUTICS, INC.",
+  "ticker": "BDTX"
+ },
+ "SEC_0001590364-25-000006": {
+  "adsh": "0001590364-25-000006",
+  "cik_str": "0001590364",
+  "name": "FTAI AVIATION LTD.",
+  "ticker": "FTAIM"
+ },
+ "SEC_0000100517-25-000046": {
+  "adsh": "0000100517-25-000046",
+  "cik_str": "0000100517",
+  "name": "UNITED AIRLINES HOLDINGS, INC.",
+  "ticker": "UAL"
+ },
+ "SEC_0000950170-25-024407": {
+  "adsh": "0000950170-25-024407",
+  "cik_str": "0001372020",
+  "name": "GREAT LAKES DREDGE & DOCK CORP",
+  "ticker": ""
+ },
+ "SEC_0001018724-24-000008": {
+  "adsh": "0001018724-24-000008",
+  "cik_str": "0001018724",
+  "name": "AMAZON COM INC",
+  "ticker": "AMZN"
+ },
+ "SEC_0001628280-24-009495": {
+  "adsh": "0001628280-24-009495",
+  "cik_str": "0000890447",
+  "name": "VERTEX ENERGY INC.",
+  "ticker": ""
+ },
+ "SEC_0001628280-25-013983": {
+  "adsh": "0001628280-25-013983",
+  "cik_str": "0001041024",
+  "name": "ROCKWELL MEDICAL, INC.",
+  "ticker": "RMTI"
+ },
+ "SEC_0001558370-25-001513": {
+  "adsh": "0001558370-25-001513",
+  "cik_str": "0001278027",
+  "name": "B&G FOODS, INC.",
+  "ticker": "BGS"
+ },
+ "SEC_0001628280-25-012661": {
+  "adsh": "0001628280-25-012661",
+  "cik_str": "0001604868",
+  "name": "GROWGENERATION CORP.",
+  "ticker": "GRWG"
+ },
+ "SEC_0001558370-24-002205": {
+  "adsh": "0001558370-24-002205",
+  "cik_str": "0001503274",
+  "name": "QUANTERIX CORP",
+  "ticker": "QTRX"
+ },
+ "SEC_0001628280-25-007817": {
+  "adsh": "0001628280-25-007817",
+  "cik_str": "0001959348",
+  "name": "WK KELLOGG CO",
+  "ticker": ""
+ },
+ "SEC_0001424929-25-000007": {
+  "adsh": "0001424929-25-000007",
+  "cik_str": "0001424929",
+  "name": "FOX FACTORY HOLDING CORP",
+  "ticker": "FOXF"
+ },
+ "SEC_0001558370-25-002049": {
+  "adsh": "0001558370-25-002049",
+  "cik_str": "0001093691",
+  "name": "PLUG POWER INC",
+  "ticker": "PLUG"
+ },
+ "SEC_0001996810-25-000011": {
+  "adsh": "0001996810-25-000011",
+  "cik_str": "0001996810",
+  "name": "GE VERNOVA INC.",
+  "ticker": "GEV"
+ },
+ "SEC_0000104169-24-000056": {
+  "adsh": "0000104169-24-000056",
+  "cik_str": "0000104169",
+  "name": "WALMART INC.",
+  "ticker": "WMT"
+ },
+ "SEC_0000950170-24-022649": {
+  "adsh": "0000950170-24-022649",
+  "cik_str": "0001949543",
+  "name": "SITIO ROYALTIES CORP.",
+  "ticker": ""
+ },
+ "SEC_0001628280-25-008245": {
+  "adsh": "0001628280-25-008245",
+  "cik_str": "0001706431",
+  "name": "VIR BIOTECHNOLOGY, INC.",
+  "ticker": "VIR"
+ },
+ "SEC_0001392972-24-000025": {
+  "adsh": "0001392972-24-000025",
+  "cik_str": "0001392972",
+  "name": "PROS HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000926326-24-000008": {
+  "adsh": "0000926326-24-000008",
+  "cik_str": "0000926326",
+  "name": "OMNICELL, INC.",
+  "ticker": "OMCL"
+ },
+ "SEC_0000950170-24-022654": {
+  "adsh": "0000950170-24-022654",
+  "cik_str": "0001758488",
+  "name": "ONESPAWORLD HOLDINGS LTD",
+  "ticker": "OSW"
+ },
+ "SEC_0000950170-24-018750": {
+  "adsh": "0000950170-24-018750",
+  "cik_str": "0001339605",
+  "name": "H&E EQUIPMENT SERVICES, INC.",
+  "ticker": ""
+ },
+ "SEC_0001315098-25-000033": {
+  "adsh": "0001315098-25-000033",
+  "cik_str": "0001315098",
+  "name": "ROBLOX CORP",
+  "ticker": "RBLX"
+ },
+ "SEC_0001616707-25-000022": {
+  "adsh": "0001616707-25-000022",
+  "cik_str": "0001616707",
+  "name": "WAYFAIR INC.",
+  "ticker": "W"
+ },
+ "SEC_0000950170-24-017647": {
+  "adsh": "0000950170-24-017647",
+  "cik_str": "0001128928",
+  "name": "FLOWERS FOODS INC",
+  "ticker": "FLO"
+ },
+ "SEC_0001174922-24-000046": {
+  "adsh": "0001174922-24-000046",
+  "cik_str": "0001174922",
+  "name": "WYNN RESORTS LTD",
+  "ticker": "WYNN"
+ },
+ "SEC_0000821483-24-000008": {
+  "adsh": "0000821483-24-000008",
+  "cik_str": "0000821483",
+  "name": "PAR PACIFIC HOLDINGS, INC.",
+  "ticker": "PARR"
+ },
+ "SEC_0000950170-24-027341": {
+  "adsh": "0000950170-24-027341",
+  "cik_str": "0001272842",
+  "name": "AIRGAIN INC",
+  "ticker": "AIRG"
+ },
+ "SEC_0001437749-24-006970": {
+  "adsh": "0001437749-24-006970",
+  "cik_str": "0001173489",
+  "name": "CEVA INC",
+  "ticker": "CEVA"
+ },
+ "SEC_0001628280-24-006354": {
+  "adsh": "0001628280-24-006354",
+  "cik_str": "0001512673",
+  "name": "BLOCK, INC.",
+  "ticker": "BSQKZ"
+ },
+ "SEC_0001753539-24-000032": {
+  "adsh": "0001753539-24-000032",
+  "cik_str": "0001753539",
+  "name": "BLACKSKY TECHNOLOGY INC.",
+  "ticker": "BKSY"
+ },
+ "SEC_0000950170-25-029068": {
+  "adsh": "0000950170-25-029068",
+  "cik_str": "0001789832",
+  "name": "HESS MIDSTREAM LP",
+  "ticker": "HESM"
+ },
+ "SEC_0001619856-24-000013": {
+  "adsh": "0001619856-24-000013",
+  "cik_str": "0001619856",
+  "name": "CARIBOU BIOSCIENCES, INC.",
+  "ticker": "CRBU"
+ },
+ "SEC_0000047111-25-000014": {
+  "adsh": "0000047111-25-000014",
+  "cik_str": "0000047111",
+  "name": "HERSHEY CO",
+  "ticker": "HSY"
+ },
+ "SEC_0001682852-24-000015": {
+  "adsh": "0001682852-24-000015",
+  "cik_str": "0001682852",
+  "name": "MODERNA, INC.",
+  "ticker": "MRNA"
+ },
+ "SEC_0001558370-25-003004": {
+  "adsh": "0001558370-25-003004",
+  "cik_str": "0001051627",
+  "name": "AXT INC",
+  "ticker": "AXTI"
+ },
+ "SEC_0001590895-24-000051": {
+  "adsh": "0001590895-24-000051",
+  "cik_str": "0001590895",
+  "name": "CAESARS ENTERTAINMENT, INC.",
+  "ticker": "CZR"
+ },
+ "SEC_0001091667-24-000028": {
+  "adsh": "0001091667-24-000028",
+  "cik_str": "0001091667",
+  "name": "CHARTER COMMUNICATIONS, INC. /MO/",
+  "ticker": "CHTRP"
+ },
+ "SEC_0001834584-24-000023": {
+  "adsh": "0001834584-24-000023",
+  "cik_str": "0001834584",
+  "name": "COUPANG, INC.",
+  "ticker": "CPNG"
+ },
+ "SEC_0000701985-24-000010": {
+  "adsh": "0000701985-24-000010",
+  "cik_str": "0000701985",
+  "name": "BATH & BODY WORKS, INC.",
+  "ticker": "BBWI"
+ },
+ "SEC_0001964738-25-000019": {
+  "adsh": "0001964738-25-000019",
+  "cik_str": "0001964738",
+  "name": "SOLVENTUM CORP",
+  "ticker": "SOLV"
+ },
+ "SEC_0001628280-24-008632": {
+  "adsh": "0001628280-24-008632",
+  "cik_str": "0001484769",
+  "name": "FUBOTV INC. /FL",
+  "ticker": "FUBO"
+ },
+ "SEC_0001558370-24-002902": {
+  "adsh": "0001558370-24-002902",
+  "cik_str": "0001393434",
+  "name": "OCULAR THERAPEUTIX, INC",
+  "ticker": "OCUL"
+ },
+ "SEC_0000950170-25-028390": {
+  "adsh": "0000950170-25-028390",
+  "cik_str": "0001816736",
+  "name": "DISC MEDICINE, INC.",
+  "ticker": "IRON"
+ },
+ "SEC_0001140361-24-016673": {
+  "adsh": "0001140361-24-016673",
+  "cik_str": "0001829280",
+  "name": "FORIAN INC.",
+  "ticker": ""
+ },
+ "SEC_0001410578-24-000124": {
+  "adsh": "0001410578-24-000124",
+  "cik_str": "0000903651",
+  "name": "INNODATA INC",
+  "ticker": "INOD"
+ },
+ "SEC_0001466258-25-000039": {
+  "adsh": "0001466258-25-000039",
+  "cik_str": "0001466258",
+  "name": "TRANE TECHNOLOGIES PLC",
+  "ticker": "TT"
+ },
+ "SEC_0001657312-25-000010": {
+  "adsh": "0001657312-25-000010",
+  "cik_str": "0001657312",
+  "name": "VERONA PHARMA PLC",
+  "ticker": ""
+ },
+ "SEC_0001714899-25-000066": {
+  "adsh": "0001714899-25-000066",
+  "cik_str": "0001714899",
+  "name": "DENALI THERAPEUTICS INC.",
+  "ticker": "DNLI"
+ },
+ "SEC_0001845022-24-000020": {
+  "adsh": "0001845022-24-000020",
+  "cik_str": "0001845022",
+  "name": "COUCHBASE, INC.",
+  "ticker": ""
+ },
+ "SEC_0000030625-25-000039": {
+  "adsh": "0000030625-25-000039",
+  "cik_str": "0000030625",
+  "name": "FLOWSERVE CORP",
+  "ticker": "FLS"
+ },
+ "SEC_0001582961-24-000031": {
+  "adsh": "0001582961-24-000031",
+  "cik_str": "0001582961",
+  "name": "DIGITALOCEAN HOLDINGS, INC.",
+  "ticker": "DOCN"
+ },
+ "SEC_0001655210-24-000025": {
+  "adsh": "0001655210-24-000025",
+  "cik_str": "0001655210",
+  "name": "BEYOND MEAT, INC.",
+  "ticker": "BYND"
+ },
+ "SEC_0001158463-25-000005": {
+  "adsh": "0001158463-25-000005",
+  "cik_str": "0001158463",
+  "name": "JETBLUE AIRWAYS CORP",
+  "ticker": "JBLU"
+ },
+ "SEC_0000950170-24-015847": {
+  "adsh": "0000950170-24-015847",
+  "cik_str": "0001050446",
+  "name": "MICROSTRATEGY INC",
+  "ticker": "STRD"
+ },
+ "SEC_0001681459-25-000036": {
+  "adsh": "0001681459-25-000036",
+  "cik_str": "0001681459",
+  "name": "TECHNIPFMC PLC",
+  "ticker": "FTI"
+ },
+ "SEC_0000950170-24-024024": {
+  "adsh": "0000950170-24-024024",
+  "cik_str": "0000902791",
+  "name": "BARRETT BUSINESS SERVICES INC",
+  "ticker": "BBSI"
+ },
+ "SEC_0000794323-24-000004": {
+  "adsh": "0000794323-24-000004",
+  "cik_str": "0000794323",
+  "name": "LEVEL 3 PARENT, LLC",
+  "ticker": ""
+ },
+ "SEC_0001530979-24-000028": {
+  "adsh": "0001530979-24-000028",
+  "cik_str": "0001530979",
+  "name": "HONEST COMPANY, INC.",
+  "ticker": "HNST"
+ },
+ "SEC_0001558370-25-002867": {
+  "adsh": "0001558370-25-002867",
+  "cik_str": "0001735438",
+  "name": "MEIRAGTX HOLDINGS PLC",
+  "ticker": "MGTX"
+ },
+ "SEC_0000701985-25-000011": {
+  "adsh": "0000701985-25-000011",
+  "cik_str": "0000701985",
+  "name": "BATH & BODY WORKS, INC.",
+  "ticker": "BBWI"
+ },
+ "SEC_0000950170-25-026066": {
+  "adsh": "0000950170-25-026066",
+  "cik_str": "0000884624",
+  "name": "ORTHOFIX MEDICAL INC.",
+  "ticker": "OFIX"
+ },
+ "SEC_0000014930-25-000025": {
+  "adsh": "0000014930-25-000025",
+  "cik_str": "0000014930",
+  "name": "BRUNSWICK CORP",
+  "ticker": "BC-PC"
+ },
+ "SEC_0001477932-24-001002": {
+  "adsh": "0001477932-24-001002",
+  "cik_str": "0001084554",
+  "name": "LIGHTBRIDGE CORP",
+  "ticker": "LTBR"
+ },
+ "SEC_0000950170-24-032101": {
+  "adsh": "0000950170-24-032101",
+  "cik_str": "0001819253",
+  "name": "BIOTE CORP.",
+  "ticker": "BTMD"
+ },
+ "SEC_0001437749-24-009815": {
+  "adsh": "0001437749-24-009815",
+  "cik_str": "0001625101",
+  "name": "PULSE BIOSCIENCES, INC.",
+  "ticker": "PLSE"
+ },
+ "SEC_0001628280-25-012470": {
+  "adsh": "0001628280-25-012470",
+  "cik_str": "0001517022",
+  "name": "AKEBIA THERAPEUTICS, INC.",
+  "ticker": "AKBA"
+ },
+ "SEC_0000950170-24-038024": {
+  "adsh": "0000950170-24-038024",
+  "cik_str": "0001887944",
+  "name": "SHIMMICK CORP",
+  "ticker": "SHIM"
+ },
+ "SEC_0000950170-24-034163": {
+  "adsh": "0000950170-24-034163",
+  "cik_str": "0001856725",
+  "name": "RANI THERAPEUTICS HOLDINGS, INC.",
+  "ticker": "RANI"
+ },
+ "SEC_0001789769-24-000036": {
+  "adsh": "0001789769-24-000036",
+  "cik_str": "0001789769",
+  "name": "INSTIL BIO, INC.",
+  "ticker": "TIL"
+ },
+ "SEC_0001660280-25-000034": {
+  "adsh": "0001660280-25-000034",
+  "cik_str": "0001660280",
+  "name": "TENABLE HOLDINGS, INC.",
+  "ticker": "TENB"
+ },
+ "SEC_0001571996-24-000036": {
+  "adsh": "0001571996-24-000036",
+  "cik_str": "0001571996",
+  "name": "DELL TECHNOLOGIES INC.",
+  "ticker": "DELL"
+ },
+ "SEC_0001870600-24-000024": {
+  "adsh": "0001870600-24-000024",
+  "cik_str": "0001870600",
+  "name": "SOLO BRANDS, INC.",
+  "ticker": "SBDS"
+ },
+ "SEC_0001110611-25-000004": {
+  "adsh": "0001110611-25-000004",
+  "cik_str": "0001110611",
+  "name": "ON24 INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-022055": {
+  "adsh": "0000950170-24-022055",
+  "cik_str": "0001651311",
+  "name": "MERUS N.V.",
+  "ticker": ""
+ },
+ "SEC_0000040545-24-000027": {
+  "adsh": "0000040545-24-000027",
+  "cik_str": "0000040545",
+  "name": "GENERAL ELECTRIC CO",
+  "ticker": "GE"
+ },
+ "SEC_0001816233-24-000078": {
+  "adsh": "0001816233-24-000078",
+  "cik_str": "0001816233",
+  "name": "SHARECARE, INC.",
+  "ticker": ""
+ },
+ "SEC_0001111335-24-000018": {
+  "adsh": "0001111335-24-000018",
+  "cik_str": "0001111335",
+  "name": "VISTEON CORP",
+  "ticker": "VC"
+ },
+ "SEC_0000935036-24-000007": {
+  "adsh": "0000935036-24-000007",
+  "cik_str": "0000935036",
+  "name": "ACI WORLDWIDE, INC.",
+  "ticker": "ACIW"
+ },
+ "SEC_0001628280-25-009420": {
+  "adsh": "0001628280-25-009420",
+  "cik_str": "0001484769",
+  "name": "FUBOTV INC. /FL",
+  "ticker": "FUBO"
+ },
+ "SEC_0001437749-25-010193": {
+  "adsh": "0001437749-25-010193",
+  "cik_str": "0001697851",
+  "name": "REKOR SYSTEMS, INC.",
+  "ticker": "REKR"
+ },
+ "SEC_0000915389-25-000012": {
+  "adsh": "0000915389-25-000012",
+  "cik_str": "0000915389",
+  "name": "EASTMAN CHEMICAL CO",
+  "ticker": "EMN"
+ },
+ "SEC_0000950170-25-035772": {
+  "adsh": "0000950170-25-035772",
+  "cik_str": "0001891856",
+  "name": "GEN RESTAURANT GROUP, INC.",
+  "ticker": "GENK"
+ },
+ "SEC_0001558370-24-002036": {
+  "adsh": "0001558370-24-002036",
+  "cik_str": "0001425205",
+  "name": "IOVANCE BIOTHERAPEUTICS, INC.",
+  "ticker": "IOVA"
+ },
+ "SEC_0001438533-25-000010": {
+  "adsh": "0001438533-25-000010",
+  "cik_str": "0001438533",
+  "name": "TRAVERE THERAPEUTICS, INC.",
+  "ticker": "TVTX"
+ },
+ "SEC_0000107815-25-000105": {
+  "adsh": "0000107815-25-000105",
+  "cik_str": "0000107815",
+  "name": "WISCONSIN ELECTRIC POWER CO",
+  "ticker": "WELPP"
+ },
+ "SEC_0001992243-25-000010": {
+  "adsh": "0001992243-25-000010",
+  "cik_str": "0001992243",
+  "name": "T1 ENERGY INC.",
+  "ticker": "TE"
+ },
+ "SEC_0000950170-25-042673": {
+  "adsh": "0000950170-25-042673",
+  "cik_str": "0001426800",
+  "name": "ASSEMBLY BIOSCIENCES, INC.",
+  "ticker": "ASMB"
+ },
+ "SEC_0001558370-25-002169": {
+  "adsh": "0001558370-25-002169",
+  "cik_str": "0001034842",
+  "name": "RIGEL PHARMACEUTICALS INC",
+  "ticker": "RIGL"
+ },
+ "SEC_0001828185-25-000021": {
+  "adsh": "0001828185-25-000021",
+  "cik_str": "0001828185",
+  "name": "BARINTHUS BIOTHERAPEUTICS PLC.",
+  "ticker": ""
+ },
+ "SEC_0000008063-25-000017": {
+  "adsh": "0000008063-25-000017",
+  "cik_str": "0000008063",
+  "name": "ASTRONICS CORP",
+  "ticker": "ATROB"
+ },
+ "SEC_0001898795-24-000066": {
+  "adsh": "0001898795-24-000066",
+  "cik_str": "0001898795",
+  "name": "LIVEWIRE GROUP, INC.",
+  "ticker": "LVWRW"
+ },
+ "SEC_0000950170-24-022676": {
+  "adsh": "0000950170-24-022676",
+  "cik_str": "0001302028",
+  "name": "MANITEX INTERNATIONAL, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-025067": {
+  "adsh": "0000950170-24-025067",
+  "cik_str": "0001579214",
+  "name": "EMERALD HOLDING, INC.",
+  "ticker": ""
+ },
+ "SEC_0001384101-24-000017": {
+  "adsh": "0001384101-24-000017",
+  "cik_str": "0001384101",
+  "name": "VERACYTE, INC.",
+  "ticker": "VCYT"
+ },
+ "SEC_0001558370-25-003017": {
+  "adsh": "0001558370-25-003017",
+  "cik_str": "0000314203",
+  "name": "MCEWEN MINING INC.",
+  "ticker": "MUX"
+ },
+ "SEC_0001628280-24-005284": {
+  "adsh": "0001628280-24-005284",
+  "cik_str": "0000931015",
+  "name": "POLARIS INC.",
+  "ticker": "PII"
+ },
+ "SEC_0001059556-25-000025": {
+  "adsh": "0001059556-25-000025",
+  "cik_str": "0001059556",
+  "name": "MOODYS CORP /DE/",
+  "ticker": "MCO"
+ },
+ "SEC_0001108426-25-000014": {
+  "adsh": "0001108426-25-000014",
+  "cik_str": "0001108426",
+  "name": "TXNM ENERGY INC",
+  "ticker": "TXNM"
+ },
+ "SEC_0000950170-24-023119": {
+  "adsh": "0000950170-24-023119",
+  "cik_str": "0001770121",
+  "name": "SANA BIOTECHNOLOGY, INC.",
+  "ticker": "SANA"
+ },
+ "SEC_0001556739-25-000015": {
+  "adsh": "0001556739-25-000015",
+  "cik_str": "0001556739",
+  "name": "THRYV HOLDINGS, INC.",
+  "ticker": "THRY"
+ },
+ "SEC_0000950170-25-030897": {
+  "adsh": "0000950170-25-030897",
+  "cik_str": "0001109354",
+  "name": "BRUKER CORP",
+  "ticker": "BRKRP"
+ },
+ "SEC_0001002910-25-000055": {
+  "adsh": "0001002910-25-000055",
+  "cik_str": "0001002910",
+  "name": "AMEREN CORP",
+  "ticker": "AEE"
+ },
+ "SEC_0001653558-24-000039": {
+  "adsh": "0001653558-24-000039",
+  "cik_str": "0001653558",
+  "name": "PRIORITY TECHNOLOGY HOLDINGS, INC.",
+  "ticker": "PRTHU"
+ },
+ "SEC_0001324404-24-000008": {
+  "adsh": "0001324404-24-000008",
+  "cik_str": "0001324404",
+  "name": "CF INDUSTRIES HOLDINGS, INC.",
+  "ticker": "CF"
+ },
+ "SEC_0001628280-25-013103": {
+  "adsh": "0001628280-25-013103",
+  "cik_str": "0001898496",
+  "name": "GETTY IMAGES HOLDINGS, INC.",
+  "ticker": "GETYQ"
+ },
+ "SEC_0000950170-24-023961": {
+  "adsh": "0000950170-24-023961",
+  "cik_str": "0001396033",
+  "name": "LL FLOORING HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001286139-25-000044": {
+  "adsh": "0001286139-25-000044",
+  "cik_str": "0001286139",
+  "name": "LEGALZOOM.COM, INC.",
+  "ticker": "LZ"
+ },
+ "SEC_0001345126-24-000016": {
+  "adsh": "0001345126-24-000016",
+  "cik_str": "0001345126",
+  "name": "COMPASS DIVERSIFIED HOLDINGS",
+  "ticker": "CODI-PA"
+ },
+ "SEC_0001437749-25-009832": {
+  "adsh": "0001437749-25-009832",
+  "cik_str": "0001307579",
+  "name": "LIQTECH INTERNATIONAL INC",
+  "ticker": "LIQT"
+ },
+ "SEC_0001628280-24-012572": {
+  "adsh": "0001628280-24-012572",
+  "cik_str": "0001041024",
+  "name": "ROCKWELL MEDICAL, INC.",
+  "ticker": "RMTI"
+ },
+ "SEC_0001846253-24-000006": {
+  "adsh": "0001846253-24-000006",
+  "cik_str": "0001846253",
+  "name": "OMNIAB, INC.",
+  "ticker": "OABIW"
+ },
+ "SEC_0001703056-24-000020": {
+  "adsh": "0001703056-24-000020",
+  "cik_str": "0001703056",
+  "name": "ADT INC.",
+  "ticker": "ADT"
+ },
+ "SEC_0001819790-25-000011": {
+  "adsh": "0001819790-25-000011",
+  "cik_str": "0001819790",
+  "name": "TARSUS PHARMACEUTICALS, INC.",
+  "ticker": "TARS"
+ },
+ "SEC_0001040161-24-000010": {
+  "adsh": "0001040161-24-000010",
+  "cik_str": "0001040161",
+  "name": "PIXELWORKS, INC",
+  "ticker": "PXLW"
+ },
+ "SEC_0000049826-24-000008": {
+  "adsh": "0000049826-24-000008",
+  "cik_str": "0000049826",
+  "name": "ILLINOIS TOOL WORKS INC",
+  "ticker": "ITW"
+ },
+ "SEC_0001558370-24-003051": {
+  "adsh": "0001558370-24-003051",
+  "cik_str": "0001819576",
+  "name": "LIQUIDIA CORP",
+  "ticker": "LQDA"
+ },
+ "SEC_0001921963-25-000029": {
+  "adsh": "0001921963-25-000029",
+  "cik_str": "0001921963",
+  "name": "ATMUS FILTRATION TECHNOLOGIES INC.",
+  "ticker": "ATMU"
+ },
+ "SEC_0001437749-25-001497": {
+  "adsh": "0001437749-25-001497",
+  "cik_str": "0000740664",
+  "name": "R F INDUSTRIES LTD",
+  "ticker": "RFIL"
+ },
+ "SEC_0000041719-24-000007": {
+  "adsh": "0000041719-24-000007",
+  "cik_str": "0000041719",
+  "name": "GLATFELTER CORP",
+  "ticker": "MAGN"
+ },
+ "SEC_0000950170-24-027920": {
+  "adsh": "0000950170-24-027920",
+  "cik_str": "0001160308",
+  "name": "SAVARA INC",
+  "ticker": "SVRA"
+ },
+ "SEC_0000950170-24-021155": {
+  "adsh": "0000950170-24-021155",
+  "cik_str": "0001756262",
+  "name": "TRANSMEDICS GROUP, INC.",
+  "ticker": "TMDX"
+ },
+ "SEC_0001558370-24-001630": {
+  "adsh": "0001558370-24-001630",
+  "cik_str": "0001192448",
+  "name": "GLAUKOS CORP",
+  "ticker": "GKOS"
+ },
+ "SEC_0001563190-25-000050": {
+  "adsh": "0001563190-25-000050",
+  "cik_str": "0001563190",
+  "name": "COMPASS, INC.",
+  "ticker": "COMP"
+ },
+ "SEC_0001437749-25-005544": {
+  "adsh": "0001437749-25-005544",
+  "cik_str": "0001512499",
+  "name": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+  "ticker": "LIND"
+ },
+ "SEC_0002040266-25-000007": {
+  "adsh": "0002040266-25-000007",
+  "cik_str": "0001841666",
+  "name": "APA CORP",
+  "ticker": "APA"
+ },
+ "SEC_0001655210-25-000034": {
+  "adsh": "0001655210-25-000034",
+  "cik_str": "0001655210",
+  "name": "BEYOND MEAT, INC.",
+  "ticker": "BYND"
+ },
+ "SEC_0001437749-25-006116": {
+  "adsh": "0001437749-25-006116",
+  "cik_str": "0000846913",
+  "name": "FUEL TECH, INC.",
+  "ticker": "FTEK"
+ },
+ "SEC_0000950170-24-038009": {
+  "adsh": "0000950170-24-038009",
+  "cik_str": "0001637715",
+  "name": "RENEO PHARMACEUTICALS, INC.",
+  "ticker": "OKUR"
+ },
+ "SEC_0000950170-25-028391": {
+  "adsh": "0000950170-25-028391",
+  "cik_str": "0000091882",
+  "name": "DOMINION ENERGY SOUTH CAROLINA, INC.",
+  "ticker": ""
+ },
+ "SEC_0001030894-25-000014": {
+  "adsh": "0001030894-25-000014",
+  "cik_str": "0001030894",
+  "name": "CELESTICA INC",
+  "ticker": "CLS"
+ },
+ "SEC_0001628280-25-007980": {
+  "adsh": "0001628280-25-007980",
+  "cik_str": "0001157601",
+  "name": "MADRIGAL PHARMACEUTICALS, INC.",
+  "ticker": "MDGL"
+ },
+ "SEC_0000950170-24-014934": {
+  "adsh": "0000950170-24-014934",
+  "cik_str": "0001597553",
+  "name": "SAGE THERAPEUTICS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001047340-24-000017": {
+  "adsh": "0001047340-24-000017",
+  "cik_str": "0001047340",
+  "name": "FRESH DEL MONTE PRODUCE INC",
+  "ticker": "DMC"
+ },
+ "SEC_0000072333-24-000031": {
+  "adsh": "0000072333-24-000031",
+  "cik_str": "0000072333",
+  "name": "NORDSTROM INC",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-021098": {
+  "adsh": "0000950170-24-021098",
+  "cik_str": "0001116942",
+  "name": "TTM TECHNOLOGIES INC",
+  "ticker": "TTMI"
+ },
+ "SEC_0001280058-24-000013": {
+  "adsh": "0001280058-24-000013",
+  "cik_str": "0001280058",
+  "name": "BLACKBAUD INC",
+  "ticker": "BLKB"
+ },
+ "SEC_0001628280-25-007620": {
+  "adsh": "0001628280-25-007620",
+  "cik_str": "0000789460",
+  "name": "WORLD KINECT CORP",
+  "ticker": "WKC"
+ },
+ "SEC_0000950170-24-027159": {
+  "adsh": "0000950170-24-027159",
+  "cik_str": "0001854139",
+  "name": "ZEVIA PBC",
+  "ticker": "ZVIA"
+ },
+ "SEC_0000950170-25-046124": {
+  "adsh": "0000950170-25-046124",
+  "cik_str": "0001863127",
+  "name": "TYRA BIOSCIENCES, INC.",
+  "ticker": "TYRA"
+ },
+ "SEC_0001588978-24-000006": {
+  "adsh": "0001588978-24-000006",
+  "cik_str": "0001588978",
+  "name": "PROCEPT BIOROBOTICS CORP",
+  "ticker": "PRCT"
+ },
+ "SEC_0001628280-25-007740": {
+  "adsh": "0001628280-25-007740",
+  "cik_str": "0001725255",
+  "name": "ADAPTHEALTH CORP.",
+  "ticker": "AHCO"
+ },
+ "SEC_0001385849-25-000004": {
+  "adsh": "0001385849-25-000004",
+  "cik_str": "0001385849",
+  "name": "ENERGY FUELS INC",
+  "ticker": "UUUU"
+ },
+ "SEC_0000059478-25-000067": {
+  "adsh": "0000059478-25-000067",
+  "cik_str": "0000059478",
+  "name": "ELI LILLY & CO",
+  "ticker": "LLY"
+ },
+ "SEC_0001171759-24-000011": {
+  "adsh": "0001171759-24-000011",
+  "cik_str": "0001171759",
+  "name": "RED ROBIN GOURMET BURGERS INC",
+  "ticker": "RRGB"
+ },
+ "SEC_0001477932-24-000230": {
+  "adsh": "0001477932-24-000230",
+  "cik_str": "0001437925",
+  "name": "GOLDEN MATRIX GROUP, INC.",
+  "ticker": "MRDN"
+ },
+ "SEC_0001628280-24-009010": {
+  "adsh": "0001628280-24-009010",
+  "cik_str": "0001398733",
+  "name": "AQUESTIVE THERAPEUTICS, INC.",
+  "ticker": "AQST"
+ },
+ "SEC_0001736730-25-000022": {
+  "adsh": "0001736730-25-000022",
+  "cik_str": "0001736730",
+  "name": "CAMP4 THERAPEUTICS CORP",
+  "ticker": "CAMP"
+ },
+ "SEC_0000950170-25-047539": {
+  "adsh": "0000950170-25-047539",
+  "cik_str": "0001351636",
+  "name": "SOUNDTHINKING, INC.",
+  "ticker": ""
+ },
+ "SEC_0001193311-25-000006": {
+  "adsh": "0001193311-25-000006",
+  "cik_str": "0001193311",
+  "name": "ONCOR ELECTRIC DELIVERY CO LLC",
+  "ticker": ""
+ },
+ "SEC_0000950170-25-038044": {
+  "adsh": "0000950170-25-038044",
+  "cik_str": "0001178253",
+  "name": "SCYNEXIS INC",
+  "ticker": "SCYX"
+ },
+ "SEC_0000950170-24-031143": {
+  "adsh": "0000950170-24-031143",
+  "cik_str": "0001789972",
+  "name": "CULLINAN ONCOLOGY, INC.",
+  "ticker": "CGEM"
+ },
+ "SEC_0001558370-24-002380": {
+  "adsh": "0001558370-24-002380",
+  "cik_str": "0001711933",
+  "name": "AKOYA BIOSCIENCES, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-021078": {
+  "adsh": "0000950170-24-021078",
+  "cik_str": "0001805387",
+  "name": "CEREVEL THERAPEUTICS HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000094845-24-000010": {
+  "adsh": "0000094845-24-000010",
+  "cik_str": "0000094845",
+  "name": "LEVI STRAUSS & CO",
+  "ticker": "LEVI"
+ },
+ "SEC_0001039684-25-000036": {
+  "adsh": "0001039684-25-000036",
+  "cik_str": "0001039684",
+  "name": "ONEOK INC /NEW/",
+  "ticker": "OKE"
+ },
+ "SEC_0000950170-25-030878": {
+  "adsh": "0000950170-25-030878",
+  "cik_str": "0001726445",
+  "name": "SEER, INC.",
+  "ticker": "SEER"
+ },
+ "SEC_0000950170-24-031826": {
+  "adsh": "0000950170-24-031826",
+  "cik_str": "0001823466",
+  "name": "FISCALNOTE HOLDINGS, INC.",
+  "ticker": "NOTEW"
+ },
+ "SEC_0000950170-25-047212": {
+  "adsh": "0000950170-25-047212",
+  "cik_str": "0001583648",
+  "name": "PALVELLA THERAPEUTICS, INC.",
+  "ticker": "PVLA"
+ },
+ "SEC_0001759425-25-000014": {
+  "adsh": "0001759425-25-000014",
+  "cik_str": "0001759425",
+  "name": "MIRUM PHARMACEUTICALS, INC.",
+  "ticker": "MIRM"
+ },
+ "SEC_0001550695-25-000008": {
+  "adsh": "0001550695-25-000008",
+  "cik_str": "0001550695",
+  "name": "PERFORMANT HEALTHCARE INC",
+  "ticker": ""
+ },
+ "SEC_0001489393-25-000008": {
+  "adsh": "0001489393-25-000008",
+  "cik_str": "0001489393",
+  "name": "LYONDELLBASELL INDUSTRIES N.V.",
+  "ticker": "LYB"
+ },
+ "SEC_0001477449-24-000023": {
+  "adsh": "0001477449-24-000023",
+  "cik_str": "0001477449",
+  "name": "TELADOC HEALTH, INC.",
+  "ticker": "TDOC"
+ },
+ "SEC_0001402829-25-000005": {
+  "adsh": "0001402829-25-000005",
+  "cik_str": "0001402829",
+  "name": "ORION GROUP HOLDINGS INC",
+  "ticker": "ORN"
+ },
+ "SEC_0000950170-24-029241": {
+  "adsh": "0000950170-24-029241",
+  "cik_str": "0001372612",
+  "name": "BOX INC",
+  "ticker": "BXCAP"
+ },
+ "SEC_0000950170-25-027757": {
+  "adsh": "0000950170-25-027757",
+  "cik_str": "0001876588",
+  "name": "ZIMVIE INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-020383": {
+  "adsh": "0000950170-24-020383",
+  "cik_str": "0001538849",
+  "name": "CROSSAMERICA PARTNERS LP",
+  "ticker": "CAPL"
+ },
+ "SEC_0001437749-25-007735": {
+  "adsh": "0001437749-25-007735",
+  "cik_str": "0000080172",
+  "name": "NATIONAL PRESTO INDUSTRIES INC",
+  "ticker": "NPK"
+ },
+ "SEC_0000950170-24-034668": {
+  "adsh": "0000950170-24-034668",
+  "cik_str": "0001394056",
+  "name": "ONE STOP SYSTEMS, INC.",
+  "ticker": "OSS"
+ },
+ "SEC_0001558370-25-001940": {
+  "adsh": "0001558370-25-001940",
+  "cik_str": "0000075252",
+  "name": "OWENS & MINOR INC/VA/",
+  "ticker": "ACCH"
+ },
+ "SEC_0000039899-24-000006": {
+  "adsh": "0000039899-24-000006",
+  "cik_str": "0000039899",
+  "name": "TEGNA INC",
+  "ticker": ""
+ },
+ "SEC_0000040987-24-000024": {
+  "adsh": "0000040987-24-000024",
+  "cik_str": "0000040987",
+  "name": "GENUINE PARTS CO",
+  "ticker": "GPC"
+ },
+ "SEC_0001406666-25-000008": {
+  "adsh": "0001406666-25-000008",
+  "cik_str": "0001406666",
+  "name": "CALIX, INC",
+  "ticker": "CALX"
+ },
+ "SEC_0001609711-25-000023": {
+  "adsh": "0001609711-25-000023",
+  "cik_str": "0001609711",
+  "name": "GODADDY INC.",
+  "ticker": "GDDY"
+ },
+ "SEC_0001638833-25-000053": {
+  "adsh": "0001638833-25-000053",
+  "cik_str": "0001638833",
+  "name": "SURGERY PARTNERS, INC.",
+  "ticker": "SGRY"
+ },
+ "SEC_0000950170-24-020614": {
+  "adsh": "0000950170-24-020614",
+  "cik_str": "0001492422",
+  "name": "APELLIS PHARMACEUTICALS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001932393-24-000013": {
+  "adsh": "0001932393-24-000013",
+  "cik_str": "0001932393",
+  "name": "GE HEALTHCARE TECHNOLOGIES INC.",
+  "ticker": "GEHC"
+ },
+ "SEC_0001136893-24-000015": {
+  "adsh": "0001136893-24-000015",
+  "cik_str": "0001136893",
+  "name": "FIDELITY NATIONAL INFORMATION SERVICES, INC.",
+  "ticker": "FIS"
+ },
+ "SEC_0001437749-24-009219": {
+  "adsh": "0001437749-24-009219",
+  "cik_str": "0001697851",
+  "name": "REKOR SYSTEMS, INC.",
+  "ticker": "REKR"
+ },
+ "SEC_0001759631-24-000015": {
+  "adsh": "0001759631-24-000015",
+  "cik_str": "0001759631",
+  "name": "HYLIION HOLDINGS CORP.",
+  "ticker": "HYLN"
+ },
+ "SEC_0001831481-25-000016": {
+  "adsh": "0001831481-25-000016",
+  "cik_str": "0001831481",
+  "name": "SABLE OFFSHORE CORP.",
+  "ticker": "SOC"
+ },
+ "SEC_0001634997-24-000031": {
+  "adsh": "0001634997-24-000031",
+  "cik_str": "0001634997",
+  "name": "AVANGRID, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-018958": {
+  "adsh": "0000950170-24-018958",
+  "cik_str": "0000811596",
+  "name": "KAISER ALUMINUM CORP",
+  "ticker": "KALU"
+ },
+ "SEC_0000950170-25-042648": {
+  "adsh": "0000950170-25-042648",
+  "cik_str": "0001681087",
+  "name": "TECTONIC THERAPEUTIC, INC.",
+  "ticker": "TECX"
+ },
+ "SEC_0000950170-24-022864": {
+  "adsh": "0000950170-24-022864",
+  "cik_str": "0001626450",
+  "name": "BIGCOMMERCE HOLDINGS, INC.",
+  "ticker": "CMRC"
+ },
+ "SEC_0000950170-24-023214": {
+  "adsh": "0000950170-24-023214",
+  "cik_str": "0001657573",
+  "name": "XOMETRY, INC.",
+  "ticker": "XMTR"
+ },
+ "SEC_0001819974-25-000010": {
+  "adsh": "0001819974-25-000010",
+  "cik_str": "0001819974",
+  "name": "SKYWATER TECHNOLOGY, INC",
+  "ticker": ""
+ },
+ "SEC_0000921738-24-000012": {
+  "adsh": "0000921738-24-000012",
+  "cik_str": "0000921738",
+  "name": "PENN ENTERTAINMENT, INC.",
+  "ticker": "PENN"
+ },
+ "SEC_0001133421-24-000006": {
+  "adsh": "0001133421-24-000006",
+  "cik_str": "0001133421",
+  "name": "NORTHROP GRUMMAN CORP /DE/",
+  "ticker": "NOC"
+ },
+ "SEC_0001597033-24-000020": {
+  "adsh": "0001597033-24-000020",
+  "cik_str": "0001597033",
+  "name": "SABRE CORP",
+  "ticker": "SABR"
+ },
+ "SEC_0000950170-24-034868": {
+  "adsh": "0000950170-24-034868",
+  "cik_str": "0001782223",
+  "name": "PYXIS ONCOLOGY, INC.",
+  "ticker": "PYXS"
+ },
+ "SEC_0001657853-24-000022": {
+  "adsh": "0001657853-24-000022",
+  "cik_str": "0001657853",
+  "name": "HERTZ GLOBAL HOLDINGS, INC",
+  "ticker": "HTZWW"
+ },
+ "SEC_0001438533-24-000005": {
+  "adsh": "0001438533-24-000005",
+  "cik_str": "0001438533",
+  "name": "TRAVERE THERAPEUTICS, INC.",
+  "ticker": "TVTX"
+ },
+ "SEC_0000950170-24-021302": {
+  "adsh": "0000950170-24-021302",
+  "cik_str": "0001350653",
+  "name": "ALPHATEC HOLDINGS, INC.",
+  "ticker": "ATEC"
+ },
+ "SEC_0001692819-24-000012": {
+  "adsh": "0001692819-24-000012",
+  "cik_str": "0001692819",
+  "name": "VISTRA CORP.",
+  "ticker": "VST"
+ },
+ "SEC_0001721386-25-000008": {
+  "adsh": "0001721386-25-000008",
+  "cik_str": "0001721386",
+  "name": "LANDSEA HOMES CORP",
+  "ticker": ""
+ },
+ "SEC_0001628280-25-004859": {
+  "adsh": "0001628280-25-004859",
+  "cik_str": "0001069202",
+  "name": "LENNOX INTERNATIONAL INC",
+  "ticker": "LII"
+ },
+ "SEC_0000093556-24-000032": {
+  "adsh": "0000093556-24-000032",
+  "cik_str": "0000093556",
+  "name": "STANLEY BLACK & DECKER, INC.",
+  "ticker": "SWK"
+ },
+ "SEC_0001493152-25-010352": {
+  "adsh": "0001493152-25-010352",
+  "cik_str": "0001289340",
+  "name": "STEREOTAXIS, INC.",
+  "ticker": "STXS"
+ },
+ "SEC_0000950170-25-047740": {
+  "adsh": "0000950170-25-047740",
+  "cik_str": "0001856725",
+  "name": "RANI THERAPEUTICS HOLDINGS, INC.",
+  "ticker": "RANI"
+ },
+ "SEC_0001534969-24-000055": {
+  "adsh": "0001534969-24-000055",
+  "cik_str": "0001534969",
+  "name": "SERA PROGNOSTICS, INC.",
+  "ticker": "SERA"
+ },
+ "SEC_0001628280-25-008823": {
+  "adsh": "0001628280-25-008823",
+  "cik_str": "0001824502",
+  "name": "ARCHER AVIATION INC.",
+  "ticker": "ACHR"
+ },
+ "SEC_0001628280-25-015622": {
+  "adsh": "0001628280-25-015622",
+  "cik_str": "0001838406",
+  "name": "BKV CORP",
+  "ticker": "BKV"
+ },
+ "SEC_0000950170-25-020763": {
+  "adsh": "0000950170-25-020763",
+  "cik_str": "0000042582",
+  "name": "GOODYEAR TIRE & RUBBER CO /OH/",
+  "ticker": "GT"
+ },
+ "SEC_0001195734-24-000022": {
+  "adsh": "0001195734-24-000022",
+  "cik_str": "0001195734",
+  "name": "POTBELLY CORP",
+  "ticker": ""
+ },
+ "SEC_0000732717-25-000013": {
+  "adsh": "0000732717-25-000013",
+  "cik_str": "0000732717",
+  "name": "AT&T INC.",
+  "ticker": "T-PC"
+ },
+ "SEC_0001109357-25-000043": {
+  "adsh": "0001109357-25-000043",
+  "cik_str": "0001109357",
+  "name": "EXELON CORP",
+  "ticker": "EXC"
+ },
+ "SEC_0000318833-25-000015": {
+  "adsh": "0000318833-25-000015",
+  "cik_str": "0000318833",
+  "name": "TEAM INC",
+  "ticker": "TISI"
+ },
+ "SEC_0001462418-24-000010": {
+  "adsh": "0001462418-24-000010",
+  "cik_str": "0001462418",
+  "name": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
+  "ticker": "ASPSW"
+ },
+ "SEC_0001877939-25-000021": {
+  "adsh": "0001877939-25-000021",
+  "cik_str": "0001877939",
+  "name": "CASTELLUM, INC.",
+  "ticker": "CTM"
+ },
+ "SEC_0001517413-24-000048": {
+  "adsh": "0001517413-24-000048",
+  "cik_str": "0001517413",
+  "name": "FASTLY, INC.",
+  "ticker": "FSLY"
+ },
+ "SEC_0001437749-24-004751": {
+  "adsh": "0001437749-24-004751",
+  "cik_str": "0000026780",
+  "name": "DANA INC",
+  "ticker": "DAN"
+ },
+ "SEC_0001628280-25-005302": {
+  "adsh": "0001628280-25-005302",
+  "cik_str": "0001418819",
+  "name": "IRIDIUM COMMUNICATIONS INC.",
+  "ticker": "IRDM"
+ },
+ "SEC_0001522727-25-000010": {
+  "adsh": "0001522727-25-000010",
+  "cik_str": "0001522727",
+  "name": "USA COMPRESSION PARTNERS, LP",
+  "ticker": "USAC"
+ },
+ "SEC_0001558370-25-000862": {
+  "adsh": "0001558370-25-000862",
+  "cik_str": "0001623925",
+  "name": "ANTERO MIDSTREAM CORP",
+  "ticker": "AM"
+ },
+ "SEC_0001820144-25-000013": {
+  "adsh": "0001820144-25-000013",
+  "cik_str": "0001820144",
+  "name": "GRINDR INC.",
+  "ticker": "GRND"
+ },
+ "SEC_0001283699-24-000008": {
+  "adsh": "0001283699-24-000008",
+  "cik_str": "0001283699",
+  "name": "T-MOBILE US, INC.",
+  "ticker": "TMUSL"
+ },
+ "SEC_0001121484-24-000021": {
+  "adsh": "0001121484-24-000021",
+  "cik_str": "0001121484",
+  "name": "OIL STATES INTERNATIONAL, INC",
+  "ticker": "OIS"
+ },
+ "SEC_0001320461-25-000033": {
+  "adsh": "0001320461-25-000033",
+  "cik_str": "0001320461",
+  "name": "COOPER-STANDARD HOLDINGS INC.",
+  "ticker": "CPS"
+ },
+ "SEC_0000093389-25-000012": {
+  "adsh": "0000093389-25-000012",
+  "cik_str": "0000093389",
+  "name": "STANDARD MOTOR PRODUCTS, INC.",
+  "ticker": "SMP"
+ },
+ "SEC_0001133421-25-000006": {
+  "adsh": "0001133421-25-000006",
+  "cik_str": "0001133421",
+  "name": "NORTHROP GRUMMAN CORP /DE/",
+  "ticker": "NOC"
+ },
+ "SEC_0001214659-25-004709": {
+  "adsh": "0001214659-25-004709",
+  "cik_str": "0001347123",
+  "name": "EBR SYSTEMS, INC.",
+  "ticker": "EBRCZ"
+ },
+ "SEC_0000784977-24-000034": {
+  "adsh": "0000784977-24-000034",
+  "cik_str": "0000784977",
+  "name": "PORTLAND GENERAL ELECTRIC CO /OR/",
+  "ticker": "POR"
+ },
+ "SEC_0000844965-24-000020": {
+  "adsh": "0000844965-24-000020",
+  "cik_str": "0000844965",
+  "name": "TETRA TECHNOLOGIES INC",
+  "ticker": "TTI"
+ },
+ "SEC_0000027904-24-000003": {
+  "adsh": "0000027904-24-000003",
+  "cik_str": "0000027904",
+  "name": "DELTA AIR LINES, INC.",
+  "ticker": "DAL"
+ },
+ "SEC_0001628280-25-008091": {
+  "adsh": "0001628280-25-008091",
+  "cik_str": "0001012100",
+  "name": "SEALED AIR CORP/DE",
+  "ticker": ""
+ },
+ "SEC_0001437749-25-009359": {
+  "adsh": "0001437749-25-009359",
+  "cik_str": "0001813452",
+  "name": "PLANET 13 HOLDINGS INC.",
+  "ticker": "PLNH"
+ },
+ "SEC_0001735707-25-000013": {
+  "adsh": "0001735707-25-000013",
+  "cik_str": "0001735707",
+  "name": "GARRETT MOTION INC.",
+  "ticker": "GTX"
+ },
+ "SEC_0001628280-24-007791": {
+  "adsh": "0001628280-24-007791",
+  "cik_str": "0000901491",
+  "name": "PAPA JOHNS INTERNATIONAL INC",
+  "ticker": "PZZA"
+ },
+ "SEC_0000908315-24-000010": {
+  "adsh": "0000908315-24-000010",
+  "cik_str": "0000908315",
+  "name": "WINMARK CORP",
+  "ticker": "WINA"
+ },
+ "SEC_0000950170-24-023158": {
+  "adsh": "0000950170-24-023158",
+  "cik_str": "0001690334",
+  "name": "SEACOR MARINE HOLDINGS INC.",
+  "ticker": "SMHI"
+ },
+ "SEC_0001558370-25-002600": {
+  "adsh": "0001558370-25-002600",
+  "cik_str": "0002009684",
+  "name": "SEAPORT ENTERTAINMENT GROUP INC.",
+  "ticker": "SEG"
+ },
+ "SEC_0001698991-25-000011": {
+  "adsh": "0001698991-25-000011",
+  "cik_str": "0001698991",
+  "name": "ACCEL ENTERTAINMENT, INC.",
+  "ticker": "ACEL"
+ },
+ "SEC_0001558370-25-000209": {
+  "adsh": "0001558370-25-000209",
+  "cik_str": "0001133470",
+  "name": "CALAVO GROWERS INC",
+  "ticker": ""
+ },
+ "SEC_0001060822-25-000030": {
+  "adsh": "0001060822-25-000030",
+  "cik_str": "0001060822",
+  "name": "CARTERS INC",
+  "ticker": "CRI"
+ },
+ "SEC_0001871509-25-000016": {
+  "adsh": "0001871509-25-000016",
+  "cik_str": "0001871509",
+  "name": "PORTILLO'S INC.",
+  "ticker": "PTLO"
+ },
+ "SEC_0000950170-24-031600": {
+  "adsh": "0000950170-24-031600",
+  "cik_str": "0001759824",
+  "name": "ALTA EQUIPMENT GROUP INC.",
+  "ticker": "ALTG-PA"
+ },
+ "SEC_0000950170-25-042754": {
+  "adsh": "0000950170-25-042754",
+  "cik_str": "0001404281",
+  "name": "ELEDON PHARMACEUTICALS, INC.",
+  "ticker": "ELDN"
+ },
+ "SEC_0001757073-25-000007": {
+  "adsh": "0001757073-25-000007",
+  "cik_str": "0001757073",
+  "name": "ENVISTA HOLDINGS CORP",
+  "ticker": "NVST"
+ },
+ "SEC_0001825088-25-000014": {
+  "adsh": "0001825088-25-000014",
+  "cik_str": "0001825088",
+  "name": "DREAM FINDERS HOMES, INC.",
+  "ticker": "DFH"
+ },
+ "SEC_0001499832-25-000040": {
+  "adsh": "0001499832-25-000040",
+  "cik_str": "0001499832",
+  "name": "TOWNSQUARE MEDIA, INC.",
+  "ticker": "TSQ"
+ },
+ "SEC_0001688757-25-000019": {
+  "adsh": "0001688757-25-000019",
+  "cik_str": "0001688757",
+  "name": "ESTABLISHMENT LABS HOLDINGS INC.",
+  "ticker": "ESTA"
+ },
+ "SEC_0000894081-24-000016": {
+  "adsh": "0000894081-24-000016",
+  "cik_str": "0000894081",
+  "name": "AIR TRANSPORT SERVICES GROUP, INC.",
+  "ticker": ""
+ },
+ "SEC_0001023128-24-000032": {
+  "adsh": "0001023128-24-000032",
+  "cik_str": "0001023128",
+  "name": "LITHIA MOTORS INC",
+  "ticker": "LAD"
+ },
+ "SEC_0000066740-25-000006": {
+  "adsh": "0000066740-25-000006",
+  "cik_str": "0000066740",
+  "name": "3M CO",
+  "ticker": "MMM"
+ },
+ "SEC_0000101829-24-000008": {
+  "adsh": "0000101829-24-000008",
+  "cik_str": "0000101829",
+  "name": "RTX CORP",
+  "ticker": "RTX"
+ },
+ "SEC_0000950170-25-030909": {
+  "adsh": "0000950170-25-030909",
+  "cik_str": "0001780312",
+  "name": "AST SPACEMOBILE, INC.",
+  "ticker": "ASTS"
+ },
+ "SEC_0001041061-24-000011": {
+  "adsh": "0001041061-24-000011",
+  "cik_str": "0001041061",
+  "name": "YUM BRANDS INC",
+  "ticker": "YUM"
+ },
+ "SEC_0001413329-25-000013": {
+  "adsh": "0001413329-25-000013",
+  "cik_str": "0001413329",
+  "name": "PHILIP MORRIS INTERNATIONAL INC.",
+  "ticker": "PM"
+ },
+ "SEC_0000950170-24-022233": {
+  "adsh": "0000950170-24-022233",
+  "cik_str": "0001674930",
+  "name": "FULGENT GENETICS, INC.",
+  "ticker": "FLGT"
+ },
+ "SEC_0001477720-24-000011": {
+  "adsh": "0001477720-24-000011",
+  "cik_str": "0001477720",
+  "name": "ASANA, INC.",
+  "ticker": "ASAN"
+ },
+ "SEC_0001437749-25-007521": {
+  "adsh": "0001437749-25-007521",
+  "cik_str": "0000719135",
+  "name": "APYX MEDICAL CORP",
+  "ticker": "APYX"
+ },
+ "SEC_0000811156-24-000044": {
+  "adsh": "0000811156-24-000044",
+  "cik_str": "0000811156",
+  "name": "CMS ENERGY CORP",
+  "ticker": "CMS-PC"
+ },
+ "SEC_0001410578-25-000216": {
+  "adsh": "0001410578-25-000216",
+  "cik_str": "0000744218",
+  "name": "CELLDEX THERAPEUTICS, INC.",
+  "ticker": "CLDX"
+ },
+ "SEC_0000950170-25-029007": {
+  "adsh": "0000950170-25-029007",
+  "cik_str": "0001652130",
+  "name": "INTELLIA THERAPEUTICS, INC.",
+  "ticker": "NTLA"
+ },
+ "SEC_0000950170-24-019770": {
+  "adsh": "0000950170-24-019770",
+  "cik_str": "0001622229",
+  "name": "COGENT BIOSCIENCES, INC.",
+  "ticker": "COGT"
+ },
+ "SEC_0001690820-25-000074": {
+  "adsh": "0001690820-25-000074",
+  "cik_str": "0001690820",
+  "name": "CARVANA CO.",
+  "ticker": "CVNA"
+ },
+ "SEC_0001628280-24-007899": {
+  "adsh": "0001628280-24-007899",
+  "cik_str": "0001567094",
+  "name": "CNH INDUSTRIAL N.V.",
+  "ticker": "CNH"
+ },
+ "SEC_0001703056-25-000022": {
+  "adsh": "0001703056-25-000022",
+  "cik_str": "0001703056",
+  "name": "ADT INC.",
+  "ticker": "ADT"
+ },
+ "SEC_0001653653-25-000004": {
+  "adsh": "0001653653-25-000004",
+  "cik_str": "0001653653",
+  "name": "RED ROCK RESORTS, INC.",
+  "ticker": "RRR"
+ },
+ "SEC_0001676238-25-000054": {
+  "adsh": "0001676238-25-000054",
+  "cik_str": "0001676238",
+  "name": "BRAZE, INC.",
+  "ticker": "BRZE"
+ },
+ "SEC_0001077183-24-000011": {
+  "adsh": "0001077183-24-000011",
+  "cik_str": "0001077183",
+  "name": "NEOGENOMICS INC",
+  "ticker": "NEO"
+ },
+ "SEC_0001662991-24-000052": {
+  "adsh": "0001662991-24-000052",
+  "cik_str": "0001662991",
+  "name": "SEZZLE INC.",
+  "ticker": "SEZL"
+ },
+ "SEC_0001505155-24-000013": {
+  "adsh": "0001505155-24-000013",
+  "cik_str": "0001505155",
+  "name": "UPLAND SOFTWARE, INC.",
+  "ticker": "UPLD"
+ },
+ "SEC_0001401257-24-000038": {
+  "adsh": "0001401257-24-000038",
+  "cik_str": "0001401257",
+  "name": "FORUM ENERGY TECHNOLOGIES, INC.",
+  "ticker": "FET"
+ },
+ "SEC_0001552275-25-000019": {
+  "adsh": "0001552275-25-000019",
+  "cik_str": "0001552275",
+  "name": "SUNOCO LP",
+  "ticker": "SUN"
+ },
+ "SEC_0001370053-25-000024": {
+  "adsh": "0001370053-25-000024",
+  "cik_str": "0001370053",
+  "name": "ANAPTYSBIO, INC",
+  "ticker": "ANAB"
+ },
+ "SEC_0001366561-24-000062": {
+  "adsh": "0001366561-24-000062",
+  "cik_str": "0001366561",
+  "name": "SMARTSHEET INC",
+  "ticker": ""
+ },
+ "SEC_0000821026-25-000050": {
+  "adsh": "0000821026-25-000050",
+  "cik_str": "0000821026",
+  "name": "ANDERSONS, INC.",
+  "ticker": "ANDE"
+ },
+ "SEC_0001437749-24-006121": {
+  "adsh": "0001437749-24-006121",
+  "cik_str": "0001401667",
+  "name": "PUMA BIOTECHNOLOGY, INC.",
+  "ticker": "PBYI"
+ },
+ "SEC_0001434728-25-000079": {
+  "adsh": "0001434728-25-000079",
+  "cik_str": "0001434728",
+  "name": "GLOBAL WATER RESOURCES, INC.",
+  "ticker": "GWRS"
+ },
+ "SEC_0000950170-24-032289": {
+  "adsh": "0000950170-24-032289",
+  "cik_str": "0001759425",
+  "name": "MIRUM PHARMACEUTICALS, INC.",
+  "ticker": "MIRM"
+ },
+ "SEC_0001880319-25-000021": {
+  "adsh": "0001880319-25-000021",
+  "cik_str": "0001880319",
+  "name": "PERIMETER SOLUTIONS, INC.",
+  "ticker": "PRM"
+ },
+ "SEC_0001413447-25-000019": {
+  "adsh": "0001413447-25-000019",
+  "cik_str": "0001413447",
+  "name": "NXP SEMICONDUCTORS N.V.",
+  "ticker": "NXPI"
+ },
+ "SEC_0002014596-25-000011": {
+  "adsh": "0002014596-25-000011",
+  "cik_str": "0002014596",
+  "name": "CONCENTRA GROUP HOLDINGS PARENT, INC.",
+  "ticker": "CON"
+ },
+ "SEC_0000950170-24-031390": {
+  "adsh": "0000950170-24-031390",
+  "cik_str": "0001712463",
+  "name": "RANPAK HOLDINGS CORP.",
+  "ticker": "PACK"
+ },
+ "SEC_0001447669-25-000035": {
+  "adsh": "0001447669-25-000035",
+  "cik_str": "0001447669",
+  "name": "TWILIO INC",
+  "ticker": "TWLO"
+ },
+ "SEC_0001558370-24-002791": {
+  "adsh": "0001558370-24-002791",
+  "cik_str": "0001888886",
+  "name": "STRUCTURE THERAPEUTICS INC.",
+  "ticker": "GPCR"
+ },
+ "SEC_0001552033-24-000027": {
+  "adsh": "0001552033-24-000027",
+  "cik_str": "0001552033",
+  "name": "TRANSUNION",
+  "ticker": "TRU"
+ },
+ "SEC_0001628280-25-007887": {
+  "adsh": "0001628280-25-007887",
+  "cik_str": "0000063276",
+  "name": "MATTEL INC /DE/",
+  "ticker": "MAT"
+ },
+ "SEC_0001562151-24-000011": {
+  "adsh": "0001562151-24-000011",
+  "cik_str": "0001562151",
+  "name": "CRIMSON WINE GROUP, LTD",
+  "ticker": "CWGL"
+ },
+ "SEC_0001476840-24-000016": {
+  "adsh": "0001476840-24-000016",
+  "cik_str": "0001476840",
+  "name": "EXPENSIFY, INC.",
+  "ticker": "EXFY"
+ },
+ "SEC_0001364479-25-000007": {
+  "adsh": "0001364479-25-000007",
+  "cik_str": "0001364479",
+  "name": "HERC HOLDINGS INC",
+  "ticker": "HRI"
+ },
+ "SEC_0001370637-25-000017": {
+  "adsh": "0001370637-25-000017",
+  "cik_str": "0001370637",
+  "name": "ETSY INC",
+  "ticker": "ETSY"
+ },
+ "SEC_0001489393-24-000012": {
+  "adsh": "0001489393-24-000012",
+  "cik_str": "0001489393",
+  "name": "LYONDELLBASELL INDUSTRIES N.V.",
+  "ticker": "LYB"
+ },
+ "SEC_0000950170-24-027998": {
+  "adsh": "0000950170-24-027998",
+  "cik_str": "0001661460",
+  "name": "POSEIDA THERAPEUTICS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000750004-24-000015": {
+  "adsh": "0000750004-24-000015",
+  "cik_str": "0000750004",
+  "name": "LIGHT & WONDER, INC.",
+  "ticker": "LAWIL"
+ },
+ "SEC_0001866175-24-000015": {
+  "adsh": "0001866175-24-000015",
+  "cik_str": "0001866175",
+  "name": "CRESCENT ENERGY CO",
+  "ticker": "CRGY"
+ },
+ "SEC_0001334978-25-000008": {
+  "adsh": "0001334978-25-000008",
+  "cik_str": "0001334978",
+  "name": "CLEAR CHANNEL OUTDOOR HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0001567683-24-000007": {
+  "adsh": "0001567683-24-000007",
+  "cik_str": "0001567683",
+  "name": "CLEARWAY ENERGY, INC.",
+  "ticker": "CWEN"
+ },
+ "SEC_0000950170-25-035158": {
+  "adsh": "0000950170-25-035158",
+  "cik_str": "0001023313",
+  "name": "FORRESTER RESEARCH, INC.",
+  "ticker": "FORR"
+ },
+ "SEC_0001628280-25-009131": {
+  "adsh": "0001628280-25-009131",
+  "cik_str": "0002011954",
+  "name": "TWIN HOSPITALITY GROUP INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-015266": {
+  "adsh": "0000950170-24-015266",
+  "cik_str": "0001180262",
+  "name": "HERBALIFE LTD.",
+  "ticker": "HLF"
+ },
+ "SEC_0001736946-25-000014": {
+  "adsh": "0001736946-25-000014",
+  "cik_str": "0001736946",
+  "name": "ARLO TECHNOLOGIES, INC.",
+  "ticker": "ARLO"
+ },
+ "SEC_0001579241-25-000008": {
+  "adsh": "0001579241-25-000008",
+  "cik_str": "0001579241",
+  "name": "ALLEGION PLC",
+  "ticker": "ALLE"
+ },
+ "SEC_0000320017-24-000007": {
+  "adsh": "0000320017-24-000007",
+  "cik_str": "0000320017",
+  "name": "LISATA THERAPEUTICS, INC.",
+  "ticker": "LSTA"
+ },
+ "SEC_0001562762-24-000034": {
+  "adsh": "0001562762-24-000034",
+  "cik_str": "0000020520",
+  "name": "FRONTIER COMMUNICATIONS PARENT, INC.",
+  "ticker": ""
+ },
+ "SEC_0000068622-24-000005": {
+  "adsh": "0000068622-24-000005",
+  "cik_str": "0000068622",
+  "name": "QWEST CORP",
+  "ticker": "CTHH"
+ },
+ "SEC_0001410578-24-000218": {
+  "adsh": "0001410578-24-000218",
+  "cik_str": "0001509745",
+  "name": "LEAP THERAPEUTICS, INC.",
+  "ticker": "CYPH"
+ },
+ "SEC_0001558370-25-002183": {
+  "adsh": "0001558370-25-002183",
+  "cik_str": "0001883814",
+  "name": "SOUTHLAND HOLDINGS, INC.",
+  "ticker": "SLND-WT"
+ },
+ "SEC_0001431695-25-000010": {
+  "adsh": "0001431695-25-000010",
+  "cik_str": "0001431695",
+  "name": "OLO INC.",
+  "ticker": ""
+ },
+ "SEC_0001410578-25-000127": {
+  "adsh": "0001410578-25-000127",
+  "cik_str": "0001910139",
+  "name": "MOBILEYE GLOBAL INC.",
+  "ticker": "MBLY"
+ },
+ "SEC_0001334036-24-000025": {
+  "adsh": "0001334036-24-000025",
+  "cik_str": "0001334036",
+  "name": "CROCS, INC.",
+  "ticker": "CROX"
+ },
+ "SEC_0000277135-25-000010": {
+  "adsh": "0000277135-25-000010",
+  "cik_str": "0000277135",
+  "name": "W.W. GRAINGER, INC.",
+  "ticker": "GWW"
+ },
+ "SEC_0001101302-24-000009": {
+  "adsh": "0001101302-24-000009",
+  "cik_str": "0001101302",
+  "name": "ENTEGRIS INC",
+  "ticker": "ENTG"
+ },
+ "SEC_0000950170-25-029067": {
+  "adsh": "0000950170-25-029067",
+  "cik_str": "0001210677",
+  "name": "FIRST ADVANTAGE CORP",
+  "ticker": "FA"
+ },
+ "SEC_0000950170-25-042662": {
+  "adsh": "0000950170-25-042662",
+  "cik_str": "0000885639",
+  "name": "KOHLS CORP",
+  "ticker": "KSS"
+ },
+ "SEC_0000950170-24-019110": {
+  "adsh": "0000950170-24-019110",
+  "cik_str": "0000715957",
+  "name": "DOMINION ENERGY, INC",
+  "ticker": "D"
+ },
+ "SEC_0001495231-25-000050": {
+  "adsh": "0001495231-25-000050",
+  "cik_str": "0001495231",
+  "name": "IZEA WORLDWIDE, INC.",
+  "ticker": "IZEA"
+ },
+ "SEC_0001579091-24-000027": {
+  "adsh": "0001579091-24-000027",
+  "cik_str": "0001579091",
+  "name": "MAPLEBEAR INC.",
+  "ticker": "CART"
+ },
+ "SEC_0000950170-24-015192": {
+  "adsh": "0000950170-24-015192",
+  "cik_str": "0001411207",
+  "name": "ALLISON TRANSMISSION HOLDINGS INC",
+  "ticker": "ALSN"
+ },
+ "SEC_0001062993-24-004783": {
+  "adsh": "0001062993-24-004783",
+  "cik_str": "0000351834",
+  "name": "SUNOPTA INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-038023": {
+  "adsh": "0000950170-24-038023",
+  "cik_str": "0001768446",
+  "name": "ELIEM THERAPEUTICS, INC.",
+  "ticker": "CLYM"
+ },
+ "SEC_0000950170-25-041396": {
+  "adsh": "0000950170-25-041396",
+  "cik_str": "0000716133",
+  "name": "CINCINNATI BELL INC",
+  "ticker": ""
+ },
+ "SEC_0000868278-24-000004": {
+  "adsh": "0000868278-24-000004",
+  "cik_str": "0000868278",
+  "name": "PROPHASE LABS, INC.",
+  "ticker": "PRPH"
+ },
+ "SEC_0000950170-25-035151": {
+  "adsh": "0000950170-25-035151",
+  "cik_str": "0001776661",
+  "name": "ADVANTAGE SOLUTIONS INC.",
+  "ticker": "ADV"
+ },
+ "SEC_0000950170-24-036158": {
+  "adsh": "0000950170-24-036158",
+  "cik_str": "0001827087",
+  "name": "VIGIL NEUROSCIENCE, INC.",
+  "ticker": ""
+ },
+ "SEC_0001544522-25-000010": {
+  "adsh": "0001544522-25-000010",
+  "cik_str": "0001544522",
+  "name": "FRESHWORKS INC.",
+  "ticker": "FRSH"
+ },
+ "SEC_0001556739-24-000015": {
+  "adsh": "0001556739-24-000015",
+  "cik_str": "0001556739",
+  "name": "THRYV HOLDINGS, INC.",
+  "ticker": "THRY"
+ },
+ "SEC_0000768899-24-000043": {
+  "adsh": "0000768899-24-000043",
+  "cik_str": "0000768899",
+  "name": "TRUEBLUE, INC.",
+  "ticker": "TBI"
+ },
+ "SEC_0001558370-24-003813": {
+  "adsh": "0001558370-24-003813",
+  "cik_str": "0000029534",
+  "name": "DOLLAR GENERAL CORP",
+  "ticker": "DG"
+ },
+ "SEC_0000784199-25-000029": {
+  "adsh": "0000784199-25-000029",
+  "cik_str": "0000784199",
+  "name": "ARTIVION, INC.",
+  "ticker": "AORT"
+ },
+ "SEC_0001300514-25-000040": {
+  "adsh": "0001300514-25-000040",
+  "cik_str": "0001300514",
+  "name": "LAS VEGAS SANDS CORP",
+  "ticker": "LVS"
+ },
+ "SEC_0000950170-25-024137": {
+  "adsh": "0000950170-25-024137",
+  "cik_str": "0001365135",
+  "name": "WESTERN UNION CO",
+  "ticker": "WU"
+ },
+ "SEC_0000928022-24-000031": {
+  "adsh": "0000928022-24-000031",
+  "cik_str": "0000928022",
+  "name": "CALLON PETROLEUM CO",
+  "ticker": ""
+ },
+ "SEC_0000766421-24-000012": {
+  "adsh": "0000766421-24-000012",
+  "cik_str": "0000766421",
+  "name": "ALASKA AIR GROUP, INC.",
+  "ticker": "ALK"
+ },
+ "SEC_0001558370-24-003001": {
+  "adsh": "0001558370-24-003001",
+  "cik_str": "0001287098",
+  "name": "MAXCYTE, INC.",
+  "ticker": "MXCT"
+ },
+ "SEC_0000950170-24-035514": {
+  "adsh": "0000950170-24-035514",
+  "cik_str": "0000013156",
+  "name": "GALAXY GAMING, INC.",
+  "ticker": "GLXZ"
+ },
+ "SEC_0000851968-24-000027": {
+  "adsh": "0000851968-24-000027",
+  "cik_str": "0000851968",
+  "name": "MOHAWK INDUSTRIES INC",
+  "ticker": "MHK"
+ },
+ "SEC_0000064803-25-000007": {
+  "adsh": "0000064803-25-000007",
+  "cik_str": "0000064803",
+  "name": "CVS HEALTH CORP",
+  "ticker": "CVS"
+ },
+ "SEC_0001558370-24-003128": {
+  "adsh": "0001558370-24-003128",
+  "cik_str": "0001124524",
+  "name": "CRYOPORT, INC.",
+  "ticker": "CYRX"
+ },
+ "SEC_0001410384-24-000015": {
+  "adsh": "0001410384-24-000015",
+  "cik_str": "0001410384",
+  "name": "Q2 HOLDINGS, INC.",
+  "ticker": "QTWO"
+ },
+ "SEC_0000908937-25-000005": {
+  "adsh": "0000908937-25-000005",
+  "cik_str": "0000908937",
+  "name": "SIRIUS XM HOLDINGS INC.",
+  "ticker": "SIRI"
+ },
+ "SEC_0001820721-24-000011": {
+  "adsh": "0001820721-24-000011",
+  "cik_str": "0001820721",
+  "name": "ARRAY TECHNOLOGIES, INC.",
+  "ticker": "ARRY"
+ },
+ "SEC_0000950170-24-027927": {
+  "adsh": "0000950170-24-027927",
+  "cik_str": "0001885522",
+  "name": "NEUMORA THERAPEUTICS, INC.",
+  "ticker": "NMRA"
+ },
+ "SEC_0001385849-24-000025": {
+  "adsh": "0001385849-24-000025",
+  "cik_str": "0001385849",
+  "name": "ENERGY FUELS INC",
+  "ticker": "UUUU"
+ },
+ "SEC_0001607939-25-000011": {
+  "adsh": "0001607939-25-000011",
+  "cik_str": "0001607939",
+  "name": "UDEMY, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-037348": {
+  "adsh": "0000950170-24-037348",
+  "cik_str": "0001719714",
+  "name": "MEREO BIOPHARMA GROUP PLC",
+  "ticker": "MREO"
+ },
+ "SEC_0001213900-24-021861": {
+  "adsh": "0001213900-24-021861",
+  "cik_str": "0001643953",
+  "name": "PURPLE INNOVATION, INC.",
+  "ticker": "PRPL"
+ },
+ "SEC_0001799208-24-000015": {
+  "adsh": "0001799208-24-000015",
+  "cik_str": "0001799208",
+  "name": "DUN & BRADSTREET HOLDINGS, INC.",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-019464": {
+  "adsh": "0000950170-24-019464",
+  "cik_str": "0001444380",
+  "name": "NEVRO CORP",
+  "ticker": ""
+ },
+ "SEC_0000876883-25-000009": {
+  "adsh": "0000876883-25-000009",
+  "cik_str": "0000876883",
+  "name": "STAGWELL INC",
+  "ticker": "STGW"
+ },
+ "SEC_0001828108-25-000028": {
+  "adsh": "0001828108-25-000028",
+  "cik_str": "0001828108",
+  "name": "AURORA INNOVATION, INC.",
+  "ticker": "AUR"
+ },
+ "SEC_0001628280-24-005922": {
+  "adsh": "0001628280-24-005922",
+  "cik_str": "0001056903",
+  "name": "AMERICAN STATES WATER CO",
+  "ticker": "AWR"
+ },
+ "SEC_0001734722-24-000011": {
+  "adsh": "0001734722-24-000011",
+  "cik_str": "0001734722",
+  "name": "UIPATH, INC.",
+  "ticker": "PATH"
+ },
+ "SEC_0001432133-25-000025": {
+  "adsh": "0001432133-25-000025",
+  "cik_str": "0001432133",
+  "name": "KALTURA INC",
+  "ticker": "KLTR"
+ },
+ "SEC_0001123852-24-000004": {
+  "adsh": "0001123852-24-000004",
+  "cik_str": "0001123852",
+  "name": "NORTHERN STATES POWER CO",
+  "ticker": ""
+ },
+ "SEC_0000797468-25-000029": {
+  "adsh": "0000797468-25-000029",
+  "cik_str": "0000797468",
+  "name": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "ticker": "OXY-WT"
+ },
+ "SEC_0001124140-24-000012": {
+  "adsh": "0001124140-24-000012",
+  "cik_str": "0001124140",
+  "name": "EXACT SCIENCES CORP",
+  "ticker": ""
+ },
+ "SEC_0000950170-24-034692": {
+  "adsh": "0000950170-24-034692",
+  "cik_str": "0001641281",
+  "name": "BOLT BIOTHERAPEUTICS, INC.",
+  "ticker": "BOLT"
+ },
+ "SEC_0001656472-25-000014": {
+  "adsh": "0001656472-25-000014",
+  "cik_str": "0001656472",
+  "name": "CRONOS GROUP INC.",
+  "ticker": "CRON"
+ },
+ "SEC_0000352825-24-000076": {
+  "adsh": "0000352825-24-000076",
+  "cik_str": "0000352825",
+  "name": "FOSTER L B CO",
+  "ticker": "FSTR"
+ },
+ "SEC_0000931148-24-000021": {
+  "adsh": "0000931148-24-000021",
+  "cik_str": "0000931148",
+  "name": "GRAFTECH INTERNATIONAL LTD",
+  "ticker": "EAF"
+ },
+ "SEC_0000937098-24-000025": {
+  "adsh": "0000937098-24-000025",
+  "cik_str": "0000937098",
+  "name": "TRINET GROUP, INC.",
+  "ticker": "TNET"
+ },
+ "SEC_0000789933-24-000016": {
+  "adsh": "0000789933-24-000016",
+  "cik_str": "0000789933",
+  "name": "NACCO INDUSTRIES INC",
+  "ticker": "NC"
+ },
+ "SEC_0001384905-24-000013": {
+  "adsh": "0001384905-24-000013",
+  "cik_str": "0001384905",
+  "name": "RINGCENTRAL, INC.",
+  "ticker": "RNG"
+ },
+ "SEC_0000318154-24-000011": {
+  "adsh": "0000318154-24-000011",
+  "cik_str": "0000318154",
+  "name": "AMGEN INC",
+  "ticker": "AMGN"
+ },
+ "SEC_0001746473-25-000054": {
+  "adsh": "0001746473-25-000054",
+  "cik_str": "0001746473",
+  "name": "PLIANT THERAPEUTICS, INC.",
+  "ticker": "PLRX"
+ },
+ "SEC_0000950170-25-024199": {
+  "adsh": "0000950170-25-024199",
+  "cik_str": "0001481582",
+  "name": "RYERSON HOLDING CORP",
+  "ticker": "RYZ"
+ },
+ "SEC_0001822359-24-000016": {
+  "adsh": "0001822359-24-000016",
+  "cik_str": "0001822359",
+  "name": "DOCGO INC.",
+  "ticker": "DCGO"
+ },
+ "SEC_0001047862-25-000011": {
+  "adsh": "0001047862-25-000011",
+  "cik_str": "0001047862",
+  "name": "CONSOLIDATED EDISON INC",
+  "ticker": "ED"
+ },
+ "SEC_0000950170-24-037193": {
+  "adsh": "0000950170-24-037193",
+  "cik_str": "0001761918",
+  "name": "ERASCA, INC.",
+  "ticker": "ERAS"
+ },
+ "SEC_0001031308-24-000002": {
+  "adsh": "0001031308-24-000002",
+  "cik_str": "0001031308",
+  "name": "BENTLEY SYSTEMS INC",
+  "ticker": "BSY"
+ },
+ "SEC_0000950170-25-040256": {
+  "adsh": "0000950170-25-040256",
+  "cik_str": "0000031235",
+  "name": "EASTMAN KODAK CO",
+  "ticker": "KODK"
+ },
+ "SEC_0001309108-24-000033": {
+  "adsh": "0001309108-24-000033",
+  "cik_str": "0001309108",
+  "name": "WEX INC.",
+  "ticker": "WEX"
+ },
+ "SEC_0001834494-25-000018": {
+  "adsh": "0001834494-25-000018",
+  "cik_str": "0001834494",
+  "name": "MERIDIANLINK, INC.",
+  "ticker": ""
+ },
+ "SEC_0001628280-24-010725": {
+  "adsh": "0001628280-24-010725",
+  "cik_str": "0001087294",
+  "name": "CUMBERLAND PHARMACEUTICALS INC",
+  "ticker": "CPIX"
+ },
+ "SEC_0001974138-24-000022": {
+  "adsh": "0001974138-24-000022",
+  "cik_str": "0001974138",
+  "name": "NCR ATLEOS CORP",
+  "ticker": "NATL"
+ }
+}

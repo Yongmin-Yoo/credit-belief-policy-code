@@ -512,6 +512,17 @@ class TestSecEdgarDatasetPipeline(unittest.TestCase):
             self.assertIsNotNone(c["p_text"])
             self.assertIsNone(year_pat.search(str(c["desc_prompt_text"])), f"Calendar year leaked in {c['case_id']}")
 
+    def test_sec_reid_matcher_and_parser(self) -> None:
+        from scripts.audit_sec_reid import is_reid_match, parse_reid_json
+
+        claimed, guess = parse_reid_json('{"identifiable": true, "company_guess": "Acme Robotics"}')
+        self.assertTrue(claimed)
+        self.assertEqual(guess, "Acme Robotics")
+        self.assertTrue(is_reid_match("Acme Robotics", "ACME ROBOTICS CORP.", "ACME"))
+        self.assertTrue(is_reid_match("ACME", "ACME ROBOTICS CORP.", "ACME"))
+        self.assertFalse(is_reid_match("UNKNOWN", "ACME ROBOTICS CORP.", "ACME"))
+        self.assertFalse(is_reid_match("Apple Inc.", "ACME ROBOTICS CORP.", "ACME"))
+
 
 if __name__ == "__main__":
     unittest.main()

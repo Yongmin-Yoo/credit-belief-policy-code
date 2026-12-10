@@ -346,7 +346,11 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
         ]
         inputs = self.tokenizer(formatted, return_tensors="pt", padding=True).to(self.model.device)
         with torch.no_grad():
-            outputs = self.model(**inputs)
+            # Compute lm_head only on the final prompt token (cuts probe VRAM ~1000x on long 10-K prompts)
+            try:
+                outputs = self.model(**inputs, logits_to_keep=1, use_cache=False)
+            except TypeError:
+                outputs = self.model(**inputs, use_cache=False)
             # With left-padding, index -1 is always the final real prompt token for every item in the batch
             next_logits = outputs.logits[:, -1, :].float()
             log_probs = torch.log_softmax(next_logits, dim=-1)

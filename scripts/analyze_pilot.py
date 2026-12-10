@@ -259,11 +259,14 @@ def analyze_pilot_dataframe(
     )
 
     # 6. Concise human-readable Markdown summary
+    datasets_found = sorted(df_raw["dataset"].dropna().unique().tolist()) if "dataset" in df_raw else ["Credit"]
+    ds_label = ", ".join(datasets_found)
     m0_g = gate_report["gate1_neutral_m0"]
     m0_h = gate_report["gate1_heaping_m0"]
     md_lines = [
-        "# 250-Loan LendingClub Pilot Diagnostic Report",
+        f"# Pilot Diagnostic Report ({ds_label})",
         "",
+        f"- **Datasets**: {ds_label}",
         f"- **Models**: {', '.join(full_report['models_found'])}",
         f"- **Formulations**: {', '.join(full_report['formulations_found'])}",
         f"- **Primary Output Order**: `{primary_order}`",
