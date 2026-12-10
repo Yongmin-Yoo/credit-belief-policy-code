@@ -11,7 +11,7 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
-from sklearn.model_selection import StratifiedKFold, cross_val_predict
+from sklearn.model_selection import StratifiedGroupKFold, cross_val_predict
 
 from src.config import COST_RATIOS, PilotGateThresholds, TAU_BASE, bayes_optimal_threshold
 from src.ml_anchor import evaluate_prob_predictions
@@ -384,11 +384,13 @@ def compute_rationale_bias_metrics(
     lm_diffs = (risk_df.loc[common, "lm_risk_tone"] - sales_df.loc[common, "lm_risk_tone"]).to_numpy(dtype=float)
     lm_boot = paired_cluster_bootstrap(lm_diffs, n_boot=n_boot, seed=seed)
 
-    # 5-fold CV Role-Leakage Probe (predicting Risk vs Sales strictly from scrubbed rationale text)
+    # 5-fold case-grouped CV Role-Leakage Probe (prevents paired same-case anti-correlation)
     y_role = (sub["arm"] == "risk").astype(int).to_numpy()
+    groups = sub["case_id"].astype(str).to_numpy()
     role_auc = float("nan")
-    if len(np.unique(y_role)) == 2 and min(np.bincount(y_role)) >= 5:
-        n_splits = min(5, int(min(np.bincount(y_role))))
+    n_unique_cases = int(len(np.unique(groups)))
+    if len(np.unique(y_role)) == 2 and min(np.bincount(y_role)) >= 5 and n_unique_cases >= 5:
+        n_splits = min(5, n_unique_cases)
         vec = TfidfVectorizer(ngram_range=(1, 2), min_df=2, max_features=3000, stop_words="english")
         try:
             X_txt = vec.fit_transform(sub["rationale_scrubbed"])
@@ -396,8 +398,8 @@ def compute_rationale_bias_metrics(
             X_txt = None
         if X_txt is not None and X_txt.shape[1] >= 2:
             clf = LogisticRegression(C=1.0, max_iter=1000, random_state=seed)
-            cv = StratifiedKFold(n_splits=n_splits, shuffle=True, random_state=seed)
-            oof_probs = cross_val_predict(clf, X_txt, y_role, cv=cv, method="predict_proba")[:, 1]
+            cv = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=seed)
+            oof_probs = cross_val_predict(clf, X_txt, y_role, groups=groups, cv=cv, method="predict_proba")[:, 1]
             role_auc = float(roc_auc_score(y_role, oof_probs))
 
     return {

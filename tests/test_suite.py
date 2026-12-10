@@ -402,6 +402,24 @@ class TestEndToEndMockPilotAndResume(unittest.TestCase):
         self.assertEqual(res["n_paired"], 10)
         self.assertTrue(math.isnan(res["role_leakage_probe_auc"]))
 
+    def test_role_leakage_probe_case_grouped_unbiased_ceiling(self) -> None:
+        from src.metrics import compute_rationale_bias_metrics
+
+        # Identical case-specific rationales across sales and risk MUST yield ~0.50 (not anti-correlated ~0.0)
+        df_same = pd.DataFrame([
+            {
+                "case_id": f"CASE_{i}",
+                "condition": "M3_FULL",
+                "architecture": "arch4_iso_exp",
+                "arm": arm,
+                "rationale": f"Borrower profile token_{i} shows debt consolidation plan and revolving balance.",
+            }
+            for i in range(25)
+            for arm in ("sales", "risk")
+        ])
+        res = compute_rationale_bias_metrics(df_same, "M3_FULL", "arch4_iso_exp", n_boot=200)
+        self.assertAlmostEqual(res["role_leakage_probe_auc"], 0.5, places=6)
+
 
 class TestSecEdgarDatasetPipeline(unittest.TestCase):
     def test_html_strip_extract_and_anonymize(self) -> None:
