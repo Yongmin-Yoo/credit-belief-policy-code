@@ -96,6 +96,11 @@ OPEN_WEIGHT_MODELS: Dict[str, Dict[str, object]] = {
         "supports_thinking": False,
         "recommended_gpu": "L4(4bit)/A100",
     },
+    "llama3.1-8b": {
+        "hf_id": "NousResearch/Hermes-3-Llama-3.1-8B",
+        "supports_thinking": False,
+        "recommended_gpu": "T4(4bit)/L4/A100",
+    },
     "gemma-3-12b": {
         "hf_id": "google/gemma-3-12b-it",
         "supports_thinking": False,

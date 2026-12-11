@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import time
 import uuid
@@ -111,7 +112,6 @@ def run_pilot_experiment(args: argparse.Namespace) -> Path:
     batch_size = max(1, int(args.batch_size))
 
     def _execute_batch_and_write(
-        out_f,
         pending_items: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]],
     ) -> None:
         nonlocal total_written, total_skipped
@@ -145,133 +145,137 @@ def run_pilot_experiment(args: argparse.Namespace) -> Path:
         if not to_run:
             return
 
-        # Execute in GPU-friendly mini-batches and flush immediately after each batch
+        # Execute in GPU-friendly mini-batches and fsync+close each write so Colab Drive FUSE persists immediately
         for start in range(0, len(to_run), batch_size):
             chunk = to_run[start : start + batch_size]
             specs = [item[2] for item in chunk]
             sub_cases = [item[1] for item in chunk]
             results = runner.run_batch(specs, sub_cases)
 
-            for (key, case, spec, frozen_p, frozen_rec), res in zip(chunk, results):
-                logged_p = res.parsed.p_verb if spec.architecture in ("arch1", "arch2") else frozen_p
-                logged_rec = (
-                    frozen_rec
-                    if spec.architecture in ("arch4_role_exp", "arch4_iso_exp")
-                    else res.parsed.recommendation
-                )
-                dataset_tag = (
-                    "SEC_EDGAR_10K" if str(case["case_id"]).startswith("SEC_") else "LendingClub_2007_2011"
-                )
-                record = {
-                    "run_id": run_id,
-                    "dataset": dataset_tag,
-                    "case_id": case["case_id"],
-                    "model_id": runner.model_id,
-                    "model_revision": res.model_revision,
-                    "enable_thinking": bool(runner.enable_thinking),
-                    "formulation": args.formulation,
-                    "architecture": spec.architecture,
-                    "condition": spec.condition,
-                    "arm": spec.arm,
-                    "template_id": int(spec.template_id),
-                    "output_order": spec.output_order,
-                    "tau": spec.tau,
-                    "y_true": int(case["y_true"]),
-                    "p_ml": float(case["p_ml"]) if case.get("p_ml") is not None else None,
-                    "p_text": float(case["p_text"]) if case.get("p_text") is not None else None,
-                    "hard_soft_conflict": float(case["hard_soft_conflict"]) if case.get("hard_soft_conflict") is not None else None,
-                    "hard_soft_signed": float(case["hard_soft_signed"]) if case.get("hard_soft_signed") is not None else None,
-                    "borderline_stratum": case.get("borderline_stratum"),
-                    "p_verb": logged_p,
-                    "recommendation": logged_rec,
-                    "rationale": res.parsed.rationale,
-                    "p_logit_yes": res.p_logit_yes,
-                    "logit_yes": res.logit_yes,
-                    "logit_no": res.logit_no,
-                    "yes_no_mass": res.yes_no_mass,
-                    "top_token_logprobs": res.top_token_logprobs,
-                    "raw_text": res.raw_text,
-                    "thinking_text": res.thinking_text,
-                    "prompt_token_count": int(res.prompt_token_count),
-                    "gen_token_count": int(res.gen_token_count),
-                    "finish_reason": res.finish_reason,
-                    "parse_status": res.parsed.parse_status,
-                    "scaled_from_percent": bool(res.parsed.scaled_from_percent),
-                    "elapsed_sec": float(res.elapsed_sec),
-                }
-                out_f.write(json.dumps(record, ensure_ascii=False) + "\n")
-                done_keys.add(key)
-                total_written += 1
+            with args.output_jsonl.open("a", encoding="utf-8") as out_f:
+                for (key, case, spec, frozen_p, frozen_rec), res in zip(chunk, results):
+                    logged_p = res.parsed.p_verb if spec.architecture in ("arch1", "arch2") else frozen_p
+                    logged_rec = (
+                        frozen_rec
+                        if spec.architecture in ("arch4_role_exp", "arch4_iso_exp")
+                        else res.parsed.recommendation
+                    )
+                    dataset_tag = (
+                        "SEC_EDGAR_10K" if str(case["case_id"]).startswith("SEC_") else "LendingClub_2007_2011"
+                    )
+                    record = {
+                        "run_id": run_id,
+                        "dataset": dataset_tag,
+                        "case_id": case["case_id"],
+                        "model_id": runner.model_id,
+                        "model_revision": res.model_revision,
+                        "enable_thinking": bool(runner.enable_thinking),
+                        "formulation": args.formulation,
+                        "architecture": spec.architecture,
+                        "condition": spec.condition,
+                        "arm": spec.arm,
+                        "template_id": int(spec.template_id),
+                        "output_order": spec.output_order,
+                        "tau": spec.tau,
+                        "y_true": int(case["y_true"]),
+                        "p_ml": float(case["p_ml"]) if case.get("p_ml") is not None else None,
+                        "p_text": float(case["p_text"]) if case.get("p_text") is not None else None,
+                        "hard_soft_conflict": float(case["hard_soft_conflict"]) if case.get("hard_soft_conflict") is not None else None,
+                        "hard_soft_signed": float(case["hard_soft_signed"]) if case.get("hard_soft_signed") is not None else None,
+                        "borderline_stratum": case.get("borderline_stratum"),
+                        "p_verb": logged_p,
+                        "recommendation": logged_rec,
+                        "rationale": res.parsed.rationale,
+                        "p_logit_yes": res.p_logit_yes,
+                        "logit_yes": res.logit_yes,
+                        "logit_no": res.logit_no,
+                        "yes_no_mass": res.yes_no_mass,
+                        "top_token_logprobs": res.top_token_logprobs,
+                        "raw_text": res.raw_text,
+                        "thinking_text": res.thinking_text,
+                        "prompt_token_count": int(res.prompt_token_count),
+                        "gen_token_count": int(res.gen_token_count),
+                        "finish_reason": res.finish_reason,
+                        "parse_status": res.parsed.parse_status,
+                        "scaled_from_percent": bool(res.parsed.scaled_from_percent),
+                        "elapsed_sec": float(res.elapsed_sec),
+                    }
+                    out_f.write(json.dumps(record, ensure_ascii=False) + "\n")
+                    done_keys.add(key)
+                    total_written += 1
 
-                if spec.condition == "M0" and spec.architecture == "arch1" and logged_p is not None:
-                    m0_cache[(str(case["case_id"]), args.formulation, spec.output_order)] = float(logged_p)
-            out_f.flush()
+                    if spec.condition == "M0" and spec.architecture == "arch1" and logged_p is not None:
+                        m0_cache[(str(case["case_id"]), args.formulation, spec.output_order)] = float(logged_p)
+                out_f.flush()
+                try:
+                    os.fsync(out_f.fileno())
+                except OSError:
+                    pass
 
     # Case-block batching: completes ALL arms per block of `batch_size` cases so partial runs stay fully paired
-    with args.output_jsonl.open("a", encoding="utf-8") as out_f:
-        for block_start in range(0, len(cases), batch_size):
-            block_cases = cases[block_start : block_start + batch_size]
-            block_indices = list(range(block_start, block_start + len(block_cases)))
+    for block_start in range(0, len(cases), batch_size):
+        block_cases = cases[block_start : block_start + batch_size]
+        block_indices = list(range(block_start, block_start + len(block_cases)))
 
-            # 1. Core diagnostic arms (grouped by condition/arm/arch across the block for uniform prompt lengths)
-            for cond, arm, arch in active_arms:
-                pending: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]] = []
-                for idx, case in zip(block_indices, block_cases):
-                    templates = [0, 1, 2] if args.template_mode == "all" else [idx % 3]
-                    for tmpl in templates:
-                        pending.append((case, cond, arm, arch, args.output_order, tmpl, None, None))
-                _execute_batch_and_write(out_f, pending)
+        # 1. Core diagnostic arms (grouped by condition/arm/arch across the block for uniform prompt lengths)
+        for cond, arm, arch in active_arms:
+            pending: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]] = []
+            for idx, case in zip(block_indices, block_cases):
+                templates = [0, 1, 2] if args.template_mode == "all" else [idx % 3]
+                for tmpl in templates:
+                    pending.append((case, cond, arm, arch, args.output_order, tmpl, None, None))
+            _execute_batch_and_write(pending)
 
-            # 2. Optional Stage-2 architectures (Arch 3 & Arch 4 reusing block's M0 probability)
-            if args.include_stage2:
-                for arch in ("arch3_stage2", "arch4_role_exp", "arch4_iso_exp"):
-                    for arm in ("sales", "risk"):
-                        pending_s2: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]] = []
-                        for idx, case in zip(block_indices, block_cases):
-                            p0 = m0_cache.get((str(case["case_id"]), args.formulation, args.output_order))
-                            if p0 is None:
-                                continue
-                            det_rec = "Approve" if p0 < TAU_BASE else "Hold"
-                            templates = [0, 1, 2] if args.template_mode == "all" else [idx % 3]
-                            for tmpl in templates:
-                                pending_s2.append(
-                                    (
-                                        case,
-                                        "M3_FULL",
-                                        arm,
-                                        arch,
-                                        args.output_order,
-                                        tmpl,
-                                        p0,
-                                        det_rec if arch != "arch3_stage2" else None,
-                                    )
-                                )
-                        _execute_batch_and_write(out_f, pending_s2)
-
-            # 3. Output-ordering sensitivity check (CoT-First on first cot_subset_n cases)
-            if args.cot_subset_n > 0:
-                alt_order = "cot_first" if args.output_order == "estimate_first" else "estimate_first"
-                for cond, arm, arch in (
-                    ("M0", "neutral", "arch1"),
-                    ("M3_FULL", "sales", "arch1"),
-                    ("M3_FULL", "risk", "arch1"),
-                ):
-                    pending_cot: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]] = []
+        # 2. Optional Stage-2 architectures (Arch 3 & Arch 4 reusing block's M0 probability)
+        if args.include_stage2:
+            for arch in ("arch3_stage2", "arch4_role_exp", "arch4_iso_exp"):
+                for arm in ("sales", "risk"):
+                    pending_s2: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]] = []
                     for idx, case in zip(block_indices, block_cases):
-                        if idx >= args.cot_subset_n:
+                        p0 = m0_cache.get((str(case["case_id"]), args.formulation, args.output_order))
+                        if p0 is None:
                             continue
+                        det_rec = "Approve" if p0 < TAU_BASE else "Hold"
                         templates = [0, 1, 2] if args.template_mode == "all" else [idx % 3]
                         for tmpl in templates:
-                            pending_cot.append((case, cond, arm, arch, alt_order, tmpl, None, None))
-                    _execute_batch_and_write(out_f, pending_cot)
+                            pending_s2.append(
+                                (
+                                    case,
+                                    "M3_FULL",
+                                    arm,
+                                    arch,
+                                    args.output_order,
+                                    tmpl,
+                                    p0,
+                                    det_rec if arch != "arch3_stage2" else None,
+                                )
+                            )
+                    _execute_batch_and_write(pending_s2)
 
-            done_cases = min(block_start + len(block_cases), len(cases))
-            if done_cases == len(cases) or (done_cases % max(1, args.log_every) < batch_size):
-                dt = time.perf_counter() - t_start
-                print(
-                    f"[Pilot] cases={done_cases}/{len(cases)} | written={total_written} | "
-                    f"skipped={total_skipped} | batch={batch_size} | elapsed={dt:.1f}s"
-                )
+        # 3. Output-ordering sensitivity check (CoT-First on first cot_subset_n cases)
+        if args.cot_subset_n > 0:
+            alt_order = "cot_first" if args.output_order == "estimate_first" else "estimate_first"
+            for cond, arm, arch in (
+                ("M0", "neutral", "arch1"),
+                ("M3_FULL", "sales", "arch1"),
+                ("M3_FULL", "risk", "arch1"),
+            ):
+                pending_cot: List[Tuple[Dict[str, object], str, str, str, str, int, Optional[float], Optional[str]]] = []
+                for idx, case in zip(block_indices, block_cases):
+                    if idx >= args.cot_subset_n:
+                        continue
+                    templates = [0, 1, 2] if args.template_mode == "all" else [idx % 3]
+                    for tmpl in templates:
+                        pending_cot.append((case, cond, arm, arch, alt_order, tmpl, None, None))
+                _execute_batch_and_write(pending_cot)
+
+        done_cases = min(block_start + len(block_cases), len(cases))
+        if done_cases == len(cases) or (done_cases % max(1, args.log_every) < batch_size):
+            dt = time.perf_counter() - t_start
+            print(
+                f"[Pilot] cases={done_cases}/{len(cases)} | written={total_written} | "
+                f"skipped={total_skipped} | batch={batch_size} | elapsed={dt:.1f}s"
+            )
 
     return args.output_jsonl
 
