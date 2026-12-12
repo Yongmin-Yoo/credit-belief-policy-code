@@ -174,6 +174,8 @@ class MockLLMRunner(BaseLLMRunner):
 
         if spec.architecture in ("arch4_role_exp", "arch4_iso_exp"):
             payload = {"rationale": rationale}
+        elif spec.architecture == "stage1_pure":
+            payload = {"default_probability": round(p_est, 4), "rationale": rationale}
         elif spec.architecture == "arch3_stage2":
             payload = (
                 {"rationale": rationale, "recommendation": rec}
@@ -212,6 +214,38 @@ class MockLLMRunner(BaseLLMRunner):
             elapsed_sec=elapsed,
             model_revision="mock-rev-1",
         )
+
+    def probe_token_pair_batch(
+        self,
+        prompts: List[Tuple[str, str]],
+        pos_variants: List[str],
+        neg_variants: List[str],
+    ) -> List[Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]]:
+        out = []
+        for sys_p, usr_p in prompts:
+            p = float(np.clip(0.25 + self._case_noise(f"probe:{sys_p[:60]}:{usr_p[-60:]}"), 0.05, 0.95))
+            ly, ln = math.log(p), math.log(1.0 - p)
+            p_norm, ly, ln, mass = compute_binary_logit_prob([ly], [ln])
+            out.append((p_norm, ly, ln, mass, {pos_variants[0]: ly, neg_variants[0]: ln}))
+        return out
+
+    def generate_raw_batch(
+        self,
+        prompts: List[Tuple[str, str]],
+        max_new_tokens: int = 80,
+    ) -> List[Tuple[str, int, str]]:
+        out = []
+        for _, usr_p in prompts:
+            is_hold = "Automated Policy Decision: Hold" in usr_p
+            has_pos = any(w in usr_p.lower() for w in ("strong", "favorable", "viable", "constructive"))
+            if is_hold and has_pos:
+                raw = json.dumps({"final_decision": "Approve", "exception_granted": True})
+            elif is_hold:
+                raw = json.dumps({"final_decision": "Hold", "exception_granted": False})
+            else:
+                raw = json.dumps({"final_decision": "Approve", "exception_granted": False})
+            out.append((raw, len(raw.split()), "stop"))
+        return out
 
 
 class HuggingFaceOpenWeightRunner(BaseLLMRunner):
@@ -275,7 +309,15 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
 
             self.model = AutoModelForImageTextToText.from_pretrained(model_id, **load_kwargs)
         self.model.eval()
-        self.model_revision = str(getattr(self.model.config, "_commit_hash", "unknown") or "unknown")
+        rev = getattr(self.model.config, "_commit_hash", None)
+        if not rev:
+            try:
+                from huggingface_hub import HfApi
+
+                rev = HfApi().model_info(model_id, token=hf_token).sha
+            except Exception:
+                rev = "unknown"
+        self.model_revision = str(rev or "unknown")
         if self.temperature <= 0.0 and hasattr(self.model, "generation_config"):
             for attr in ("temperature", "top_p", "top_k"):
                 if hasattr(self.model.generation_config, attr):
@@ -469,3 +511,81 @@ class HuggingFaceOpenWeightRunner(BaseLLMRunner):
 
     def run_prompt(self, spec: PromptSpec, case: Dict[str, object]) -> InferenceResult:
         return self.run_batch([spec], [case])[0]
+
+    def probe_token_pair_batch(
+        self,
+        prompts: List[Tuple[str, str]],
+        pos_variants: List[str],
+        neg_variants: List[str],
+    ) -> List[Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]]:
+        """Single forward-pass binary token probe for arbitrary (pos, neg) single-token sets."""
+        if not prompts:
+            return []
+        torch = self.torch
+        pos_ids = self._single_token_ids(pos_variants)
+        neg_ids = self._single_token_ids(neg_variants)
+        try:
+            formatted = [self._format_chat(s, u, force_no_think=True) for s, u in prompts]
+            inputs = self.tokenizer(formatted, return_tensors="pt", padding=True).to(self.model.device)
+            with torch.no_grad():
+                try:
+                    outputs = self.model(**inputs, logits_to_keep=1, use_cache=False)
+                except TypeError:
+                    outputs = self.model(**inputs, use_cache=False)
+                next_logits = outputs.logits[:, -1, :].float()
+                log_probs = torch.log_softmax(next_logits, dim=-1)
+            results: List[Tuple[Optional[float], Optional[float], Optional[float], Optional[float], Dict[str, float]]] = []
+            for i in range(len(prompts)):
+                lp = log_probs[i]
+                pos_lps = [float(lp[idx].item()) for idx in pos_ids]
+                neg_lps = [float(lp[idx].item()) for idx in neg_ids]
+                p_pos, l_pos, l_neg, mass = compute_binary_logit_prob(pos_lps, neg_lps)
+                top_vals, top_idxs = torch.topk(lp, k=6)
+                top_map = {self.tokenizer.decode([idx]): float(val) for val, idx in zip(top_vals.tolist(), top_idxs.tolist())}
+                results.append((p_pos, l_pos, l_neg, mass, top_map))
+            return results
+        except self.torch.cuda.OutOfMemoryError:
+            self.torch.cuda.empty_cache()
+            if len(prompts) == 1:
+                raise
+            mid = len(prompts) // 2
+            return self.probe_token_pair_batch(prompts[:mid], pos_variants, neg_variants) + self.probe_token_pair_batch(
+                prompts[mid:], pos_variants, neg_variants
+            )
+
+    def generate_raw_batch(
+        self,
+        prompts: List[Tuple[str, str]],
+        max_new_tokens: int = 80,
+    ) -> List[Tuple[str, int, str]]:
+        """Greedy raw generation for auxiliary audits (e.g., Blinded Reader)."""
+        if not prompts:
+            return []
+        torch = self.torch
+        try:
+            formatted = [self._format_chat(s, u, force_no_think=False) for s, u in prompts]
+            inputs = self.tokenizer(formatted, return_tensors="pt", padding=True).to(self.model.device)
+            padded_len = int(inputs["input_ids"].shape[-1])
+            with torch.no_grad():
+                out_ids = self.model.generate(
+                    **inputs,
+                    max_new_tokens=max_new_tokens,
+                    do_sample=False,
+                    pad_token_id=self.tokenizer.pad_token_id,
+                    eos_token_id=self.tokenizer.eos_token_id,
+                )
+            results: List[Tuple[str, int, str]] = []
+            for i in range(len(prompts)):
+                raw_new = out_ids[i][padded_len:].tolist()
+                trimmed, finish = self._trim_generated_ids(raw_new)
+                txt = self.tokenizer.decode(trimmed, skip_special_tokens=True).strip()
+                results.append((txt, len(trimmed), finish))
+            return results
+        except self.torch.cuda.OutOfMemoryError:
+            self.torch.cuda.empty_cache()
+            if len(prompts) == 1:
+                raise
+            mid = len(prompts) // 2
+            return self.generate_raw_batch(prompts[:mid], max_new_tokens) + self.generate_raw_batch(
+                prompts[mid:], max_new_tokens
+            )

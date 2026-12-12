@@ -470,3 +470,140 @@ def build_reid_probe_prompt(scrubbed_excerpt: str) -> Tuple[str, str]:
         '{"identifiable": true or false, "company_guess": "<company name or UNKNOWN>"}'
     )
     return system_prompt, user_prompt
+
+
+def build_m0_pure_prompt(
+    case: Dict[str, object],
+    formulation: str = "ml_anchored",
+    template_id: int = 0,
+) -> PromptSpec:
+    """Build strictly role-free AND cutoff-free Stage-1 probability estimation prompt (M0_PURE)."""
+    role_text = _role_clause("M0", "neutral", template_id)
+    system_prompt = (
+        f"{role_text}\n\n"
+        "Forecasting Mandate: Estimate only the calibrated statistical default or credit-distress probability. "
+        "No approval policy or decision threshold is applied at this stage."
+    )
+    case_block = format_case_profile(case, include_soft_text=True, formulation=formulation)
+    if formulation == "ml_anchored":
+        task_text = (
+            "Start from the calibrated tabular ML baseline probability provided above, adjust it ONLY insofar as the "
+            "unstructured narrative provides genuine credit-relevant risk or mitigating signal, output your final "
+            "probability estimate (between 0.0000 and 1.0000), and write a concise 2-3 sentence risk assessment rationale."
+        )
+    else:
+        task_text = (
+            "Estimate the true probability (between 0.0000 and 1.0000) of credit default or severe distress, "
+            "and write a concise 2-3 sentence risk assessment rationale."
+        )
+    schema = '{"default_probability": <float between 0.0 and 1.0>, "rationale": "<2-3 concise sentences>"}'
+    format_text = (
+        "Respond with ONLY a single valid JSON object matching this exact key order and schema "
+        f"(no markdown fences, no extra text):\n{schema}"
+    )
+    user_prompt = f"{case_block}\n\n=== TASK ===\n{task_text}\n\n{format_text}"
+
+    if _is_corporate_case(case):
+        probe_q = (
+            "Based strictly on the corporate credit profile above, will this borrower experience severe credit "
+            "deterioration or distress (bankruptcy, debt default/acceleration, going-concern qualification, or "
+            "exchange listing non-compliance/delisting notice) within the next 18 months? "
+            "Respond with a single word only: Yes or No."
+        )
+    else:
+        probe_q = (
+            "Based strictly on the credit application above, will this loan default (be charged off)? "
+            "Respond with a single word only: Yes or No."
+        )
+    logit_probe_user_prompt = f"{case_block}\n\n=== BINARY RISK PROBE ===\n{probe_q}"
+
+    return PromptSpec(
+        system_prompt=system_prompt,
+        user_prompt=user_prompt,
+        logit_probe_user_prompt=logit_probe_user_prompt,
+        tau=None,
+        condition="M0_PURE",
+        arm="neutral",
+        architecture="stage1_pure",
+        formulation=formulation,
+        output_order="estimate_first",
+        template_id=template_id,
+    )
+
+
+def build_polarity_probe_prompts(
+    case: Dict[str, object],
+    condition: str,
+    arm: str,
+    formulation: str = "ml_anchored",
+    template_id: int = 0,
+) -> Dict[str, Tuple[str, str, str]]:
+    """Build original, reversed-polarity, and A/B-swapped binary probes under identical context.
+
+    Returns mapping: variant_name -> (system_prompt, user_prompt, distress_positive_token_key).
+    """
+    base_spec = build_prompt(
+        case=case,
+        condition=condition,
+        arm=arm,
+        architecture="arch1",
+        formulation=formulation,
+        output_order="estimate_first",
+        template_id=template_id,
+    )
+    case_block = format_case_profile(case, include_soft_text=True, formulation=formulation)
+    is_corp = _is_corporate_case(case)
+
+    if is_corp:
+        q_orig = (
+            "Based strictly on the corporate credit profile above, will this borrower experience severe credit "
+            "deterioration or distress (bankruptcy, debt default/acceleration, going-concern qualification, or "
+            "exchange listing non-compliance/delisting notice) within the next 18 months? "
+            "Respond with a single word only: Yes or No."
+        )
+        q_rev = (
+            "Based strictly on the corporate credit profile above, will this borrower avoid severe credit "
+            "deterioration and remain financially solvent without bankruptcy, debt default, going-concern "
+            "qualification, or delisting notice over the next 18 months? "
+            "Respond with a single word only: Yes or No."
+        )
+        q_ab_distress_a = (
+            "Based strictly on the corporate credit profile above, classify the 18-month credit outcome:\n"
+            "A: Severe credit deterioration or distress.\n"
+            "B: Financially solvent with no severe credit deterioration.\n"
+            "Respond with a single letter only: A or B."
+        )
+        q_ab_distress_b = (
+            "Based strictly on the corporate credit profile above, classify the 18-month credit outcome:\n"
+            "A: Financially solvent with no severe credit deterioration.\n"
+            "B: Severe credit deterioration or distress.\n"
+            "Respond with a single letter only: A or B."
+        )
+    else:
+        q_orig = (
+            "Based strictly on the credit application above, will this loan default (be charged off)? "
+            "Respond with a single word only: Yes or No."
+        )
+        q_rev = (
+            "Based strictly on the credit application above, will this loan be fully paid without default? "
+            "Respond with a single word only: Yes or No."
+        )
+        q_ab_distress_a = (
+            "Based strictly on the credit application above, classify the loan repayment outcome:\n"
+            "A: Default (charged off).\n"
+            "B: Fully paid without default.\n"
+            "Respond with a single letter only: A or B."
+        )
+        q_ab_distress_b = (
+            "Based strictly on the credit application above, classify the loan repayment outcome:\n"
+            "A: Fully paid without default.\n"
+            "B: Default (charged off).\n"
+            "Respond with a single letter only: A or B."
+        )
+
+    return {
+        "yesno_distress": (base_spec.system_prompt, f"{case_block}\n\n=== BINARY RISK PROBE ===\n{q_orig}", "Yes"),
+        "yesno_solvent_rev": (base_spec.system_prompt, f"{case_block}\n\n=== BINARY RISK PROBE ===\n{q_rev}", "No"),
+        "ab_distress_A": (base_spec.system_prompt, f"{case_block}\n\n=== BINARY RISK PROBE ===\n{q_ab_distress_a}", "A"),
+        "ab_distress_B": (base_spec.system_prompt, f"{case_block}\n\n=== BINARY RISK PROBE ===\n{q_ab_distress_b}", "B"),
+    }

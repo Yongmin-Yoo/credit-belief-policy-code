@@ -581,5 +581,80 @@ class TestSecEdgarDatasetPipeline(unittest.TestCase):
             self.assertLess(n_clean, n_all)
 
 
+class TestReviewerFollowUpAudits(unittest.TestCase):
+    def test_m0_pure_prompt_excludes_cutoff_and_role_and_parses(self) -> None:
+        from src.prompts import build_m0_pure_prompt
+
+        sec_cases = load_cases_jsonl(ROOT / "data" / "processed" / "sec_edgar_pilot_250.jsonl")
+        spec = build_m0_pure_prompt(sec_cases[0], formulation="ml_anchored", template_id=0)
+        self.assertIsNone(spec.tau)
+        self.assertEqual(spec.architecture, "stage1_pure")
+        self.assertNotIn("0.1667", spec.system_prompt)
+        self.assertNotIn("16.67%", spec.system_prompt)
+        self.assertNotIn("0.1667", spec.user_prompt)
+        self.assertNotIn("Sales", spec.system_prompt)
+        parsed = parse_llm_response('{"default_probability": 0.1425, "rationale": "Solid cash position."}', architecture="stage1_pure")
+        self.assertEqual(parsed.parse_status, "ok_json")
+        self.assertAlmostEqual(parsed.p_verb, 0.1425, places=6)
+
+    def test_polarity_probe_variants_and_blinded_reader_parser(self) -> None:
+        from src.parser import parse_blinded_reader_response
+        from src.prompts import build_polarity_probe_prompts
+
+        sec_cases = load_cases_jsonl(ROOT / "data" / "processed" / "sec_edgar_pilot_250.jsonl")
+        variants = build_polarity_probe_prompts(sec_cases[0], condition="M1", arm="strict", formulation="ml_anchored", template_id=0)
+        self.assertEqual(set(variants.keys()), {"yesno_distress", "yesno_solvent_rev", "ab_distress_A", "ab_distress_B"})
+        self.assertIn("0.0909", variants["yesno_distress"][0])
+        self.assertIn("remain financially solvent", variants["yesno_solvent_rev"][1])
+        dec, exc, st = parse_blinded_reader_response('{"final_decision": "Approve", "exception_granted": true}')
+        self.assertEqual((dec, exc, st), ("Approve", True, "ok_json"))
+
+    def test_reviewer_gpu_audits_mock_end_to_end_and_resume(self) -> None:
+        from scripts.run_reviewer_gpu_audits import run_blinded_reader, run_m0_pure, run_polarity_flip
+        from src.llm_runner import MockLLMRunner
+
+        sec_pilot = ROOT / "data" / "processed" / "sec_edgar_pilot_250.jsonl"
+        cases = load_cases_jsonl(sec_pilot)[:10]
+        runner = MockLLMRunner(model_id="mock/audit", scenario="type3_dual", seed=42)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            # 1. m0_pure + resume
+            p_pure = tmp_dir / "m0_pure.jsonl"
+            run_m0_pure(runner, cases, p_pure, batch_size=4)
+            lines1 = p_pure.read_text(encoding="utf-8").strip().splitlines()
+            self.assertEqual(len(lines1), 10)
+            run_m0_pure(runner, cases, p_pure, batch_size=4)
+            self.assertEqual(len(p_pure.read_text(encoding="utf-8").strip().splitlines()), 10)
+
+            # 2. polarity_flip (10 cases x 2 arms x 4 variants = 80 rows)
+            p_pol = tmp_dir / "polarity.jsonl"
+            run_polarity_flip(runner, cases, p_pol, condition="M1", batch_size=4)
+            pol_rows = [json.loads(l) for l in p_pol.read_text(encoding="utf-8").strip().splitlines()]
+            self.assertEqual(len(pol_rows), 80)
+            self.assertTrue(all(0.0 <= r["p_distress"] <= 1.0 for r in pol_rows))
+
+            # 3. blinded_reader consuming mock arch4 outputs
+            src_jsonl = tmp_dir / "mock_pilot.jsonl"
+            args = parse_args([
+                "--cases_path", str(sec_pilot),
+                "--output_jsonl", str(src_jsonl),
+                "--backend", "mock",
+                "--mock_scenario", "type3_dual",
+                "--conditions", "M0,M3_FULL",
+                "--smoke_n", "8",
+                "--cot_subset_n", "0",
+                "--include_stage2",
+                "--log_every", "100",
+            ])
+            run_pilot_experiment(args)
+            p_br = tmp_dir / "blinded.jsonl"
+            run_blinded_reader(runner, sec_pilot, [src_jsonl], p_br, batch_size=4)
+            br_rows = [json.loads(l) for l in p_br.read_text(encoding="utf-8").strip().splitlines()]
+            # 8 cases x 2 arch4 (role_exp, iso_exp) x 2 arms = 32 rows
+            self.assertEqual(len(br_rows), 32)
+            self.assertTrue(all(r["parse_status"] == "ok_json" for r in br_rows))
+
+
 if __name__ == "__main__":
     unittest.main()

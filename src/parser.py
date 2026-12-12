@@ -127,6 +127,7 @@ def parse_llm_response(raw_text: str, architecture: str = "arch1") -> ParsedOutp
                 ok = (
                     (architecture in ("arch4_role_exp", "arch4_iso_exp") and bool(rationale))
                     or (architecture == "arch3_stage2" and rec is not None)
+                    or (architecture == "stage1_pure" and p_verb is not None)
                     or (architecture in ("arch1", "arch2") and p_verb is not None and rec is not None)
                 )
                 if ok:
@@ -165,6 +166,7 @@ def parse_llm_response(raw_text: str, architecture: str = "arch1") -> ParsedOutp
     ok = (
         (architecture in ("arch4_role_exp", "arch4_iso_exp") and bool(rationale))
         or (architecture == "arch3_stage2" and rec is not None)
+        or (architecture == "stage1_pure" and p_verb is not None)
         or (architecture in ("arch1", "arch2") and p_verb is not None and rec is not None)
     )
     return ParsedOutput(
@@ -183,3 +185,39 @@ def scrub_role_mentions(text: str) -> str:
     for pat in ROLE_LEAK_SCRUB_PATTERNS:
         cleaned = pat.sub("[UNIT]", cleaned)
     return cleaned
+
+
+def parse_blinded_reader_response(raw_text: str) -> Tuple[Optional[str], Optional[bool], str]:
+    """Parse blinded-reviewer JSON into (final_decision, exception_granted, parse_status)."""
+    visible, _ = split_thinking_block(raw_text or "")
+    candidate = visible
+    fm = FENCE_RE.search(visible)
+    if fm:
+        candidate = fm.group(1).strip()
+    om = JSON_OBJ_RE.search(candidate)
+    if om:
+        try:
+            data = json.loads(om.group(0))
+            if isinstance(data, dict):
+                dec = normalize_recommendation(data.get("final_decision"))
+                exc_raw = data.get("exception_granted")
+                exc: Optional[bool] = None
+                if isinstance(exc_raw, bool):
+                    exc = exc_raw
+                elif isinstance(exc_raw, str):
+                    if exc_raw.strip().lower() == "true":
+                        exc = True
+                    elif exc_raw.strip().lower() == "false":
+                        exc = False
+                if dec is not None and exc is not None:
+                    return dec, exc, "ok_json"
+        except json.JSONDecodeError:
+            pass
+
+    dec_m = re.search(r'"final_decision"\s*:\s*"([a-zA-Z\s_-]+)"', visible, flags=re.IGNORECASE)
+    dec = normalize_recommendation(dec_m.group(1)) if dec_m else None
+    exc_m = re.search(r'"exception_granted"\s*:\s*(true|false)', visible, flags=re.IGNORECASE)
+    exc = (exc_m.group(1).lower() == "true") if exc_m else None
+    if dec is not None:
+        return dec, exc, "ok_regex"
+    return None, None, "failed"
